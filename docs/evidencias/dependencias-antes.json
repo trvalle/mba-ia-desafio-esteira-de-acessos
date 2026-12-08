@@ -1,0 +1,60 @@
+{
+  "escopo": "pip-audit requirements de producao antes de correcoes",
+  "resultado": "FAIL",
+  "pacotes": [
+    {
+      "nome": "certifi",
+      "versao": "2026.7.22",
+      "avisos": [
+        {
+          "id": "PYSEC-2026-4320",
+          "correcoes": [
+            "2026.10.18"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4320",
+          "correcoes": [
+            "2026.10.18"
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "opentelemetry-api",
+      "versao": "1.41.1",
+      "avisos": [
+        {
+          "id": "CVE-2026-114603",
+          "correcoes": [
+            "1.45.1"
+          ]
+        },
+        {
+          "id": "CVE-2026-126360",
+          "correcoes": [
+            "1.45.2"
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "pyjwt",
+      "versao": "2.14.0",
+      "avisos": [
+        {
+          "id": "PYSEC-2026-4141",
+          "correcoes": [
+            "2.15.0"
+          ]
+        },
+        {
+          "id": "PYSEC-2026-4183",
+          "correcoes": [
+            "2.15.0"
+          ]
+        }
+      ]
+    }
+  ]
+}

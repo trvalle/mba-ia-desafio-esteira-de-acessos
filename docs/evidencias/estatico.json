@@ -1,0 +1,9 @@
+{
+  "data": "2026-12-08T00:09:26.949227+00:00",
+  "codigo_validado": "195071190c3cfac82eaddb4c0f2779532b6c9b6e",
+  "protegidos": "PASS: identicos a 9acdff9",
+  "fronteiras": "PASS: nenhum import nimbus nem leitura direta de diretorio.json",
+  "segredos": "PASS: .env ignorado; varredura de padroes sem achados (nao prova ausencia universal)",
+  "adk": "2.16.0",
+  "resultado": "PASS"
+}

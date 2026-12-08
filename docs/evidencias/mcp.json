@@ -1,0 +1,796 @@
+{
+  "data_utc": "2026-12-07T23:59:07.544265+00:00",
+  "escopo": "Smoke MCP real: Diretorio.catalogo/validar; nenhuma chamada Gemini ou extração LLM realizada.",
+  "catalogo": {
+    "times": [
+      {
+        "id": "pagamentos",
+        "nome": "Pagamentos",
+        "gestor": {
+          "id": "g1",
+          "nome": "Helena Braga",
+          "email": "helena.braga@nimbus.dev"
+        }
+      },
+      {
+        "id": "risco",
+        "nome": "Risco",
+        "gestor": {
+          "id": "g2",
+          "nome": "Otávio Lins",
+          "email": "otavio.lins@nimbus.dev"
+        }
+      },
+      {
+        "id": "plataforma",
+        "nome": "Plataforma",
+        "gestor": {
+          "id": "g3",
+          "nome": "Sofia Arantes",
+          "email": "sofia.arantes@nimbus.dev"
+        }
+      },
+      {
+        "id": "dados",
+        "nome": "Dados",
+        "gestor": {
+          "id": "g4",
+          "nome": "Caio Ferraz",
+          "email": "caio.ferraz@nimbus.dev"
+        }
+      }
+    ],
+    "cargos": [
+      {
+        "id": "engenheiro-de-software",
+        "nome": "Engenheiro de software"
+      },
+      {
+        "id": "engenheiro-de-dados",
+        "nome": "Engenheiro de dados"
+      },
+      {
+        "id": "analista-de-produto",
+        "nome": "Analista de produto"
+      }
+    ],
+    "niveis": [
+      "junior",
+      "pleno",
+      "senior"
+    ]
+  },
+  "casos": {
+    "admissao_valida": {
+      "entrada": {
+        "tipo": "admissao",
+        "pessoa": "Carla Mendes",
+        "time": "Risco",
+        "cargo": "engenheiro-de-software",
+        "nivel": "pleno"
+      },
+      "pedido": {
+        "tipo": "admissao",
+        "pessoa": "Carla Mendes",
+        "time": "risco",
+        "cargo": "engenheiro-de-software",
+        "nivel": "pleno"
+      },
+      "erros": [],
+      "gestor": {
+        "id": "g2",
+        "nome": "Otávio Lins",
+        "email": "otavio.lins@nimbus.dev"
+      }
+    },
+    "time_ausente": {
+      "entrada": {
+        "tipo": "admissao",
+        "pessoa": "Carla Mendes",
+        "time": null,
+        "cargo": "engenheiro-de-software",
+        "nivel": "pleno"
+      },
+      "pedido": {
+        "tipo": "admissao",
+        "pessoa": "Carla Mendes",
+        "time": null,
+        "cargo": "engenheiro-de-software",
+        "nivel": "pleno"
+      },
+      "erros": [
+        "time: informação ausente"
+      ],
+      "gestor": null
+    },
+    "time_invalido": {
+      "entrada": {
+        "tipo": "admissao",
+        "pessoa": "Carla Mendes",
+        "time": "Juridico",
+        "cargo": "engenheiro-de-software",
+        "nivel": "pleno"
+      },
+      "pedido": {
+        "tipo": "admissao",
+        "pessoa": "Carla Mendes",
+        "time": "Juridico",
+        "cargo": "engenheiro-de-software",
+        "nivel": "pleno"
+      },
+      "erros": [
+        "time: 'Juridico' não existe no diretório"
+      ],
+      "gestor": null
+    },
+    "cargo_invalido": {
+      "entrada": {
+        "tipo": "admissao",
+        "pessoa": "Carla Mendes",
+        "time": "Risco",
+        "cargo": "inexistente",
+        "nivel": "pleno"
+      },
+      "pedido": {
+        "tipo": "admissao",
+        "pessoa": "Carla Mendes",
+        "time": "risco",
+        "cargo": "inexistente",
+        "nivel": "pleno"
+      },
+      "erros": [
+        "cargo: 'inexistente' não existe no diretório"
+      ],
+      "gestor": {
+        "id": "g2",
+        "nome": "Otávio Lins",
+        "email": "otavio.lins@nimbus.dev"
+      }
+    },
+    "nivel_invalido": {
+      "entrada": {
+        "tipo": "admissao",
+        "pessoa": "Carla Mendes",
+        "time": "Risco",
+        "cargo": "engenheiro-de-software",
+        "nivel": "inexistente"
+      },
+      "pedido": {
+        "tipo": "admissao",
+        "pessoa": "Carla Mendes",
+        "time": "risco",
+        "cargo": "engenheiro-de-software",
+        "nivel": "inexistente"
+      },
+      "erros": [
+        "nivel: 'inexistente' não existe no diretório"
+      ],
+      "gestor": {
+        "id": "g2",
+        "nome": "Otávio Lins",
+        "email": "otavio.lins@nimbus.dev"
+      }
+    },
+    "desligamento_nome": {
+      "entrada": {
+        "tipo": "desligamento",
+        "pessoa": "Marcos Vieira"
+      },
+      "pedido": {
+        "tipo": "desligamento",
+        "pessoa": "Marcos Vieira",
+        "email": "marcos.vieira@nimbus.dev",
+        "time": "pagamentos",
+        "cargo": "engenheiro-de-software",
+        "nivel": "senior"
+      },
+      "erros": [],
+      "gestor": null
+    },
+    "desligamento_email": {
+      "entrada": {
+        "tipo": "desligamento",
+        "pessoa": "priscila.alencar@nimbus.dev"
+      },
+      "pedido": {
+        "tipo": "desligamento",
+        "pessoa": "Priscila Alencar",
+        "email": "priscila.alencar@nimbus.dev",
+        "time": "dados",
+        "cargo": "engenheiro-de-dados",
+        "nivel": "pleno"
+      },
+      "erros": [],
+      "gestor": null
+    },
+    "pessoa_invalida": {
+      "entrada": {
+        "tipo": "desligamento",
+        "pessoa": "Nao Existe"
+      },
+      "pedido": {
+        "tipo": "desligamento",
+        "pessoa": "Nao Existe"
+      },
+      "erros": [
+        "pessoa: colaborador não encontrado no diretório"
+      ],
+      "gestor": null
+    },
+    "tipo_ausente": {
+      "entrada": {
+        "tipo": null,
+        "pessoa": null
+      },
+      "pedido": {
+        "tipo": null,
+        "pessoa": null
+      },
+      "erros": [
+        "tipo: informe admissão ou desligamento",
+        "pessoa: informe o nome completo"
+      ],
+      "gestor": null
+    }
+  },
+  "consultas": [
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_times",
+        "argumentos": {},
+        "resultado": {
+          "times": [
+            {
+              "id": "pagamentos",
+              "nome": "Pagamentos",
+              "gestor": {
+                "id": "g1",
+                "nome": "Helena Braga",
+                "email": "helena.braga@nimbus.dev"
+              }
+            },
+            {
+              "id": "risco",
+              "nome": "Risco",
+              "gestor": {
+                "id": "g2",
+                "nome": "Otávio Lins",
+                "email": "otavio.lins@nimbus.dev"
+              }
+            },
+            {
+              "id": "plataforma",
+              "nome": "Plataforma",
+              "gestor": {
+                "id": "g3",
+                "nome": "Sofia Arantes",
+                "email": "sofia.arantes@nimbus.dev"
+              }
+            },
+            {
+              "id": "dados",
+              "nome": "Dados",
+              "gestor": {
+                "id": "g4",
+                "nome": "Caio Ferraz",
+                "email": "caio.ferraz@nimbus.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_cargos",
+        "argumentos": {},
+        "resultado": {
+          "cargos": [
+            {
+              "id": "engenheiro-de-software",
+              "nome": "Engenheiro de software"
+            },
+            {
+              "id": "engenheiro-de-dados",
+              "nome": "Engenheiro de dados"
+            },
+            {
+              "id": "analista-de-produto",
+              "nome": "Analista de produto"
+            }
+          ],
+          "niveis": [
+            "junior",
+            "pleno",
+            "senior"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_times",
+        "argumentos": {},
+        "resultado": {
+          "times": [
+            {
+              "id": "pagamentos",
+              "nome": "Pagamentos",
+              "gestor": {
+                "id": "g1",
+                "nome": "Helena Braga",
+                "email": "helena.braga@nimbus.dev"
+              }
+            },
+            {
+              "id": "risco",
+              "nome": "Risco",
+              "gestor": {
+                "id": "g2",
+                "nome": "Otávio Lins",
+                "email": "otavio.lins@nimbus.dev"
+              }
+            },
+            {
+              "id": "plataforma",
+              "nome": "Plataforma",
+              "gestor": {
+                "id": "g3",
+                "nome": "Sofia Arantes",
+                "email": "sofia.arantes@nimbus.dev"
+              }
+            },
+            {
+              "id": "dados",
+              "nome": "Dados",
+              "gestor": {
+                "id": "g4",
+                "nome": "Caio Ferraz",
+                "email": "caio.ferraz@nimbus.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_cargos",
+        "argumentos": {},
+        "resultado": {
+          "cargos": [
+            {
+              "id": "engenheiro-de-software",
+              "nome": "Engenheiro de software"
+            },
+            {
+              "id": "engenheiro-de-dados",
+              "nome": "Engenheiro de dados"
+            },
+            {
+              "id": "analista-de-produto",
+              "nome": "Analista de produto"
+            }
+          ],
+          "niveis": [
+            "junior",
+            "pleno",
+            "senior"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "consultar_time",
+        "argumentos": {
+          "nome_ou_id": "risco"
+        },
+        "resultado": {
+          "encontrado": true,
+          "id": "risco",
+          "nome": "Risco",
+          "gestor": {
+            "id": "g2",
+            "nome": "Otávio Lins",
+            "email": "otavio.lins@nimbus.dev"
+          }
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_times",
+        "argumentos": {},
+        "resultado": {
+          "times": [
+            {
+              "id": "pagamentos",
+              "nome": "Pagamentos",
+              "gestor": {
+                "id": "g1",
+                "nome": "Helena Braga",
+                "email": "helena.braga@nimbus.dev"
+              }
+            },
+            {
+              "id": "risco",
+              "nome": "Risco",
+              "gestor": {
+                "id": "g2",
+                "nome": "Otávio Lins",
+                "email": "otavio.lins@nimbus.dev"
+              }
+            },
+            {
+              "id": "plataforma",
+              "nome": "Plataforma",
+              "gestor": {
+                "id": "g3",
+                "nome": "Sofia Arantes",
+                "email": "sofia.arantes@nimbus.dev"
+              }
+            },
+            {
+              "id": "dados",
+              "nome": "Dados",
+              "gestor": {
+                "id": "g4",
+                "nome": "Caio Ferraz",
+                "email": "caio.ferraz@nimbus.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_cargos",
+        "argumentos": {},
+        "resultado": {
+          "cargos": [
+            {
+              "id": "engenheiro-de-software",
+              "nome": "Engenheiro de software"
+            },
+            {
+              "id": "engenheiro-de-dados",
+              "nome": "Engenheiro de dados"
+            },
+            {
+              "id": "analista-de-produto",
+              "nome": "Analista de produto"
+            }
+          ],
+          "niveis": [
+            "junior",
+            "pleno",
+            "senior"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_times",
+        "argumentos": {},
+        "resultado": {
+          "times": [
+            {
+              "id": "pagamentos",
+              "nome": "Pagamentos",
+              "gestor": {
+                "id": "g1",
+                "nome": "Helena Braga",
+                "email": "helena.braga@nimbus.dev"
+              }
+            },
+            {
+              "id": "risco",
+              "nome": "Risco",
+              "gestor": {
+                "id": "g2",
+                "nome": "Otávio Lins",
+                "email": "otavio.lins@nimbus.dev"
+              }
+            },
+            {
+              "id": "plataforma",
+              "nome": "Plataforma",
+              "gestor": {
+                "id": "g3",
+                "nome": "Sofia Arantes",
+                "email": "sofia.arantes@nimbus.dev"
+              }
+            },
+            {
+              "id": "dados",
+              "nome": "Dados",
+              "gestor": {
+                "id": "g4",
+                "nome": "Caio Ferraz",
+                "email": "caio.ferraz@nimbus.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_cargos",
+        "argumentos": {},
+        "resultado": {
+          "cargos": [
+            {
+              "id": "engenheiro-de-software",
+              "nome": "Engenheiro de software"
+            },
+            {
+              "id": "engenheiro-de-dados",
+              "nome": "Engenheiro de dados"
+            },
+            {
+              "id": "analista-de-produto",
+              "nome": "Analista de produto"
+            }
+          ],
+          "niveis": [
+            "junior",
+            "pleno",
+            "senior"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_times",
+        "argumentos": {},
+        "resultado": {
+          "times": [
+            {
+              "id": "pagamentos",
+              "nome": "Pagamentos",
+              "gestor": {
+                "id": "g1",
+                "nome": "Helena Braga",
+                "email": "helena.braga@nimbus.dev"
+              }
+            },
+            {
+              "id": "risco",
+              "nome": "Risco",
+              "gestor": {
+                "id": "g2",
+                "nome": "Otávio Lins",
+                "email": "otavio.lins@nimbus.dev"
+              }
+            },
+            {
+              "id": "plataforma",
+              "nome": "Plataforma",
+              "gestor": {
+                "id": "g3",
+                "nome": "Sofia Arantes",
+                "email": "sofia.arantes@nimbus.dev"
+              }
+            },
+            {
+              "id": "dados",
+              "nome": "Dados",
+              "gestor": {
+                "id": "g4",
+                "nome": "Caio Ferraz",
+                "email": "caio.ferraz@nimbus.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_cargos",
+        "argumentos": {},
+        "resultado": {
+          "cargos": [
+            {
+              "id": "engenheiro-de-software",
+              "nome": "Engenheiro de software"
+            },
+            {
+              "id": "engenheiro-de-dados",
+              "nome": "Engenheiro de dados"
+            },
+            {
+              "id": "analista-de-produto",
+              "nome": "Analista de produto"
+            }
+          ],
+          "niveis": [
+            "junior",
+            "pleno",
+            "senior"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "consultar_time",
+        "argumentos": {
+          "nome_ou_id": "risco"
+        },
+        "resultado": {
+          "encontrado": true,
+          "id": "risco",
+          "nome": "Risco",
+          "gestor": {
+            "id": "g2",
+            "nome": "Otávio Lins",
+            "email": "otavio.lins@nimbus.dev"
+          }
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_times",
+        "argumentos": {},
+        "resultado": {
+          "times": [
+            {
+              "id": "pagamentos",
+              "nome": "Pagamentos",
+              "gestor": {
+                "id": "g1",
+                "nome": "Helena Braga",
+                "email": "helena.braga@nimbus.dev"
+              }
+            },
+            {
+              "id": "risco",
+              "nome": "Risco",
+              "gestor": {
+                "id": "g2",
+                "nome": "Otávio Lins",
+                "email": "otavio.lins@nimbus.dev"
+              }
+            },
+            {
+              "id": "plataforma",
+              "nome": "Plataforma",
+              "gestor": {
+                "id": "g3",
+                "nome": "Sofia Arantes",
+                "email": "sofia.arantes@nimbus.dev"
+              }
+            },
+            {
+              "id": "dados",
+              "nome": "Dados",
+              "gestor": {
+                "id": "g4",
+                "nome": "Caio Ferraz",
+                "email": "caio.ferraz@nimbus.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_cargos",
+        "argumentos": {},
+        "resultado": {
+          "cargos": [
+            {
+              "id": "engenheiro-de-software",
+              "nome": "Engenheiro de software"
+            },
+            {
+              "id": "engenheiro-de-dados",
+              "nome": "Engenheiro de dados"
+            },
+            {
+              "id": "analista-de-produto",
+              "nome": "Analista de produto"
+            }
+          ],
+          "niveis": [
+            "junior",
+            "pleno",
+            "senior"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "consultar_time",
+        "argumentos": {
+          "nome_ou_id": "risco"
+        },
+        "resultado": {
+          "encontrado": true,
+          "id": "risco",
+          "nome": "Risco",
+          "gestor": {
+            "id": "g2",
+            "nome": "Otávio Lins",
+            "email": "otavio.lins@nimbus.dev"
+          }
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "consultar_colaborador",
+        "argumentos": {
+          "nome_ou_email": "Marcos Vieira"
+        },
+        "resultado": {
+          "encontrado": true,
+          "id": "c1",
+          "nome": "Marcos Vieira",
+          "email": "marcos.vieira@nimbus.dev",
+          "time": "pagamentos",
+          "cargo": "engenheiro-de-software",
+          "nivel": "senior",
+          "situacao": "ativo"
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "consultar_colaborador",
+        "argumentos": {
+          "nome_ou_email": "priscila.alencar@nimbus.dev"
+        },
+        "resultado": {
+          "encontrado": true,
+          "id": "c2",
+          "nome": "Priscila Alencar",
+          "email": "priscila.alencar@nimbus.dev",
+          "time": "dados",
+          "cargo": "engenheiro-de-dados",
+          "nivel": "pleno",
+          "situacao": "ativo"
+        }
+      }
+    },
+    {
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "consultar_colaborador",
+        "argumentos": {
+          "nome_ou_email": "Nao Existe"
+        },
+        "resultado": {
+          "encontrado": false
+        }
+      }
+    }
+  ],
+  "resultado": "9 cenários aprovados"
+}

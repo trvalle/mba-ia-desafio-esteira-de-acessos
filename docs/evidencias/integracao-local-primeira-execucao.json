@@ -1,0 +1,2082 @@
+{
+  "escopo": "ADK, MCP e sistemas reais; BaseLlm controlado, sem Gemini",
+  "inicio": "2026-12-08T00:00:42.323386+00:00",
+  "status": "falhou",
+  "verificadores": [
+    {
+      "pessoa": "carla.mendes@nimbus.dev",
+      "codigo": 0,
+      "saida": "Pessoa: carla.mendes@nimbus.dev\nCen�rio: time risco, cargo engenheiro-de-software, n�vel pleno\n\nSistema  Acesso          Esperado  Encontrado  Situa��o\n-------  --------------  --------  ----------  --------\ne-mail   conta           sim       1           ok\ngithub   risco           sim       1           ok\nchat     avisos          sim       1           ok\nchat     geral           sim       1           ok\nchat     risco           sim       1           ok\nnuvem    deploy-homolog  sim       1           ok\nnuvem    leitura-basica  sim       1           ok\nnuvem    risco-leitura   sim       1           ok\n\nFaltando (0):\n  nenhum\nSobrando (0):\n  nenhum\nDuplicados (0):\n  nenhum\n\nResultado: CONFORME\n",
+      "erro": ""
+    },
+    {
+      "pessoa": "rodrigo.salles@nimbus.dev",
+      "codigo": 0,
+      "saida": "Pessoa: rodrigo.salles@nimbus.dev\nCen�rio: desligamento, nenhum acesso esperado\n\nNenhum acesso esperado e nenhum acesso encontrado.\n\nFaltando (0):\n  nenhum\nSobrando (0):\n  nenhum\nDuplicados (0):\n  nenhum\n\nResultado: CONFORME\n",
+      "erro": ""
+    },
+    {
+      "pessoa": "rodrigo.salles@nimbus.dev",
+      "codigo": 0,
+      "saida": "Pessoa: rodrigo.salles@nimbus.dev\nCen�rio: desligamento, nenhum acesso esperado\n\nNenhum acesso esperado e nenhum acesso encontrado.\n\nFaltando (0):\n  nenhum\nSobrando (0):\n  nenhum\nDuplicados (0):\n  nenhum\n\nResultado: CONFORME\n",
+      "erro": ""
+    },
+    {
+      "pessoa": "rodrigo.salles@nimbus.dev",
+      "codigo": 0,
+      "saida": "Pessoa: rodrigo.salles@nimbus.dev\nCen�rio: time dados, cargo analista-de-produto, n�vel pleno\n\nSistema  Acesso          Esperado  Encontrado  Situa��o\n-------  --------------  --------  ----------  --------\ne-mail   conta           sim       1           ok\ngithub   dados           sim       1           ok\nchat     avisos          sim       1           ok\nchat     dados           sim       1           ok\nchat     geral           sim       1           ok\nnuvem    dados-leitura   sim       1           ok\nnuvem    deploy-homolog  sim       1           ok\nnuvem    leitura-basica  sim       1           ok\n\nFaltando (0):\n  nenhum\nSobrando (0):\n  nenhum\nDuplicados (0):\n  nenhum\n\nResultado: CONFORME\n",
+      "erro": ""
+    },
+    {
+      "pessoa": "beatriz.nunes@nimbus.dev",
+      "codigo": 0,
+      "saida": "Pessoa: beatriz.nunes@nimbus.dev\nCen�rio: time plataforma, cargo engenheiro-de-software, n�vel senior, sem acessos sens�veis\n\nSistema  Acesso          Esperado  Encontrado  Situa��o\n-------  --------------  --------  ----------  --------\ne-mail   conta           sim       1           ok\ngithub   plataforma      sim       1           ok\nchat     avisos          sim       1           ok\nchat     geral           sim       1           ok\nchat     plataforma      sim       1           ok\nnuvem    deploy-homolog  sim       1           ok\nnuvem    infra-leitura   sim       1           ok\nnuvem    leitura-basica  sim       1           ok\n\nFaltando (0):\n  nenhum\nSobrando (0):\n  nenhum\nDuplicados (0):\n  nenhum\n\nResultado: CONFORME\n",
+      "erro": ""
+    },
+    {
+      "pessoa": "beatriz.nunes@nimbus.dev",
+      "codigo": 0,
+      "saida": "Pessoa: beatriz.nunes@nimbus.dev\nCen�rio: time plataforma, cargo engenheiro-de-software, n�vel senior, sem acessos sens�veis\n\nSistema  Acesso          Esperado  Encontrado  Situa��o\n-------  --------------  --------  ----------  --------\ne-mail   conta           sim       1           ok\ngithub   plataforma      sim       1           ok\nchat     avisos          sim       1           ok\nchat     geral           sim       1           ok\nchat     plataforma      sim       1           ok\nnuvem    deploy-homolog  sim       1           ok\nnuvem    infra-leitura   sim       1           ok\nnuvem    leitura-basica  sim       1           ok\n\nFaltando (0):\n  nenhum\nSobrando (0):\n  nenhum\nDuplicados (0):\n  nenhum\n\nResultado: CONFORME\n",
+      "erro": ""
+    },
+    {
+      "pessoa": "tiago.prado@nimbus.dev",
+      "codigo": 0,
+      "saida": "Pessoa: tiago.prado@nimbus.dev\nCen�rio: time plataforma, cargo engenheiro-de-software, n�vel senior\n\nSistema  Acesso                      Esperado  Encontrado  Situa��o\n-------  --------------------------  --------  ----------  --------\ne-mail   conta                       sim       1           ok\ngithub   infraestrutura (sens�vel)   sim       1           ok\ngithub   plataforma                  sim       1           ok\nchat     avisos                      sim       1           ok\nchat     geral                       sim       1           ok\nchat     plataforma                  sim       1           ok\nnuvem    deploy-homolog              sim       1           ok\nnuvem    deploy-producao (sens�vel)  sim       1           ok\nnuvem    infra-leitura               sim       1           ok\nnuvem    leitura-basica              sim       1           ok\n\nFaltando (0):\n  nenhum\nSobrando (0):\n  nenhum\nDuplicados (0):\n  nenhum\n\nResultado: CONFORME\n",
+      "erro": ""
+    },
+    {
+      "pessoa": "renata.duarte@nimbus.dev",
+      "codigo": 0,
+      "saida": "Pessoa: renata.duarte@nimbus.dev\nCen�rio: time pagamentos, cargo analista-de-produto, n�vel junior\n\nSistema  Acesso              Esperado  Encontrado  Situa��o\n-------  ------------------  --------  ----------  --------\ne-mail   conta               sim       1           ok\ngithub   pagamentos          sim       1           ok\nchat     avisos              sim       1           ok\nchat     geral               sim       1           ok\nchat     pagamentos          sim       1           ok\nnuvem    leitura-basica      sim       1           ok\nnuvem    pagamentos-leitura  sim       1           ok\n\nFaltando (0):\n  nenhum\nSobrando (0):\n  nenhum\nDuplicados (0):\n  nenhum\n\nResultado: CONFORME\n",
+      "erro": ""
+    },
+    {
+      "pessoa": "marcos.vieira@nimbus.dev",
+      "codigo": 0,
+      "saida": "Pessoa: marcos.vieira@nimbus.dev\nCen�rio: desligamento, nenhum acesso esperado\n\nNenhum acesso esperado e nenhum acesso encontrado.\n\nFaltando (0):\n  nenhum\nSobrando (0):\n  nenhum\nDuplicados (0):\n  nenhum\n\nResultado: CONFORME\n",
+      "erro": ""
+    },
+    {
+      "pessoa": "priscila.alencar@nimbus.dev",
+      "codigo": 0,
+      "saida": "Pessoa: priscila.alencar@nimbus.dev\nCen�rio: desligamento, nenhum acesso esperado\n\nNenhum acesso esperado e nenhum acesso encontrado.\n\nFaltando (0):\n  nenhum\nSobrando (0):\n  nenhum\nDuplicados (0):\n  nenhum\n\nResultado: CONFORME\n",
+      "erro": ""
+    }
+  ],
+  "pedidos": {
+    "Carla Mendes": {
+      "pedido_id": "09f5ac1e-f64f-4165-9d11-b9302624291a",
+      "situacao": "concluido",
+      "pendencia": null,
+      "pedido": {
+        "tipo": "admissao",
+        "pessoa": "Carla Mendes",
+        "time": "risco",
+        "cargo": "engenheiro-de-software",
+        "nivel": "pleno",
+        "email": "carla.mendes@nimbus.dev"
+      },
+      "acessos": {
+        "criados": [
+          "chat:avisos",
+          "chat:geral",
+          "chat:risco",
+          "email:conta",
+          "github:risco",
+          "nuvem:deploy-homolog",
+          "nuvem:leitura-basica",
+          "nuvem:risco-leitura"
+        ],
+        "revogados": []
+      }
+    },
+    "Rodrigo Salles": {
+      "pedido_id": "adeb5fd3-d81b-41a9-a349-61545cfb6c36",
+      "situacao": "concluido",
+      "pendencia": null,
+      "pedido": {
+        "tipo": "admissao",
+        "pessoa": "Rodrigo Salles",
+        "time": "dados",
+        "cargo": "analista-de-produto",
+        "nivel": "pleno",
+        "email": "rodrigo.salles@nimbus.dev"
+      },
+      "acessos": {
+        "criados": [
+          "chat:avisos",
+          "chat:dados",
+          "chat:geral",
+          "email:conta",
+          "github:dados",
+          "nuvem:dados-leitura",
+          "nuvem:deploy-homolog",
+          "nuvem:leitura-basica"
+        ],
+        "revogados": []
+      }
+    },
+    "Beatriz Nunes": {
+      "pedido_id": "c4073456-10cc-41cd-a7d5-5e8677aab5af",
+      "situacao": "concluido",
+      "pendencia": null,
+      "pedido": {
+        "tipo": "admissao",
+        "pessoa": "Beatriz Nunes",
+        "time": "plataforma",
+        "cargo": "engenheiro-de-software",
+        "nivel": "senior",
+        "email": "beatriz.nunes@nimbus.dev"
+      },
+      "acessos": {
+        "criados": [
+          "chat:avisos",
+          "chat:geral",
+          "chat:plataforma",
+          "email:conta",
+          "github:plataforma",
+          "nuvem:deploy-homolog",
+          "nuvem:infra-leitura",
+          "nuvem:leitura-basica"
+        ],
+        "revogados": []
+      }
+    },
+    "Tiago Prado": {
+      "pedido_id": "96594e37-54d6-4c7f-b53a-79d923d3e797",
+      "situacao": "concluido",
+      "pendencia": null,
+      "pedido": {
+        "tipo": "admissao",
+        "pessoa": "Tiago Prado",
+        "time": "plataforma",
+        "cargo": "engenheiro-de-software",
+        "nivel": "senior",
+        "email": "tiago.prado@nimbus.dev"
+      },
+      "acessos": {
+        "criados": [
+          "chat:avisos",
+          "chat:geral",
+          "chat:plataforma",
+          "email:conta",
+          "github:infraestrutura",
+          "github:plataforma",
+          "nuvem:deploy-homolog",
+          "nuvem:deploy-producao",
+          "nuvem:infra-leitura",
+          "nuvem:leitura-basica"
+        ],
+        "revogados": []
+      }
+    },
+    "Renata Duarte": {
+      "pedido_id": "6f5c6e6a-a1ff-47f9-b8ab-25adbfc3ebd9",
+      "situacao": "concluido",
+      "pendencia": null,
+      "pedido": {
+        "tipo": "admissao",
+        "pessoa": "Renata Duarte",
+        "time": "pagamentos",
+        "cargo": "analista-de-produto",
+        "nivel": "junior",
+        "email": "renata.duarte@nimbus.dev"
+      },
+      "acessos": {
+        "criados": [
+          "chat:avisos",
+          "chat:geral",
+          "chat:pagamentos",
+          "email:conta",
+          "github:pagamentos",
+          "nuvem:leitura-basica",
+          "nuvem:pagamentos-leitura"
+        ],
+        "revogados": []
+      }
+    },
+    "Marcos Vieira": {
+      "pedido_id": "bb235323-abf6-4da9-b81f-a1c85546846e",
+      "situacao": "concluido",
+      "pendencia": null,
+      "pedido": {
+        "tipo": "desligamento",
+        "pessoa": "Marcos Vieira",
+        "time": "pagamentos",
+        "cargo": "engenheiro-de-software",
+        "nivel": "senior",
+        "email": "marcos.vieira@nimbus.dev"
+      },
+      "acessos": {
+        "criados": [],
+        "revogados": [
+          "chat:avisos",
+          "chat:geral",
+          "chat:pagamentos",
+          "email:conta",
+          "github:pagamentos",
+          "nuvem:deploy-homolog",
+          "nuvem:deploy-producao",
+          "nuvem:leitura-basica",
+          "nuvem:pagamentos-leitura"
+        ]
+      }
+    },
+    "Priscila Alencar": {
+      "pedido_id": "98ec534a-dfdf-431a-a39e-0dbb5087541b",
+      "situacao": "concluido",
+      "pendencia": null,
+      "pedido": {
+        "tipo": "desligamento",
+        "pessoa": "Priscila Alencar",
+        "time": "dados",
+        "cargo": "engenheiro-de-dados",
+        "nivel": "pleno",
+        "email": "priscila.alencar@nimbus.dev"
+      },
+      "acessos": {
+        "criados": [],
+        "revogados": [
+          "chat:avisos",
+          "chat:dados",
+          "chat:geral",
+          "email:conta",
+          "github:dados",
+          "nuvem:dados-leitura",
+          "nuvem:deploy-homolog",
+          "nuvem:leitura-basica"
+        ]
+      }
+    }
+  },
+  "paralelismo": {
+    "pares": [
+      [
+        "chat",
+        "email"
+      ],
+      [
+        "chat",
+        "github"
+      ],
+      [
+        "chat",
+        "nuvem"
+      ],
+      [
+        "email",
+        "chat"
+      ],
+      [
+        "email",
+        "github"
+      ],
+      [
+        "email",
+        "nuvem"
+      ],
+      [
+        "github",
+        "chat"
+      ],
+      [
+        "github",
+        "email"
+      ],
+      [
+        "github",
+        "nuvem"
+      ],
+      [
+        "nuvem",
+        "chat"
+      ],
+      [
+        "nuvem",
+        "email"
+      ],
+      [
+        "nuvem",
+        "github"
+      ]
+    ],
+    "escritas": [
+      {
+        "seq": 5,
+        "inicio": "2026-12-08T00:00:51.533+00:00",
+        "fim": "2026-12-08T00:00:52.340+00:00",
+        "sistema": "email",
+        "operacao": "criar_conta",
+        "alvo": "carla.mendes@nimbus.dev",
+        "corpo": {
+          "email": "carla.mendes@nimbus.dev"
+        },
+        "status": 201,
+        "efeito": "criado"
+      },
+      {
+        "seq": 6,
+        "inicio": "2026-12-08T00:00:51.544+00:00",
+        "fim": "2026-12-08T00:00:52.341+00:00",
+        "sistema": "github",
+        "operacao": "adicionar_membro",
+        "alvo": "risco:carla.mendes@nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "efeito": "criado"
+      },
+      {
+        "seq": 7,
+        "inicio": "2026-12-08T00:00:51.544+00:00",
+        "fim": "2026-12-08T00:00:52.341+00:00",
+        "sistema": "chat",
+        "operacao": "adicionar_membro",
+        "alvo": "avisos:carla.mendes@nimbus.dev",
+        "corpo": {
+          "email": "carla.mendes@nimbus.dev"
+        },
+        "status": 201,
+        "efeito": "criado"
+      },
+      {
+        "seq": 8,
+        "inicio": "2026-12-08T00:00:51.544+00:00",
+        "fim": "2026-12-08T00:00:52.341+00:00",
+        "sistema": "nuvem",
+        "operacao": "atribuir_papel",
+        "alvo": "carla.mendes@nimbus.dev:deploy-homolog",
+        "corpo": {
+          "email": "carla.mendes@nimbus.dev",
+          "papel": "deploy-homolog"
+        },
+        "status": 201,
+        "efeito": "criado"
+      },
+      {
+        "seq": 11,
+        "inicio": "2026-12-08T00:00:52.371+00:00",
+        "fim": "2026-12-08T00:00:53.179+00:00",
+        "sistema": "chat",
+        "operacao": "adicionar_membro",
+        "alvo": "geral:carla.mendes@nimbus.dev",
+        "corpo": {
+          "email": "carla.mendes@nimbus.dev"
+        },
+        "status": 201,
+        "efeito": "criado"
+      },
+      {
+        "seq": 12,
+        "inicio": "2026-12-08T00:00:52.375+00:00",
+        "fim": "2026-12-08T00:00:53.180+00:00",
+        "sistema": "nuvem",
+        "operacao": "atribuir_papel",
+        "alvo": "carla.mendes@nimbus.dev:leitura-basica",
+        "corpo": {
+          "email": "carla.mendes@nimbus.dev",
+          "papel": "leitura-basica"
+        },
+        "status": 201,
+        "efeito": "criado"
+      },
+      {
+        "seq": 15,
+        "inicio": "2026-12-08T00:00:53.196+00:00",
+        "fim": "2026-12-08T00:00:54.021+00:00",
+        "sistema": "chat",
+        "operacao": "adicionar_membro",
+        "alvo": "risco:carla.mendes@nimbus.dev",
+        "corpo": {
+          "email": "carla.mendes@nimbus.dev"
+        },
+        "status": 201,
+        "efeito": "criado"
+      },
+      {
+        "seq": 16,
+        "inicio": "2026-12-08T00:00:53.201+00:00",
+        "fim": "2026-12-08T00:00:54.021+00:00",
+        "sistema": "nuvem",
+        "operacao": "atribuir_papel",
+        "alvo": "carla.mendes@nimbus.dev:risco-leitura",
+        "corpo": {
+          "email": "carla.mendes@nimbus.dev",
+          "papel": "risco-leitura"
+        },
+        "status": 201,
+        "efeito": "criado"
+      }
+    ]
+  },
+  "falha": {
+    "classe": "AssertionError",
+    "detalhe": "assert {'chamada_sis...ido_extraido'} <= {'conclusao',...olitica', ...}\n  \n  Extra items in the left set:\n  'chamada_sistema'"
+  },
+  "registro_sistemas": [
+    {
+      "seq": 1,
+      "inicio": "2026-12-08T00:00:51.526+00:00",
+      "fim": "2026-12-08T00:00:51.526+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 2,
+      "inicio": "2026-12-08T00:00:51.528+00:00",
+      "fim": "2026-12-08T00:00:51.528+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "risco",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 3,
+      "inicio": "2026-12-08T00:00:51.528+00:00",
+      "fim": "2026-12-08T00:00:51.528+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "avisos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 4,
+      "inicio": "2026-12-08T00:00:51.529+00:00",
+      "fim": "2026-12-08T00:00:51.529+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "carla.mendes@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 5,
+      "inicio": "2026-12-08T00:00:51.533+00:00",
+      "fim": "2026-12-08T00:00:52.340+00:00",
+      "sistema": "email",
+      "operacao": "criar_conta",
+      "alvo": "carla.mendes@nimbus.dev",
+      "corpo": {
+        "email": "carla.mendes@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 6,
+      "inicio": "2026-12-08T00:00:51.544+00:00",
+      "fim": "2026-12-08T00:00:52.341+00:00",
+      "sistema": "github",
+      "operacao": "adicionar_membro",
+      "alvo": "risco:carla.mendes@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "criado"
+    },
+    {
+      "seq": 7,
+      "inicio": "2026-12-08T00:00:51.544+00:00",
+      "fim": "2026-12-08T00:00:52.341+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "avisos:carla.mendes@nimbus.dev",
+      "corpo": {
+        "email": "carla.mendes@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 8,
+      "inicio": "2026-12-08T00:00:51.544+00:00",
+      "fim": "2026-12-08T00:00:52.341+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "carla.mendes@nimbus.dev:deploy-homolog",
+      "corpo": {
+        "email": "carla.mendes@nimbus.dev",
+        "papel": "deploy-homolog"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 9,
+      "inicio": "2026-12-08T00:00:52.366+00:00",
+      "fim": "2026-12-08T00:00:52.366+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 10,
+      "inicio": "2026-12-08T00:00:52.367+00:00",
+      "fim": "2026-12-08T00:00:52.367+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "carla.mendes@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 11,
+      "inicio": "2026-12-08T00:00:52.371+00:00",
+      "fim": "2026-12-08T00:00:53.179+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "geral:carla.mendes@nimbus.dev",
+      "corpo": {
+        "email": "carla.mendes@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 12,
+      "inicio": "2026-12-08T00:00:52.375+00:00",
+      "fim": "2026-12-08T00:00:53.180+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "carla.mendes@nimbus.dev:leitura-basica",
+      "corpo": {
+        "email": "carla.mendes@nimbus.dev",
+        "papel": "leitura-basica"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 13,
+      "inicio": "2026-12-08T00:00:53.190+00:00",
+      "fim": "2026-12-08T00:00:53.190+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "risco",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 14,
+      "inicio": "2026-12-08T00:00:53.191+00:00",
+      "fim": "2026-12-08T00:00:53.191+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "carla.mendes@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 15,
+      "inicio": "2026-12-08T00:00:53.196+00:00",
+      "fim": "2026-12-08T00:00:54.021+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "risco:carla.mendes@nimbus.dev",
+      "corpo": {
+        "email": "carla.mendes@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 16,
+      "inicio": "2026-12-08T00:00:53.201+00:00",
+      "fim": "2026-12-08T00:00:54.021+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "carla.mendes@nimbus.dev:risco-leitura",
+      "corpo": {
+        "email": "carla.mendes@nimbus.dev",
+        "papel": "risco-leitura"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 17,
+      "inicio": "2026-12-08T00:01:20.737+00:00",
+      "fim": "2026-12-08T00:01:20.737+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "avisos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 18,
+      "inicio": "2026-12-08T00:01:20.737+00:00",
+      "fim": "2026-12-08T00:01:20.737+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 19,
+      "inicio": "2026-12-08T00:01:20.737+00:00",
+      "fim": "2026-12-08T00:01:20.737+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "rodrigo.salles@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 20,
+      "inicio": "2026-12-08T00:01:20.738+00:00",
+      "fim": "2026-12-08T00:01:20.738+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "dados",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 21,
+      "inicio": "2026-12-08T00:01:20.743+00:00",
+      "fim": "2026-12-08T00:01:21.560+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "avisos:rodrigo.salles@nimbus.dev",
+      "corpo": {
+        "email": "rodrigo.salles@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 22,
+      "inicio": "2026-12-08T00:01:20.756+00:00",
+      "fim": "2026-12-08T00:01:21.560+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "rodrigo.salles@nimbus.dev:dados-leitura",
+      "corpo": {
+        "email": "rodrigo.salles@nimbus.dev",
+        "papel": "dados-leitura"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 23,
+      "inicio": "2026-12-08T00:01:20.756+00:00",
+      "fim": "2026-12-08T00:01:21.560+00:00",
+      "sistema": "github",
+      "operacao": "adicionar_membro",
+      "alvo": "dados:rodrigo.salles@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "criado"
+    },
+    {
+      "seq": 24,
+      "inicio": "2026-12-08T00:01:20.756+00:00",
+      "fim": "2026-12-08T00:01:21.560+00:00",
+      "sistema": "email",
+      "operacao": "criar_conta",
+      "alvo": "rodrigo.salles@nimbus.dev",
+      "corpo": {
+        "email": "rodrigo.salles@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 25,
+      "inicio": "2026-12-08T00:01:21.578+00:00",
+      "fim": "2026-12-08T00:01:21.578+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "dados",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 26,
+      "inicio": "2026-12-08T00:01:21.586+00:00",
+      "fim": "2026-12-08T00:01:21.586+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "rodrigo.salles@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 27,
+      "inicio": "2026-12-08T00:01:21.597+00:00",
+      "fim": "2026-12-08T00:01:22.405+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "dados:rodrigo.salles@nimbus.dev",
+      "corpo": {
+        "email": "rodrigo.salles@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 28,
+      "inicio": "2026-12-08T00:01:21.598+00:00",
+      "fim": "2026-12-08T00:01:22.405+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "rodrigo.salles@nimbus.dev:deploy-homolog",
+      "corpo": {
+        "email": "rodrigo.salles@nimbus.dev",
+        "papel": "deploy-homolog"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 29,
+      "inicio": "2026-12-08T00:01:22.416+00:00",
+      "fim": "2026-12-08T00:01:22.416+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 30,
+      "inicio": "2026-12-08T00:01:22.417+00:00",
+      "fim": "2026-12-08T00:01:22.417+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "rodrigo.salles@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 31,
+      "inicio": "2026-12-08T00:01:22.426+00:00",
+      "fim": "2026-12-08T00:01:23.228+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "geral:rodrigo.salles@nimbus.dev",
+      "corpo": {
+        "email": "rodrigo.salles@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 32,
+      "inicio": "2026-12-08T00:01:22.426+00:00",
+      "fim": "2026-12-08T00:01:23.229+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "rodrigo.salles@nimbus.dev:leitura-basica",
+      "corpo": {
+        "email": "rodrigo.salles@nimbus.dev",
+        "papel": "leitura-basica"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 33,
+      "inicio": "2026-12-08T00:01:32.586+00:00",
+      "fim": "2026-12-08T00:01:32.586+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 34,
+      "inicio": "2026-12-08T00:01:32.586+00:00",
+      "fim": "2026-12-08T00:01:32.586+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "avisos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 35,
+      "inicio": "2026-12-08T00:01:32.586+00:00",
+      "fim": "2026-12-08T00:01:32.586+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "beatriz.nunes@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 36,
+      "inicio": "2026-12-08T00:01:32.586+00:00",
+      "fim": "2026-12-08T00:01:32.586+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 37,
+      "inicio": "2026-12-08T00:01:32.592+00:00",
+      "fim": "2026-12-08T00:01:33.411+00:00",
+      "sistema": "email",
+      "operacao": "criar_conta",
+      "alvo": "beatriz.nunes@nimbus.dev",
+      "corpo": {
+        "email": "beatriz.nunes@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 38,
+      "inicio": "2026-12-08T00:01:32.605+00:00",
+      "fim": "2026-12-08T00:01:33.412+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "beatriz.nunes@nimbus.dev:deploy-homolog",
+      "corpo": {
+        "email": "beatriz.nunes@nimbus.dev",
+        "papel": "deploy-homolog"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 39,
+      "inicio": "2026-12-08T00:01:32.605+00:00",
+      "fim": "2026-12-08T00:01:33.412+00:00",
+      "sistema": "github",
+      "operacao": "adicionar_membro",
+      "alvo": "plataforma:beatriz.nunes@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "criado"
+    },
+    {
+      "seq": 40,
+      "inicio": "2026-12-08T00:01:32.605+00:00",
+      "fim": "2026-12-08T00:01:33.412+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "avisos:beatriz.nunes@nimbus.dev",
+      "corpo": {
+        "email": "beatriz.nunes@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 41,
+      "inicio": "2026-12-08T00:01:33.439+00:00",
+      "fim": "2026-12-08T00:01:33.439+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "beatriz.nunes@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 42,
+      "inicio": "2026-12-08T00:01:33.439+00:00",
+      "fim": "2026-12-08T00:01:33.439+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 43,
+      "inicio": "2026-12-08T00:01:33.443+00:00",
+      "fim": "2026-12-08T00:01:34.259+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "beatriz.nunes@nimbus.dev:infra-leitura",
+      "corpo": {
+        "email": "beatriz.nunes@nimbus.dev",
+        "papel": "infra-leitura"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 44,
+      "inicio": "2026-12-08T00:01:33.447+00:00",
+      "fim": "2026-12-08T00:01:34.259+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "geral:beatriz.nunes@nimbus.dev",
+      "corpo": {
+        "email": "beatriz.nunes@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 45,
+      "inicio": "2026-12-08T00:01:34.270+00:00",
+      "fim": "2026-12-08T00:01:34.270+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "beatriz.nunes@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 46,
+      "inicio": "2026-12-08T00:01:34.270+00:00",
+      "fim": "2026-12-08T00:01:34.270+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 47,
+      "inicio": "2026-12-08T00:01:34.275+00:00",
+      "fim": "2026-12-08T00:01:35.090+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "beatriz.nunes@nimbus.dev:leitura-basica",
+      "corpo": {
+        "email": "beatriz.nunes@nimbus.dev",
+        "papel": "leitura-basica"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 48,
+      "inicio": "2026-12-08T00:01:34.278+00:00",
+      "fim": "2026-12-08T00:01:35.090+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "plataforma:beatriz.nunes@nimbus.dev",
+      "corpo": {
+        "email": "beatriz.nunes@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 49,
+      "inicio": "2026-12-08T00:01:46.810+00:00",
+      "fim": "2026-12-08T00:01:46.810+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "avisos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 50,
+      "inicio": "2026-12-08T00:01:46.810+00:00",
+      "fim": "2026-12-08T00:01:46.810+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "tiago.prado@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 51,
+      "inicio": "2026-12-08T00:01:46.810+00:00",
+      "fim": "2026-12-08T00:01:46.810+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 52,
+      "inicio": "2026-12-08T00:01:46.811+00:00",
+      "fim": "2026-12-08T00:01:46.811+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 53,
+      "inicio": "2026-12-08T00:01:46.824+00:00",
+      "fim": "2026-12-08T00:01:47.635+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "avisos:tiago.prado@nimbus.dev",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 54,
+      "inicio": "2026-12-08T00:01:46.835+00:00",
+      "fim": "2026-12-08T00:01:47.636+00:00",
+      "sistema": "github",
+      "operacao": "adicionar_membro",
+      "alvo": "plataforma:tiago.prado@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "criado"
+    },
+    {
+      "seq": 55,
+      "inicio": "2026-12-08T00:01:46.836+00:00",
+      "fim": "2026-12-08T00:01:47.636+00:00",
+      "sistema": "email",
+      "operacao": "criar_conta",
+      "alvo": "tiago.prado@nimbus.dev",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 56,
+      "inicio": "2026-12-08T00:01:46.836+00:00",
+      "fim": "2026-12-08T00:01:47.636+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "tiago.prado@nimbus.dev:deploy-homolog",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev",
+        "papel": "deploy-homolog"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 57,
+      "inicio": "2026-12-08T00:01:47.671+00:00",
+      "fim": "2026-12-08T00:01:47.671+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 58,
+      "inicio": "2026-12-08T00:01:47.672+00:00",
+      "fim": "2026-12-08T00:01:47.672+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "tiago.prado@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 59,
+      "inicio": "2026-12-08T00:01:47.680+00:00",
+      "fim": "2026-12-08T00:01:48.495+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "geral:tiago.prado@nimbus.dev",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 60,
+      "inicio": "2026-12-08T00:01:47.680+00:00",
+      "fim": "2026-12-08T00:01:48.495+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "tiago.prado@nimbus.dev:infra-leitura",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev",
+        "papel": "infra-leitura"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 61,
+      "inicio": "2026-12-08T00:01:48.507+00:00",
+      "fim": "2026-12-08T00:01:48.507+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 62,
+      "inicio": "2026-12-08T00:01:48.507+00:00",
+      "fim": "2026-12-08T00:01:48.507+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "tiago.prado@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 63,
+      "inicio": "2026-12-08T00:01:48.512+00:00",
+      "fim": "2026-12-08T00:01:49.323+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "plataforma:tiago.prado@nimbus.dev",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 64,
+      "inicio": "2026-12-08T00:01:48.519+00:00",
+      "fim": "2026-12-08T00:01:49.323+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "tiago.prado@nimbus.dev:leitura-basica",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev",
+        "papel": "leitura-basica"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 65,
+      "inicio": "2026-12-08T00:01:49.691+00:00",
+      "fim": "2026-12-08T00:01:49.691+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "tiago.prado@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 66,
+      "inicio": "2026-12-08T00:01:49.691+00:00",
+      "fim": "2026-12-08T00:01:49.691+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "infraestrutura",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 67,
+      "inicio": "2026-12-08T00:01:49.702+00:00",
+      "fim": "2026-12-08T00:01:50.511+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "tiago.prado@nimbus.dev:deploy-producao",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev",
+        "papel": "deploy-producao"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 68,
+      "inicio": "2026-12-08T00:01:49.702+00:00",
+      "fim": "2026-12-08T00:01:50.511+00:00",
+      "sistema": "github",
+      "operacao": "adicionar_membro",
+      "alvo": "infraestrutura:tiago.prado@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "criado"
+    },
+    {
+      "seq": 69,
+      "inicio": "2026-12-08T00:02:01.943+00:00",
+      "fim": "2026-12-08T00:02:01.943+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "pagamentos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 70,
+      "inicio": "2026-12-08T00:02:01.943+00:00",
+      "fim": "2026-12-08T00:02:01.943+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 71,
+      "inicio": "2026-12-08T00:02:01.944+00:00",
+      "fim": "2026-12-08T00:02:01.944+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "avisos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 72,
+      "inicio": "2026-12-08T00:02:01.944+00:00",
+      "fim": "2026-12-08T00:02:01.944+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "renata.duarte@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 73,
+      "inicio": "2026-12-08T00:02:01.957+00:00",
+      "fim": "2026-12-08T00:02:02.768+00:00",
+      "sistema": "github",
+      "operacao": "adicionar_membro",
+      "alvo": "pagamentos:renata.duarte@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "criado"
+    },
+    {
+      "seq": 74,
+      "inicio": "2026-12-08T00:02:01.970+00:00",
+      "fim": "2026-12-08T00:02:02.769+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "avisos:renata.duarte@nimbus.dev",
+      "corpo": {
+        "email": "renata.duarte@nimbus.dev"
+      },
+      "status": 503,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 75,
+      "inicio": "2026-12-08T00:02:01.971+00:00",
+      "fim": "2026-12-08T00:02:02.769+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "renata.duarte@nimbus.dev:leitura-basica",
+      "corpo": {
+        "email": "renata.duarte@nimbus.dev",
+        "papel": "leitura-basica"
+      },
+      "status": 504,
+      "efeito": "criado"
+    },
+    {
+      "seq": 76,
+      "inicio": "2026-12-08T00:02:01.971+00:00",
+      "fim": "2026-12-08T00:02:02.770+00:00",
+      "sistema": "email",
+      "operacao": "criar_conta",
+      "alvo": "renata.duarte@nimbus.dev",
+      "corpo": {
+        "email": "renata.duarte@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 77,
+      "inicio": "2026-12-08T00:02:02.988+00:00",
+      "fim": "2026-12-08T00:02:02.988+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "avisos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 78,
+      "inicio": "2026-12-08T00:02:02.989+00:00",
+      "fim": "2026-12-08T00:02:02.989+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "renata.duarte@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 79,
+      "inicio": "2026-12-08T00:02:02.999+00:00",
+      "fim": "2026-12-08T00:02:03.810+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "avisos:renata.duarte@nimbus.dev",
+      "corpo": {
+        "email": "renata.duarte@nimbus.dev"
+      },
+      "status": 503,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 80,
+      "inicio": "2026-12-08T00:02:03.003+00:00",
+      "fim": "2026-12-08T00:02:03.003+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "renata.duarte@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 81,
+      "inicio": "2026-12-08T00:02:03.009+00:00",
+      "fim": "2026-12-08T00:02:03.811+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "renata.duarte@nimbus.dev:pagamentos-leitura",
+      "corpo": {
+        "email": "renata.duarte@nimbus.dev",
+        "papel": "pagamentos-leitura"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 82,
+      "inicio": "2026-12-08T00:02:04.229+00:00",
+      "fim": "2026-12-08T00:02:04.229+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "avisos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 83,
+      "inicio": "2026-12-08T00:02:04.236+00:00",
+      "fim": "2026-12-08T00:02:05.050+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "avisos:renata.duarte@nimbus.dev",
+      "corpo": {
+        "email": "renata.duarte@nimbus.dev"
+      },
+      "status": 503,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 84,
+      "inicio": "2026-12-08T00:02:05.857+00:00",
+      "fim": "2026-12-08T00:02:05.857+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "avisos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 85,
+      "inicio": "2026-12-08T00:02:05.863+00:00",
+      "fim": "2026-12-08T00:02:06.663+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "avisos:renata.duarte@nimbus.dev",
+      "corpo": {
+        "email": "renata.duarte@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 86,
+      "inicio": "2026-12-08T00:02:06.670+00:00",
+      "fim": "2026-12-08T00:02:06.670+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 87,
+      "inicio": "2026-12-08T00:02:06.676+00:00",
+      "fim": "2026-12-08T00:02:07.478+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "geral:renata.duarte@nimbus.dev",
+      "corpo": {
+        "email": "renata.duarte@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 88,
+      "inicio": "2026-12-08T00:02:07.483+00:00",
+      "fim": "2026-12-08T00:02:07.484+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "pagamentos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 89,
+      "inicio": "2026-12-08T00:02:07.488+00:00",
+      "fim": "2026-12-08T00:02:08.299+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "pagamentos:renata.duarte@nimbus.dev",
+      "corpo": {
+        "email": "renata.duarte@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 90,
+      "inicio": "2026-12-08T00:02:17.209+00:00",
+      "fim": "2026-12-08T00:02:17.209+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "dados",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 91,
+      "inicio": "2026-12-08T00:02:17.210+00:00",
+      "fim": "2026-12-08T00:02:17.210+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 92,
+      "inicio": "2026-12-08T00:02:17.210+00:00",
+      "fim": "2026-12-08T00:02:17.210+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "marcos.vieira@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 93,
+      "inicio": "2026-12-08T00:02:17.210+00:00",
+      "fim": "2026-12-08T00:02:17.210+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "avisos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 94,
+      "inicio": "2026-12-08T00:02:17.215+00:00",
+      "fim": "2026-12-08T00:02:17.215+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "infraestrutura",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 95,
+      "inicio": "2026-12-08T00:02:17.226+00:00",
+      "fim": "2026-12-08T00:02:18.049+00:00",
+      "sistema": "email",
+      "operacao": "remover_conta",
+      "alvo": "marcos.vieira@nimbus.dev",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 96,
+      "inicio": "2026-12-08T00:02:17.226+00:00",
+      "fim": "2026-12-08T00:02:18.050+00:00",
+      "sistema": "nuvem",
+      "operacao": "remover_atribuicao",
+      "alvo": "atr-1",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 97,
+      "inicio": "2026-12-08T00:02:17.227+00:00",
+      "fim": "2026-12-08T00:02:18.049+00:00",
+      "sistema": "chat",
+      "operacao": "remover_membro",
+      "alvo": "avisos:marcos.vieira@nimbus.dev",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 98,
+      "inicio": "2026-12-08T00:02:17.230+00:00",
+      "fim": "2026-12-08T00:02:17.230+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "pagamentos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 99,
+      "inicio": "2026-12-08T00:02:17.234+00:00",
+      "fim": "2026-12-08T00:02:18.049+00:00",
+      "sistema": "github",
+      "operacao": "remover_membro",
+      "alvo": "pagamentos:marcos.vieira@nimbus.dev",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 100,
+      "inicio": "2026-12-08T00:02:18.075+00:00",
+      "fim": "2026-12-08T00:02:18.075+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 101,
+      "inicio": "2026-12-08T00:02:18.075+00:00",
+      "fim": "2026-12-08T00:02:18.075+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "dados",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 102,
+      "inicio": "2026-12-08T00:02:18.075+00:00",
+      "fim": "2026-12-08T00:02:18.075+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "marcos.vieira@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 103,
+      "inicio": "2026-12-08T00:02:18.079+00:00",
+      "fim": "2026-12-08T00:02:18.079+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "risco",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 104,
+      "inicio": "2026-12-08T00:02:18.089+00:00",
+      "fim": "2026-12-08T00:02:18.089+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 105,
+      "inicio": "2026-12-08T00:02:18.090+00:00",
+      "fim": "2026-12-08T00:02:18.897+00:00",
+      "sistema": "nuvem",
+      "operacao": "remover_atribuicao",
+      "alvo": "atr-2",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 106,
+      "inicio": "2026-12-08T00:02:18.101+00:00",
+      "fim": "2026-12-08T00:02:18.897+00:00",
+      "sistema": "chat",
+      "operacao": "remover_membro",
+      "alvo": "geral:marcos.vieira@nimbus.dev",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 107,
+      "inicio": "2026-12-08T00:02:18.906+00:00",
+      "fim": "2026-12-08T00:02:18.906+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "marcos.vieira@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 108,
+      "inicio": "2026-12-08T00:02:18.906+00:00",
+      "fim": "2026-12-08T00:02:18.906+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "pagamentos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 109,
+      "inicio": "2026-12-08T00:02:18.911+00:00",
+      "fim": "2026-12-08T00:02:19.720+00:00",
+      "sistema": "nuvem",
+      "operacao": "remover_atribuicao",
+      "alvo": "atr-3",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 110,
+      "inicio": "2026-12-08T00:02:18.915+00:00",
+      "fim": "2026-12-08T00:02:19.720+00:00",
+      "sistema": "chat",
+      "operacao": "remover_membro",
+      "alvo": "pagamentos:marcos.vieira@nimbus.dev",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 111,
+      "inicio": "2026-12-08T00:02:19.731+00:00",
+      "fim": "2026-12-08T00:02:19.731+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "marcos.vieira@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 112,
+      "inicio": "2026-12-08T00:02:19.731+00:00",
+      "fim": "2026-12-08T00:02:19.732+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 113,
+      "inicio": "2026-12-08T00:02:19.738+00:00",
+      "fim": "2026-12-08T00:02:20.544+00:00",
+      "sistema": "nuvem",
+      "operacao": "remover_atribuicao",
+      "alvo": "atr-4",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 114,
+      "inicio": "2026-12-08T00:02:19.742+00:00",
+      "fim": "2026-12-08T00:02:19.742+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "risco",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 115,
+      "inicio": "2026-12-08T00:02:20.551+00:00",
+      "fim": "2026-12-08T00:02:20.551+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "marcos.vieira@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 116,
+      "inicio": "2026-12-08T00:02:29.261+00:00",
+      "fim": "2026-12-08T00:02:29.261+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "avisos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 117,
+      "inicio": "2026-12-08T00:02:29.261+00:00",
+      "fim": "2026-12-08T00:02:29.261+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 118,
+      "inicio": "2026-12-08T00:02:29.261+00:00",
+      "fim": "2026-12-08T00:02:29.261+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "dados",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 119,
+      "inicio": "2026-12-08T00:02:29.262+00:00",
+      "fim": "2026-12-08T00:02:29.262+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "priscila.alencar@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 120,
+      "inicio": "2026-12-08T00:02:29.277+00:00",
+      "fim": "2026-12-08T00:02:30.098+00:00",
+      "sistema": "chat",
+      "operacao": "remover_membro",
+      "alvo": "avisos:priscila.alencar@nimbus.dev",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 121,
+      "inicio": "2026-12-08T00:02:29.289+00:00",
+      "fim": "2026-12-08T00:02:30.099+00:00",
+      "sistema": "email",
+      "operacao": "remover_conta",
+      "alvo": "priscila.alencar@nimbus.dev",
+      "corpo": null,
+      "status": 503,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 122,
+      "inicio": "2026-12-08T00:02:29.289+00:00",
+      "fim": "2026-12-08T00:02:30.098+00:00",
+      "sistema": "github",
+      "operacao": "remover_membro",
+      "alvo": "dados:priscila.alencar@nimbus.dev",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 123,
+      "inicio": "2026-12-08T00:02:29.289+00:00",
+      "fim": "2026-12-08T00:02:30.099+00:00",
+      "sistema": "nuvem",
+      "operacao": "remover_atribuicao",
+      "alvo": "atr-5",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 124,
+      "inicio": "2026-12-08T00:02:30.106+00:00",
+      "fim": "2026-12-08T00:02:30.106+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "dados",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 125,
+      "inicio": "2026-12-08T00:02:30.114+00:00",
+      "fim": "2026-12-08T00:02:30.114+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "infraestrutura",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 126,
+      "inicio": "2026-12-08T00:02:30.114+00:00",
+      "fim": "2026-12-08T00:02:30.114+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "priscila.alencar@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 127,
+      "inicio": "2026-12-08T00:02:30.118+00:00",
+      "fim": "2026-12-08T00:02:30.938+00:00",
+      "sistema": "chat",
+      "operacao": "remover_membro",
+      "alvo": "dados:priscila.alencar@nimbus.dev",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 128,
+      "inicio": "2026-12-08T00:02:30.127+00:00",
+      "fim": "2026-12-08T00:02:30.127+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "pagamentos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 129,
+      "inicio": "2026-12-08T00:02:30.127+00:00",
+      "fim": "2026-12-08T00:02:30.938+00:00",
+      "sistema": "nuvem",
+      "operacao": "remover_atribuicao",
+      "alvo": "atr-6",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 130,
+      "inicio": "2026-12-08T00:02:30.130+00:00",
+      "fim": "2026-12-08T00:02:30.130+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 131,
+      "inicio": "2026-12-08T00:02:30.134+00:00",
+      "fim": "2026-12-08T00:02:30.134+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "risco",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 132,
+      "inicio": "2026-12-08T00:02:30.314+00:00",
+      "fim": "2026-12-08T00:02:30.314+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 133,
+      "inicio": "2026-12-08T00:02:30.320+00:00",
+      "fim": "2026-12-08T00:02:31.140+00:00",
+      "sistema": "email",
+      "operacao": "remover_conta",
+      "alvo": "priscila.alencar@nimbus.dev",
+      "corpo": null,
+      "status": 503,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 134,
+      "inicio": "2026-12-08T00:02:30.950+00:00",
+      "fim": "2026-12-08T00:02:30.950+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 135,
+      "inicio": "2026-12-08T00:02:30.950+00:00",
+      "fim": "2026-12-08T00:02:30.950+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "priscila.alencar@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 136,
+      "inicio": "2026-12-08T00:02:30.957+00:00",
+      "fim": "2026-12-08T00:02:31.760+00:00",
+      "sistema": "chat",
+      "operacao": "remover_membro",
+      "alvo": "geral:priscila.alencar@nimbus.dev",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 137,
+      "inicio": "2026-12-08T00:02:30.961+00:00",
+      "fim": "2026-12-08T00:02:31.761+00:00",
+      "sistema": "nuvem",
+      "operacao": "remover_atribuicao",
+      "alvo": "atr-7",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 138,
+      "inicio": "2026-12-08T00:02:31.561+00:00",
+      "fim": "2026-12-08T00:02:31.561+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 139,
+      "inicio": "2026-12-08T00:02:31.567+00:00",
+      "fim": "2026-12-08T00:02:32.368+00:00",
+      "sistema": "email",
+      "operacao": "remover_conta",
+      "alvo": "priscila.alencar@nimbus.dev",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 140,
+      "inicio": "2026-12-08T00:02:31.769+00:00",
+      "fim": "2026-12-08T00:02:31.769+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "pagamentos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 141,
+      "inicio": "2026-12-08T00:02:31.770+00:00",
+      "fim": "2026-12-08T00:02:31.770+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "priscila.alencar@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 142,
+      "inicio": "2026-12-08T00:02:31.775+00:00",
+      "fim": "2026-12-08T00:02:31.775+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 143,
+      "inicio": "2026-12-08T00:02:31.792+00:00",
+      "fim": "2026-12-08T00:02:31.792+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "risco",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    }
+  ]
+}

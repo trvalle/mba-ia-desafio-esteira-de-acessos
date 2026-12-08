@@ -1,0 +1,15 @@
+{
+  "data": "2026-12-08T00:09:26.983297+00:00",
+  "commit": "d61eb781fb17299bf596bbb3de73f9c66393a878",
+  "clone": "F:/MBA/validacao-esteira-limpa",
+  "uv_sync_locked": 0,
+  "pytest": {
+    "aprovados": 31,
+    "ignorados": 1,
+    "avisos": 2,
+    "duracao_segundos": 2.77
+  },
+  "ruff": 0,
+  "limite": "teste de integracao executado separadamente; Gemini pendente. Os dois avisos sao deprecacoes Starlette/httpx/anyio.",
+  "revalidacao": "clone atualizado por fast-forward; uv sync --locked, pytest e ruff retornaram 0"
+}

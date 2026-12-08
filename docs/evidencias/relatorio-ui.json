@@ -1,0 +1,20 @@
+{
+  "data": "2026-12-08T00:14:30.588199+00:00",
+  "navegador": "Microsoft Edge Chromium headless via Playwright",
+  "status": "PASS",
+  "verificacoes": [
+    "desktop1440 e mobile390 inspecionados",
+    "tablet768 sem overflow",
+    "modo leigo/tecnico",
+    "tema claro/escuro",
+    "busca C05",
+    "filtro status parcial",
+    "filtro categoria",
+    "limpar filtros",
+    "copiar comando ou selecao fallback",
+    "botao imprimir e CSS print",
+    "links locais existentes"
+  ],
+  "erros_js": [],
+  "limite": "Links externos nao foram todos visitados; sem teste real de dialogo de impressora. Primeira tentativa do teste usou valor incorreto de select; corrigida para label Parcial."
+}
