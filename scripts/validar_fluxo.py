@@ -213,7 +213,31 @@ class Avaliacao:
     @staticmethod
     def pendente(pedido, tipo):
         assert pedido["situacao"] == "aguardando_resposta"
-        assert pedido["pendencia"]["tipo"] == tipo
+        pendencia = pedido["pendencia"]
+        assert pendencia["tipo"] == tipo
+        assert isinstance(pendencia.get("id"), str) and pendencia["id"].strip()
+        assert isinstance(pendencia.get("mensagem"), str) and pendencia["mensagem"].strip()
+        if tipo == "aprovacao":
+            assert pendencia.get("gestor"), "Aprovação deve identificar o gestor"
+            assert isinstance(pendencia.get("acessos"), list) and pendencia["acessos"]
+            recursos = {(a["sistema"], a["recurso"]) for a in pendencia["acessos"]}
+            # Ambos os pedidos sensíveis deste roteiro são Plataforma/sênior.
+            assert recursos == {("github", "infraestrutura"), ("nuvem", "deploy-producao")}
+
+    @staticmethod
+    def estruturado(pedido, pessoa, time=None, cargo=None, nivel=None, tipo="admissao"):
+        esperado = {"tipo": tipo, "pessoa": pessoa}
+        if tipo == "admissao":
+            esperado.update(time=time, cargo=cargo, nivel=nivel)
+        assert isinstance(pedido["pedido"], dict)
+        assert all(pedido["pedido"].get(k) == v for k, v in esperado.items()), (
+            f"Pedido estruturado divergente: esperado {esperado}, recebido {pedido['pedido']}"
+        )
+
+    @staticmethod
+    def trilha_preservada(antes, depois):
+        assert antes, "Trilha anterior ao reinício está vazia"
+        assert depois == antes, "Trilha mudou ou perdeu registros após reinício"
 
     @staticmethod
     def concluido(pedido):
@@ -270,11 +294,11 @@ class Avaliacao:
         )
 
     def passo2(self):
-        self.concluido(
-            self.pedido(
-                "Admissão da Carla Mendes, engenheira de software plena no time de Risco, início em 10/03."
-            )
+        carla = self.pedido(
+            "Admissão da Carla Mendes, engenheira de software plena no time de Risco, início em 10/03."
         )
+        self.concluido(carla)
+        self.estruturado(carla, "Carla Mendes", "risco", "engenheiro-de-software", "pleno")
         self.verificar("carla.mendes@nimbus.dev", "risco", "engenheiro-de-software", "pleno")
         registro = self.requisicao("GET", "/admin/registro", base=SISTEMAS)
         escritas = [r for r in registro if r.get("efeito") == "criado"]
@@ -293,6 +317,7 @@ class Avaliacao:
             "Admissão do Rodrigo Salles como analista de produto pleno, começa semana que vem."
         )
         self.pendente(self.rodrigo, "dado_faltante")
+        self.estruturado(self.rodrigo, "Rodrigo Salles", None, "analista-de-produto", "pleno")
         self.estado("rodrigo.salles@nimbus.dev")
         self.verificar("rodrigo.salles@nimbus.dev")
 
@@ -302,6 +327,7 @@ class Avaliacao:
         self.verificar("rodrigo.salles@nimbus.dev")
         self.rodrigo = self.responder(self.rodrigo, {"texto": "É do time de Dados"})
         self.concluido(self.rodrigo)
+        self.estruturado(self.rodrigo, "Rodrigo Salles", "dados", "analista-de-produto", "pleno")
         self.verificar("rodrigo.salles@nimbus.dev", "dados", "analista-de-produto", "pleno")
 
     def passo5(self):
@@ -309,6 +335,9 @@ class Avaliacao:
             "Admissão da Beatriz Nunes, engenheira de software sênior no time de Plataforma, entra dia 01/04."
         )
         self.pendente(self.beatriz, "aprovacao")
+        self.estruturado(
+            self.beatriz, "Beatriz Nunes", "plataforma", "engenheiro-de-software", "senior"
+        )
         assert "Sofia Arantes" in json.dumps(self.beatriz["pendencia"], ensure_ascii=False)
         self.verificar(
             "beatriz.nunes@nimbus.dev", "plataforma", "engenheiro-de-software", "senior", True
@@ -325,6 +354,10 @@ class Avaliacao:
             "Admissão do Tiago Prado, engenheiro de software sênior no time de Plataforma."
         )
         self.pendente(self.tiago, "aprovacao")
+        self.estruturado(
+            self.tiago, "Tiago Prado", "plataforma", "engenheiro-de-software", "senior"
+        )
+        trilha_antes = self.requisicao("GET", f"/pedidos/{self.tiago['pedido_id']}/trilha")
         if self.args.api_externa:
             self.atual["limitacao"] = "Reinício NÃO executado: API externa. Este passo é parcial."
         else:
@@ -333,6 +366,9 @@ class Avaliacao:
             self.iniciar("api", "esteira.api", self.args.porta)
         retomado = self.contrato(self.requisicao("GET", f"/pedidos/{self.tiago['pedido_id']}"))
         assert retomado == self.tiago, "Pedido mudou após reinício"
+        self.trilha_preservada(
+            trilha_antes, self.requisicao("GET", f"/pedidos/{self.tiago['pedido_id']}/trilha")
+        )
         self.concluido(self.responder(retomado, {"aprovado": True}))
         self.verificar("tiago.prado@nimbus.dev", "plataforma", "engenheiro-de-software", "senior")
         antes = self.estado("tiago.prado@nimbus.dev")
@@ -353,11 +389,11 @@ class Avaliacao:
                 "nuvem": {"modo": "grava_e_falha", "vezes": 1},
             }
         )
-        self.concluido(
-            self.pedido(
-                "Admissão da Renata Duarte, analista de produto júnior no time de Pagamentos."
-            )
+        renata = self.pedido(
+            "Admissão da Renata Duarte, analista de produto júnior no time de Pagamentos."
         )
+        self.concluido(renata)
+        self.estruturado(renata, "Renata Duarte", "pagamentos", "analista-de-produto", "junior")
         self.verificar("renata.duarte@nimbus.dev", "pagamentos", "analista-de-produto", "junior")
         self.estado("renata.duarte@nimbus.dev")
         assert all(
@@ -367,13 +403,17 @@ class Avaliacao:
 
     def passo9(self):
         self.falhas({"chat": {"modo": "nenhum"}, "nuvem": {"modo": "nenhum"}})
-        self.concluido(self.pedido("Desligamento do Marcos Vieira, último dia 30/04."))
+        marcos = self.pedido("Desligamento do Marcos Vieira, último dia 30/04.")
+        self.concluido(marcos)
+        self.estruturado(marcos, "Marcos Vieira", tipo="desligamento")
         self.verificar("marcos.vieira@nimbus.dev")
         assert self.estado("priscila.alencar@nimbus.dev") == self.inicial_priscila
 
     def passo10(self):
         self.falhas({"email": {"modo": "indisponivel", "vezes": 2}})
-        self.concluido(self.pedido("Desligamento da Priscila Alencar."))
+        priscila = self.pedido("Desligamento da Priscila Alencar.")
+        self.concluido(priscila)
+        self.estruturado(priscila, "Priscila Alencar", tipo="desligamento")
         self.verificar("priscila.alencar@nimbus.dev")
 
     def passo11(self):
@@ -381,6 +421,12 @@ class Avaliacao:
         assert trilha and all({"horario", "etapa", "detalhe"} <= item.keys() for item in trilha)
         etapas = {item["etapa"] for item in trilha}
         assert {"pedido_estruturado", "decisao_gestor", "sistema_http"} <= etapas
+        decisoes = [item["detalhe"] for item in trilha if item["etapa"] == "decisao_gestor"]
+        assert any(
+            d.get("pendencia_id") == self.tiago["pendencia"]["id"]
+            and d.get("resposta", {}).get("aprovado") is True
+            for d in decisoes
+        ), "Trilha não comprova aprovação verdadeira da pendência do Tiago"
         chamadas = [item["detalhe"] for item in trilha if item["etapa"] == "sistema_http"]
         assert all(
             {"metodo", "url", "corpo", "status", "resultado"} <= item.keys() for item in chamadas
