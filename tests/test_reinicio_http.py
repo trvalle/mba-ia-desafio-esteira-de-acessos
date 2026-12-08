@@ -22,7 +22,9 @@ RAIZ = Path(__file__).resolve().parents[1]
 def test_reinicio_processo_http(tmp_path):
     evidencia = {
         "inicio": datetime.now(timezone.utc).isoformat(),
-        "commit": subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=RAIZ, text=True).strip(),
+        "commit": subprocess.check_output(
+            ["git", "rev-parse", "HEAD"], cwd=RAIZ, text=True
+        ).strip(),
         "adk": version("google-adk"),
         "porta_api": 8088,
         "limites": "BaseLlm controlado; Gemini NOT RUN; porta alternativa 8088, não oficial 8000",
@@ -57,8 +59,11 @@ def test_reinicio_processo_http(tmp_path):
             "SISTEMAS_URL": "http://127.0.0.1:8100",
         }
         processo = subprocess.Popen(
-            [sys.executable, *argumentos], cwd=RAIZ, env=ambiente,
-            stdout=log, stderr=subprocess.STDOUT,
+            [sys.executable, *argumentos],
+            cwd=RAIZ,
+            env=ambiente,
+            stdout=log,
+            stderr=subprocess.STDOUT,
             creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
         )
         processos.append(processo)
@@ -72,25 +77,36 @@ def test_reinicio_processo_http(tmp_path):
 
     try:
         for porta in (8100, 8765, 8088):
-            assert not ocupado(porta), f"Porta {porta} ocupada; execução abortada sem alterar serviços externos"
+            assert not ocupado(porta), (
+                f"Porta {porta} ocupada; execução abortada sem alterar serviços externos"
+            )
         iniciar("sistemas", ["-m", "nimbus.sistemas"], 8100)
         iniciar("mcp", ["-m", "nimbus.diretorio_mcp"], 8765)
         comando_api = [
-            "-m", "uvicorn", "tests.app_http_controlada:criar_app_controlada", "--factory",
-            "--host", "127.0.0.1", "--port", "8088",
+            "-m",
+            "uvicorn",
+            "tests.app_http_controlada:criar_app_controlada",
+            "--factory",
+            "--host",
+            "127.0.0.1",
+            "--port",
+            "8088",
         ]
         api1 = iniciar("api1", comando_api, 8088)
         with httpx.Client(base_url="http://127.0.0.1:8088", timeout=120) as cliente:
             estrutura = {
-                "tipo": "admissao", "pessoa": "Tiago Prado", "time": "plataforma",
-                "cargo": "engenheiro-de-software", "nivel": "senior",
+                "tipo": "admissao",
+                "pessoa": "Tiago Prado",
+                "time": "plataforma",
+                "cargo": "engenheiro-de-software",
+                "nivel": "senior",
             }
             resposta = cliente.post("/pedidos", json={"texto": json.dumps(estrutura)})
             assert resposta.status_code == 201
             pedido = resposta.json()
             assert pedido["situacao"] == "aguardando_resposta"
             assert pedido["pendencia"]["tipo"] == "aprovacao"
-            caminho = f'/pedidos/{pedido["pedido_id"]}'
+            caminho = f"/pedidos/{pedido['pedido_id']}"
             trilha = cliente.get(caminho + "/trilha").json()
             evidencia["pedido_antes"] = pedido
             evidencia["trilha_antes"] = trilha
@@ -111,9 +127,24 @@ def test_reinicio_processo_http(tmp_path):
             assert resposta.json()["situacao"] == "concluido"
             evidencia["pedido_depois"] = resposta.json()
             resultado = subprocess.run(
-                [sys.executable, "-m", "nimbus.verificar", "--pessoa", "tiago.prado@nimbus.dev",
-                 "--time", "plataforma", "--cargo", "engenheiro-de-software", "--nivel", "senior"],
-                cwd=RAIZ, capture_output=True, text=True, encoding="utf-8", errors="replace",
+                [
+                    sys.executable,
+                    "-m",
+                    "nimbus.verificar",
+                    "--pessoa",
+                    "tiago.prado@nimbus.dev",
+                    "--time",
+                    "plataforma",
+                    "--cargo",
+                    "engenheiro-de-software",
+                    "--nivel",
+                    "senior",
+                ],
+                cwd=RAIZ,
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
                 timeout=30,
             )
             evidencia["verificador"] = {"codigo": resultado.returncode, "saida": resultado.stdout}
