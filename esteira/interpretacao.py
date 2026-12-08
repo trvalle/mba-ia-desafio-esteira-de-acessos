@@ -22,7 +22,13 @@ Auditar = Callable[[str, dict[str, Any]], Awaitable[None]]
 
 
 class PedidoExtraido(BaseModel):
-    model_config = ConfigDict(extra="forbid")
+    # O response_schema usado pelo ADK não aceita additionalProperties na
+    # Developer API. Omitimos essa keyword apenas no schema enviado; a validação
+    # Pydantic local continua rejeitando campos extras retornados pelo modelo.
+    model_config = ConfigDict(
+        extra="forbid",
+        json_schema_extra=lambda schema: schema.pop("additionalProperties", None),
+    )
 
     tipo: Literal["admissao", "desligamento"] | None = None
     pessoa: str | None = None
