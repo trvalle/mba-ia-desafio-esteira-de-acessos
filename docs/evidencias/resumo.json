@@ -224,8 +224,8 @@
     },
     {
       "nome": "Publicação main",
-      "status": "NOT RUN",
-      "detalhe": "Commits locais prontos; publicação após documentação."
+      "status": "PASS",
+      "detalhe": "Commit3760249 confirmado na main por git ls-remote e API GitHub. evidencias/publicacao.json; commits seguintes apenas consolidam esta evidência."
     }
   ],
   "limitacoes": [

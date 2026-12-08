@@ -59,7 +59,7 @@ Material pessoal de estudo: [relatório HTML](relatorio-final.html).
 Não há implementação conhecida faltante. Serviços próprios encerrados; nenhuma
 entrega foi enviada ao professor. Para submissão, entregar link do fork público na
 `main`, com README e código. HTML é complementar. A referência remota confirmada
-é registrada em `evidencias/publicacao.json` após publicação.
+está registrada em `evidencias/publicacao.json`, confirmada por Git e API GitHub.
 
 ## Decisões e limites
 
