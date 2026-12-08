@@ -22,7 +22,6 @@ import httpx
 from dotenv import load_dotenv
 
 RAIZ = Path(__file__).resolve().parents[1]
-API = "http://localhost:8000"
 SISTEMAS = "http://localhost:8100"
 
 
@@ -37,6 +36,7 @@ class Bloqueio(RuntimeError):
 class Avaliacao:
     def __init__(self, args):
         self.args = args
+        self.api = f"http://localhost:{args.porta}"
         self.proprios = {}
         self.atual = None
         self.http = httpx.Client(timeout=httpx.Timeout(1800, connect=10))
@@ -46,6 +46,8 @@ class Avaliacao:
             "etapas": [],
             "processos": [],
             "api_externa": args.api_externa,
+            "porta_api": args.porta,
+            "configuracao_oficial": args.porta == 8000,
         }
         self.chave = os.getenv("GOOGLE_API_KEY", "")
 
@@ -81,7 +83,8 @@ class Avaliacao:
             )
         return resultado
 
-    def requisicao(self, metodo, caminho, corpo=None, status=200, base=API):
+    def requisicao(self, metodo, caminho, corpo=None, status=200, base=None):
+        base = base or self.api
         resposta = self.http.request(metodo, base + caminho, json=corpo)
         try:
             conteudo = resposta.json()
@@ -114,18 +117,19 @@ class Avaliacao:
         if self.porta_aberta(porta):
             if nome == "api" and not self.args.api_externa:
                 raise Bloqueio(
-                    "API já está na porta 8000. Encerre-a para permitir o teste real de reinício, ou use --api-externa (validação parcial)."
+                    "API já está na porta configurada. Encerre-a para permitir o teste real de reinício, ou use --api-externa (validação parcial)."
                 )
             self.evidencia["processos"].append(
                 {"nome": nome, "acao": "reutilizado", "porta": porta}
             )
             return
         if nome == "api" and self.args.api_externa:
-            raise Bloqueio("--api-externa exige API já ativa na porta 8000.")
+            raise Bloqueio("--api-externa exige API já ativa na porta configurada.")
         ambiente = os.environ.copy()
         ambiente.update({"SISTEMAS_URL": SISTEMAS, "DIRETORIO_URL": "http://localhost:8765/mcp"})
         if nome == "api":
             ambiente["ESTEIRA_DATA_DIR"] = str(self.dados_api)
+            ambiente["ESTEIRA_PORT"] = str(self.args.porta)
         processo = subprocess.Popen(
             [sys.executable, "-m", modulo],
             cwd=RAIZ,
@@ -232,16 +236,16 @@ class Avaliacao:
                 "GOOGLE_API_KEY ausente. Preencha .env com chave Google AI Studio; nenhuma chamada ao Gemini foi feita."
             )
         # Conferir posse antes de iniciar serviços ou resetar os sistemas.
-        if self.porta_aberta(8000) and not self.args.api_externa:
+        if self.porta_aberta(self.args.porta) and not self.args.api_externa:
             raise Bloqueio(
-                "API externa na porta 8000: encerre-a para testar reinício com posse, ou use --api-externa (parcial)."
+                "API externa na porta configurada: encerre-a para testar reinício com posse, ou use --api-externa (parcial)."
             )
         self.dados_api = (
             RAIZ / "var" / "validacao-real" / datetime.now().strftime("%Y%m%d-%H%M%S-%f")
         )
         self.iniciar("sistemas", "nimbus.sistemas", 8100)
         self.iniciar("diretorio", "nimbus.diretorio_mcp", 8765)
-        self.iniciar("api", "esteira.api", 8000)
+        self.iniciar("api", "esteira.api", self.args.porta)
         self.requisicao("GET", "/openapi.json")
         self.requisicao("POST", "/admin/reset", base=SISTEMAS)
         self.inicial_marcos = self.estado("marcos.vieira@nimbus.dev")
@@ -314,7 +318,7 @@ class Avaliacao:
             self.atual["limitacao"] = "Reinício NÃO executado: API externa. Este passo é parcial."
         else:
             self.parar("api")
-            self.iniciar("api", "esteira.api", 8000)
+            self.iniciar("api", "esteira.api", self.args.porta)
         retomado = self.contrato(self.requisicao("GET", f"/pedidos/{self.tiago['pedido_id']}"))
         assert retomado == self.tiago, "Pedido mudou após reinício"
         self.concluido(self.responder(retomado, {"aprovado": True}))
@@ -473,16 +477,22 @@ class Avaliacao:
                 else "falhou"
                 if codigo
                 else "parcial"
-                if self.args.api_externa
+                if self.args.api_externa or self.args.porta != 8000
                 else "aprovado"
             )
             self.salvar()
             print(f"Resultado: {self.evidencia['resultado']}. Evidência: {self.args.saida}")
-        return codigo or (3 if self.args.api_externa else 0)
+        return codigo or (3 if self.args.api_externa or self.args.porta != 8000 else 0)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--porta",
+        type=int,
+        default=8000,
+        help="Porta da API; padrão oficial 8000. 8088 para validação local autorizada.",
+    )
     parser.add_argument(
         "--api-externa", action="store_true", help="Não reinicia API: resultado sempre parcial"
     )

@@ -157,7 +157,13 @@ def criar_app(
 
 
 def main():
-    uvicorn.run("esteira.api:criar_app", factory=True, host="127.0.0.1", port=8000)
+    load_dotenv()
+    uvicorn.run(
+        "esteira.api:criar_app",
+        factory=True,
+        host="127.0.0.1",
+        port=int(os.getenv("ESTEIRA_PORT", "8000")),
+    )
 
 
 if __name__ == "__main__":
