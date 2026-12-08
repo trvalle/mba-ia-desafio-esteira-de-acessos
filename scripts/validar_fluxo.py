@@ -179,6 +179,17 @@ class Avaliacao:
             }
         )
 
+    def aguardar_porta_livre(self, porta):
+        """Aguarda o SO liberar o listener de um processo próprio já encerrado."""
+        limite = time.monotonic() + 10
+        while self.porta_aberta(porta):
+            if time.monotonic() >= limite:
+                raise Bloqueio(
+                    f"Porta {porta} continuou ocupada após encerrar a API própria; "
+                    "nenhum processo externo foi interrompido."
+                )
+            time.sleep(0.1)
+
     def pedido(self, texto):
         return self.contrato(self.requisicao("POST", "/pedidos", {"texto": texto}, status=201))
 
@@ -318,6 +329,7 @@ class Avaliacao:
             self.atual["limitacao"] = "Reinício NÃO executado: API externa. Este passo é parcial."
         else:
             self.parar("api")
+            self.aguardar_porta_livre(self.args.porta)
             self.iniciar("api", "esteira.api", self.args.porta)
         retomado = self.contrato(self.requisicao("GET", f"/pedidos/{self.tiago['pedido_id']}"))
         assert retomado == self.tiago, "Pedido mudou após reinício"
