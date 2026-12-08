@@ -9,17 +9,23 @@ dependencies = [
     "mcp>=1.20,<2",
     "pydantic",
     "httpx",
+    "google-adk==2.16.0",
+    "python-dotenv>=1,<2",
+    "aiosqlite>=0.21,<1",
 ]
 
 [dependency-groups]
 dev = [
     "pytest",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.6",
 ]
 
 [project.scripts]
 nimbus-sistemas = "nimbus.sistemas:main"
 nimbus-diretorio = "nimbus.diretorio_mcp:main"
 nimbus-verificar = "nimbus.verificar:main"
+esteira-api = "esteira.api:main"
 
 [build-system]
 requires = ["uv_build"]
@@ -27,6 +33,15 @@ build-backend = "uv_build"
 
 [tool.uv.build-backend]
 module-root = ""
+module-name = ["nimbus", "esteira"]
 
 [tool.pytest.ini_options]
-testpaths = ["testes"]
+testpaths = ["testes", "tests"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
