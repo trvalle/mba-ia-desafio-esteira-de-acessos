@@ -1,0 +1,115 @@
+{
+  "commit": "8ab9edc66be30db2c99e3ec30ddb5e3435a2b3fc",
+  "inicio": "2026-12-08T00:55:56.278675+00:00",
+  "ambiente": "python:3.12-slim; container isolado sem portas publicadas ou mounts",
+  "escopo": "Revalidação após correção do output schema; nenhuma leitura de .env ou chamada Gemini pelo harness",
+  "comandos": [
+    {
+      "comando": [
+        "uv",
+        "sync",
+        "--frozen"
+      ],
+      "NIMBUS_INTEGRACAO": null,
+      "codigo": 0,
+      "stdout": "",
+      "stderr": "Checked 60 packages in 0.48ms\n"
+    },
+    {
+      "comando": [
+        "uv",
+        "run",
+        "pytest",
+        "-q"
+      ],
+      "NIMBUS_INTEGRACAO": null,
+      "codigo": 0,
+      "stdout": "...........................................sssssssss.............s...... [ 84%]\n.............                                                            [100%]\n=============================== warnings summary ===============================\n.venv/lib/python3.12/site-packages/fastapi/testclient.py:1\n  /tmp/projeto/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n.venv/lib/python3.12/site-packages/starlette/testclient.py:53\n  /tmp/projeto/.venv/lib/python3.12/site-packages/starlette/testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.\n    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n75 passed, 10 skipped, 2 warnings in 3.40s\n",
+      "stderr": ""
+    },
+    {
+      "comando": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "esteira",
+        "scripts",
+        "tests"
+      ],
+      "NIMBUS_INTEGRACAO": null,
+      "codigo": 0,
+      "stdout": "All checks passed!\n",
+      "stderr": ""
+    },
+    {
+      "comando": [
+        "uv",
+        "run",
+        "ruff",
+        "format",
+        "--check",
+        "esteira",
+        "scripts",
+        "tests"
+      ],
+      "NIMBUS_INTEGRACAO": null,
+      "codigo": 0,
+      "stdout": "21 files already formatted\n",
+      "stderr": ""
+    },
+    {
+      "comando": [
+        "uv",
+        "run",
+        "pytest",
+        "tests/test_integracao.py",
+        "tests/test_falhas_revisita.py",
+        "-q"
+      ],
+      "NIMBUS_INTEGRACAO": "1",
+      "codigo": 0,
+      "stdout": ".................................                                        [100%]\n=============================== warnings summary ===============================\n.venv/lib/python3.12/site-packages/fastapi/testclient.py:1\n  /tmp/projeto/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n.venv/lib/python3.12/site-packages/starlette/testclient.py:53\n  /tmp/projeto/.venv/lib/python3.12/site-packages/starlette/testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.\n    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]\n\ntests/test_integracao.py: 39 warnings\n  /usr/local/lib/python3.12/contextlib.py:105: DeprecationWarning: Use `streamable_http_client` instead.\n    self.gen = func(*args, **kwds)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n33 passed, 41 warnings in 42.89s\n",
+      "stderr": ""
+    },
+    {
+      "comando": [
+        "uv",
+        "run",
+        "pytest",
+        "tests/test_reinicio_http.py",
+        "-q"
+      ],
+      "NIMBUS_INTEGRACAO": "1",
+      "codigo": 0,
+      "stdout": ".                                                                        [100%]\n1 passed in 7.19s\n",
+      "stderr": ""
+    }
+  ],
+  "status": "PASS",
+  "fim": "2026-12-08T00:56:51.809445+00:00",
+  "artefatos_recolhidos": [
+    "integracao-local.json",
+    "reinicio-http.json",
+    "revisita-email-lento.json",
+    "revisita-email-grava_e_falha.json",
+    "revisita-github-lento.json",
+    "revisita-github-grava_e_falha.json",
+    "revisita-chat-lento.json",
+    "revisita-chat-grava_e_falha.json",
+    "revisita-nuvem-lento.json",
+    "revisita-nuvem-grava_e_falha.json"
+  ],
+  "testes_distintos": {
+    "offline": 75,
+    "opt_in": 10,
+    "total": 85,
+    "observacao": "33 da rodada integração incluem 24 offline já contados, mais 9 opt-in; reinício HTTP adiciona 1 opt-in."
+  },
+  "isolamento": {},
+  "container_mantido": "Ativo aguardando limpeza pelo coordenador; serviços próprios encerrados.",
+  "preservados_sha256": {
+    "fluxo-real.json": "b94c26135f90c7c80001a59945a56c0423923c025591a0f7c1e9f378201a2d1a",
+    "revisita-suite-isolada.json": "6d022e763755514fc9f924d1ebbabe9e6d95b9557d566445dadab2e6f8b15c99"
+  }
+}

@@ -1,191 +1,191 @@
 {
-  "commit": "d61eb781fb17299bf596bbb3de73f9c66393a878",
+  "commit": "8ab9edc66be30db2c99e3ec30ddb5e3435a2b3fc",
   "data": "07/12/2026 — America/Sao_Paulo",
-  "veredito": "BLOCKED — EXTERNAL ACTION REQUIRED",
+  "veredito": "PASS — PRONTO PARA SUBMISSÃO",
   "testes": {
-    "aprovados": 33,
+    "aprovados": 85,
     "ignorados": 0,
-    "detalhe": "31 testes padrão + 2 integrações opt-in executadas separadamente; no comando padrão essas integrações aparecem como 2 skips."
+    "detalhe": "75 testes padrão +10 integrações opt-in executadas separadamente. No comando padrão, os 10 opt-in aparecem como skips; na validação integral todos foram executados."
   },
   "criterios": [
     {
       "id": "C01",
       "descricao": "uv sync instala sem erro; Google ADK série 2, versão exata >= 2.2.0.",
       "status": "PASS",
-      "evidencia": "evidencias/clone-limpo.json"
+      "evidencia": "evidencias/revisita-suite-final.json; evidencias/revisita-porta 8000.json"
     },
     {
       "id": "C02",
       "descricao": "Comandos do README iniciam API em localhost:8000 com serviços Nimbus ativos.",
-      "status": "PARCIAL",
-      "evidencia": "evidencias/api-local.json: porta 8088 autorizada; 8000 não exercitada"
+      "status": "PASS",
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C03",
       "descricao": "dados/, nimbus/ e testes/ idênticos ao repositório base.",
       "status": "PASS",
-      "evidencia": "evidencias/estatico.json"
+      "evidencia": "evidencias/revisita-estatico.json; evidencias/fluxo-real.json: passo 12"
     },
     {
       "id": "C04",
       "descricao": "Nenhuma chave versionada; .env ignorado; .env.example lista variáveis.",
       "status": "PASS",
-      "evidencia": "evidencias/estatico.json"
+      "evidencia": "evidencias/revisita-estatico.json; evidencias/fluxo-real.json: passo 12"
     },
     {
       "id": "C05",
       "descricao": "Pedido completo vira estrutura e conclui sem pendência.",
-      "status": "BLOCKED",
-      "evidencia": "evidencias/fluxo-real.json: GOOGLE_API_KEY ausente"
+      "status": "PASS",
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C06",
       "descricao": "Time faltante gera pergunta ao RH sem criar acessos.",
-      "status": "PARCIAL",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "status": "PASS",
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C07",
       "descricao": "Time inexistente gera nova pergunta sem inventar valor.",
-      "status": "PARCIAL",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "status": "PASS",
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C08",
       "descricao": "Consultas ficam em var/diretorio-consultas.log.",
       "status": "PASS",
-      "evidencia": "evidencias/mcp.json"
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C09",
       "descricao": "Diretório consultado exclusivamente via MCP.",
       "status": "PASS",
-      "evidencia": "evidencias/estatico.json"
+      "evidencia": "evidencias/revisita-estatico.json; evidencias/fluxo-real.json: passo 12"
     },
     {
       "id": "C10",
       "descricao": "Verificador retorna 0 ao final de cada admissão.",
-      "status": "PARCIAL",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "status": "PASS",
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C11",
       "descricao": "Acessos calculados em código de dados/politica.json, sem importar nimbus.",
       "status": "PASS",
-      "evidencia": "evidencias/estatico.json"
+      "evidencia": "evidencias/revisita-estatico.json; evidencias/fluxo-real.json: passo 12"
     },
     {
       "id": "C12",
       "descricao": "Perfil sensível aguarda gestor com demais acessos já criados e sensíveis ausentes.",
-      "status": "PARCIAL",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "status": "PASS",
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C13",
       "descricao": "Pendência identifica gestor do time.",
       "status": "PASS",
-      "evidencia": "evidencias/mcp.json"
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C14",
       "descricao": "Recusa conclui sem sensíveis e verificador --sem-sensiveis retorna 0.",
-      "status": "PARCIAL",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "status": "PASS",
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C15",
       "descricao": "Espera sobrevive ao reinício e aprovação posterior cria sensíveis.",
       "status": "PASS",
-      "evidencia": "evidencias/reinicio-http.json: processos HTTP distintos, SQLite persistido, verificador 0 e replay 409"
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C16",
       "descricao": "Repetir resposta retorna 409 sem mudar acessos.",
       "status": "PASS",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C17",
       "descricao": "Chat indisponível e nuvem grava_e_falha não impedem conclusão.",
       "status": "PASS",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C18",
       "descricao": "Consolidado contém um registro por canal e uma atribuição por papel.",
       "status": "PASS",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C19",
       "descricao": "Nenhuma chamada apresenta efeito duplicado, nem transitoriamente.",
       "status": "PASS",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C20",
       "descricao": "Chamadas de sistemas distintos têm intervalos sobrepostos.",
       "status": "PASS",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C21",
       "descricao": "Desligamento zera acessos e verificador --desligado retorna 0.",
       "status": "PASS",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C22",
       "descricao": "Acessos de outras pessoas permanecem intactos.",
       "status": "PASS",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C23",
       "descricao": "Desligamento conclui sem sobras apesar de indisponibilidade.",
       "status": "PASS",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C24",
       "descricao": "Trilha contém estrutura, decisão e cada chamada com resultado.",
       "status": "PASS",
-      "evidencia": "auditoria-final.md; evidencias/integracao-adk-2.16.0.json"
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C25",
       "descricao": "Trilha sobrevive ao reinício.",
       "status": "PASS",
-      "evidencia": "evidencias/reinicio-http.json: processos HTTP distintos, SQLite persistido, verificador 0 e replay 409"
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C26",
       "descricao": "Rotas, campos, formatos e status seguem contrato.",
-      "status": "PARCIAL",
-      "evidencia": "evidencias/api-local.json: porta 8088 autorizada; 8000 não exercitada"
+      "status": "PASS",
+      "evidencia": "evidencias/fluxo-real.json; auditoria-revisita.md"
     },
     {
       "id": "C27",
       "descricao": "README contém Arquitetura, Garantias e Como rodar com referências reais.",
       "status": "PASS",
-      "evidencia": "../README.md; auditoria-final.md"
+      "evidencia": "../README.md; auditoria-revisita.md"
     }
   ],
   "gates": [
     {
       "nome": "Instalação em clone limpo",
       "status": "PASS",
-      "detalhe": "uv sync --locked; Python 3.12.16 / ADK 2.16.0. evidencias/clone-limpo.json"
+      "detalhe": "Clone público; uv sync --frozen e suíte final. evidencias/revisita-suite-final.json"
     },
     {
       "nome": "Suíte automatizada",
       "status": "PASS",
-      "detalhe": "31 testes passaram; 2 integrações opt-in executadas separadamente. Dois avisos de depreciação das dependências."
+      "detalhe": "85 testes distintos aprovados: 75 padrão + 10 opt-in. Dois avisos de depreciação das dependências; nenhuma falha. evidencias/revisita-suite-final.json"
     },
     {
       "nome": "Integração Nimbus + MCP",
       "status": "PASS",
-      "detalhe": "Modelo controlado somente no teste. 10 verificadores código 0; 143 chamadas; 0 duplicados; 4 sistemas sobrepostos."
+      "detalhe": "Modelo controlado somente nos testes; fluxo completo e matriz4 sistemas × 2 falhas reais aprovados. Complementados pelo fluxo Gemini oficial. evidencias/revisita-suite-final.json"
     },
     {
       "nome": "MCP real",
@@ -195,7 +195,7 @@
     {
       "nome": "Dependências",
       "status": "PASS",
-      "detalhe": "pip-audit final: nenhuma vulnerabilidade conhecida. Alertas iniciais corrigidos no lock."
+      "detalhe": "pip-audit repetido: 54 dependências auditadas, 0 vulnerabilidades conhecidas. evidencias/revisita-dependencias.json"
     },
     {
       "nome": "Lint e formatação",
@@ -204,35 +204,35 @@
     },
     {
       "nome": "Gemini / fluxo oficial",
-      "status": "BLOCKED",
-      "detalhe": "GOOGLE_API_KEY ausente. Nenhuma chamada Gemini realizada."
+      "status": "PASS",
+      "detalhe": "12/12 passos, API 8000, Gemini 3.5 Flash-Lite, 9 chamadas na rodada aprovada, 10 verificadores código 0. evidencias/fluxo-real.json"
     },
     {
-      "nome": "API HTTP local",
+      "nome": "API na porta oficial",
       "status": "PASS",
-      "detalhe": "Porta 8088 solicitada pelo usuário; OpenAPI 200, rotas inexistentes 404; padrão de entrega 8000."
+      "detalhe": "API 8000, MCP 8765, Nimbus 8100 em ambiente isolado; fluxo completo e reinício reais. Host 8088 mantido conforme preferência local."
     },
     {
       "nome": "Reinício de processo HTTP",
       "status": "PASS",
-      "detalhe": "Processos distintos na porta 8088, mesmos SQLite; aprovação, verificador 0 e replay 409 sem novas escritas. Modelo controlado; evidencias/reinicio-http.json."
+      "detalhe": "Gemini real: processo novo recupera pedido e 32 registros de trilha idênticos; aprovação, verificador 0 e replay 409 sem chamadas novas. evidencias/fluxo-real.json: passo 7."
     },
     {
       "nome": "Inspeção visual HTML",
       "status": "PASS",
-      "detalhe": "Edge/Playwright: desktop, tablet, mobile; tema, modos, busca/filtros, copiar, impressão; nenhum erro JS. evidencias/relatorio-ui.json."
+      "detalhe": "Relatório regenerado com 27/27; verificação final em evidencias/relatorio-ui-revisita.json."
     },
     {
       "nome": "Publicação main",
       "status": "PASS",
-      "detalhe": "Commit3760249 confirmado na main por git ls-remote e API GitHub. evidencias/publicacao.json; commits seguintes apenas consolidam esta evidência."
+      "detalhe": "Código validado 8ab9edc publicado; consolidação documental posterior confirmada em evidencias/publicacao.json."
     }
   ],
   "limitacoes": [
-    "Interpretação em português pelo Gemini ainda não executada: chave/cota gratuita dependem do usuário.",
-    "Porta 8000 ocupada por outro projeto; usuário solicitou 8088, mantendo 8000 como padrão do avaliador.",
-    "Não existe aprovação integral nem nota acadêmica garantida.",
-    "Integração controlada valida engenharia; não comprova comportamento do modelo externo.",
-    "A integração foi registrada no commit 1950711; módulos de interpretação, workflow, política, sistemas e persistência permaneceram idênticos em d61eb78."
+    "Resultado referente aos 27 critérios e cenários do enunciado; não é garantia de nota acadêmica nem ausência universal de defeitos.",
+    "Gemini é serviço externo: o avaliador deve configurar sua própria chave e conferir modelo/cota disponíveis.",
+    "A porta 8000 foi exercitada em clone isolado; a preferência local 8088 e os serviços de outros projetos foram preservados.",
+    "As falhas iniciais 400 (schema) e 404 (modelo para novos usuários) foram corrigidas e permanecem documentadas como histórico.",
+    "Fora do escopo: crash durante provisionamento, concorrência entre pedidos, múltiplos workers, autenticação e readmissão."
   ]
 }

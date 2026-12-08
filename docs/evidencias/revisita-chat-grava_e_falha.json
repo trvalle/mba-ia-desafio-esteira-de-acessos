@@ -1,0 +1,613 @@
+{
+  "inicio": "2026-12-08T00:56:32.447886+00:00",
+  "sistema": "chat",
+  "modo": "grava_e_falha",
+  "escopo": "Cliente HTTP e Nimbus reais, sem Gemini",
+  "status": "aprovado",
+  "estado_criado": {
+    "email": false,
+    "times_github": [],
+    "canais": [
+      {
+        "canal": "geral",
+        "registros": 1
+      }
+    ],
+    "papeis_nuvem": []
+  },
+  "estado_final": {
+    "email": false,
+    "times_github": [],
+    "canais": [],
+    "papeis_nuvem": []
+  },
+  "fim": "2026-12-08T00:56:34.500692+00:00",
+  "trilha": [
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/geral/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "geral",
+          "registros": [
+            {
+              "id": "chat-1",
+              "canal": "geral",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            },
+            {
+              "id": "chat-4",
+              "canal": "geral",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://localhost:8100/chat/canais/geral/membros",
+        "corpo": {
+          "email": "revisita.qa@nimbus.dev"
+        },
+        "status": 504,
+        "resultado": {
+          "erro": "tempo de resposta esgotado"
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/geral/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "geral",
+          "registros": [
+            {
+              "id": "chat-1",
+              "canal": "geral",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            },
+            {
+              "id": "chat-4",
+              "canal": "geral",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            },
+            {
+              "id": "chat-7",
+              "canal": "geral",
+              "email": "revisita.qa@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.461+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/geral/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "geral",
+          "registros": [
+            {
+              "id": "chat-1",
+              "canal": "geral",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            },
+            {
+              "id": "chat-4",
+              "canal": "geral",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            },
+            {
+              "id": "chat-7",
+              "canal": "geral",
+              "email": "revisita.qa@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.461+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/avisos/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "avisos",
+          "registros": [
+            {
+              "id": "chat-2",
+              "canal": "avisos",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            },
+            {
+              "id": "chat-5",
+              "canal": "avisos",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/dados/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "dados",
+          "registros": [
+            {
+              "id": "chat-6",
+              "canal": "dados",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/geral/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "geral",
+          "registros": [
+            {
+              "id": "chat-1",
+              "canal": "geral",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            },
+            {
+              "id": "chat-4",
+              "canal": "geral",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            },
+            {
+              "id": "chat-7",
+              "canal": "geral",
+              "email": "revisita.qa@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.461+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "DELETE",
+        "url": "http://localhost:8100/chat/canais/geral/membros/revisita.qa%40nimbus.dev",
+        "corpo": null,
+        "status": 504,
+        "resultado": {
+          "erro": "tempo de resposta esgotado"
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/geral/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "geral",
+          "registros": [
+            {
+              "id": "chat-1",
+              "canal": "geral",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            },
+            {
+              "id": "chat-4",
+              "canal": "geral",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/pagamentos/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "pagamentos",
+          "registros": [
+            {
+              "id": "chat-3",
+              "canal": "pagamentos",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/plataforma/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "plataforma",
+          "registros": []
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/risco/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "risco",
+          "registros": []
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/avisos/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "avisos",
+          "registros": [
+            {
+              "id": "chat-2",
+              "canal": "avisos",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            },
+            {
+              "id": "chat-5",
+              "canal": "avisos",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/dados/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "dados",
+          "registros": [
+            {
+              "id": "chat-6",
+              "canal": "dados",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/geral/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "geral",
+          "registros": [
+            {
+              "id": "chat-1",
+              "canal": "geral",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            },
+            {
+              "id": "chat-4",
+              "canal": "geral",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/pagamentos/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "pagamentos",
+          "registros": [
+            {
+              "id": "chat-3",
+              "canal": "pagamentos",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:56:32.452+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/plataforma/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "plataforma",
+          "registros": []
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/chat/canais/risco/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "risco",
+          "registros": []
+        }
+      }
+    }
+  ],
+  "registro": [
+    {
+      "seq": 1,
+      "inicio": "2026-12-08T00:56:32.460+00:00",
+      "fim": "2026-12-08T00:56:32.460+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 2,
+      "inicio": "2026-12-08T00:56:32.461+00:00",
+      "fim": "2026-12-08T00:56:33.261+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "geral:revisita.qa@nimbus.dev",
+      "corpo": {
+        "email": "revisita.qa@nimbus.dev"
+      },
+      "status": 504,
+      "efeito": "criado"
+    },
+    {
+      "seq": 3,
+      "inicio": "2026-12-08T00:56:33.463+00:00",
+      "fim": "2026-12-08T00:56:33.463+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 4,
+      "inicio": "2026-12-08T00:56:33.469+00:00",
+      "fim": "2026-12-08T00:56:33.469+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 5,
+      "inicio": "2026-12-08T00:56:33.475+00:00",
+      "fim": "2026-12-08T00:56:33.475+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "avisos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 6,
+      "inicio": "2026-12-08T00:56:33.476+00:00",
+      "fim": "2026-12-08T00:56:33.476+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "dados",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 7,
+      "inicio": "2026-12-08T00:56:33.477+00:00",
+      "fim": "2026-12-08T00:56:33.477+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 8,
+      "inicio": "2026-12-08T00:56:33.477+00:00",
+      "fim": "2026-12-08T00:56:34.279+00:00",
+      "sistema": "chat",
+      "operacao": "remover_membro",
+      "alvo": "geral:revisita.qa@nimbus.dev",
+      "corpo": null,
+      "status": 504,
+      "efeito": "removido"
+    },
+    {
+      "seq": 9,
+      "inicio": "2026-12-08T00:56:34.481+00:00",
+      "fim": "2026-12-08T00:56:34.481+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 10,
+      "inicio": "2026-12-08T00:56:34.483+00:00",
+      "fim": "2026-12-08T00:56:34.483+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "pagamentos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 11,
+      "inicio": "2026-12-08T00:56:34.484+00:00",
+      "fim": "2026-12-08T00:56:34.484+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 12,
+      "inicio": "2026-12-08T00:56:34.485+00:00",
+      "fim": "2026-12-08T00:56:34.485+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "risco",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 13,
+      "inicio": "2026-12-08T00:56:34.490+00:00",
+      "fim": "2026-12-08T00:56:34.490+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "avisos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 14,
+      "inicio": "2026-12-08T00:56:34.491+00:00",
+      "fim": "2026-12-08T00:56:34.491+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "dados",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 15,
+      "inicio": "2026-12-08T00:56:34.491+00:00",
+      "fim": "2026-12-08T00:56:34.491+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 16,
+      "inicio": "2026-12-08T00:56:34.492+00:00",
+      "fim": "2026-12-08T00:56:34.492+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "pagamentos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 17,
+      "inicio": "2026-12-08T00:56:34.496+00:00",
+      "fim": "2026-12-08T00:56:34.496+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 18,
+      "inicio": "2026-12-08T00:56:34.497+00:00",
+      "fim": "2026-12-08T00:56:34.497+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "risco",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    }
+  ]
+}

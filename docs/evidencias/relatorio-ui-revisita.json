@@ -1,0 +1,26 @@
+{
+  "resultado": "PASS",
+  "criterios": 27,
+  "percentual": "100%",
+  "testes": 85,
+  "layouts": {
+    "desktop": {
+      "sem_overflow": true
+    },
+    "tablet": {
+      "sem_overflow": true
+    },
+    "mobile": {
+      "sem_overflow": true
+    }
+  },
+  "interacoes": [
+    "filtros",
+    "busca",
+    "limpar",
+    "modo tecnico",
+    "tema",
+    "midia impressao"
+  ],
+  "erros_js": []
+}

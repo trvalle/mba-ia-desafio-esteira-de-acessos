@@ -1,0 +1,200 @@
+{
+  "data_utc": "2026-12-08T00:44:56.366300+00:00",
+  "escopo": "Clone pÃºblico em ambiente isolado; porta padrÃ£o 8000; sem Gemini",
+  "commit": "7833119d4a8e5f7b222d8def849be2f584ed3466",
+  "origem": "https://github.com/trvalle/mba-ia-desafio-esteira-de-acessos.git",
+  "gemini": "NOT RUN â€” nenhuma chamada de interpretaÃ§Ã£o ou modelo",
+  "docker": "Somente infraestrutura de teste; sem publicar portas no host",
+  "comandos": [
+    {
+      "comando": [
+        "uv",
+        "run",
+        "pytest",
+        "-q"
+      ],
+      "codigo": 0,
+      "stdout": "..........s...........s..........                                        [100%]\n=============================== warnings summary ===============================\n.venv/lib/python3.12/site-packages/fastapi/testclient.py:1\n  /tmp/projeto/.venv/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.\n    from starlette.testclient import TestClient as TestClient  # noqa\n\n.venv/lib/python3.12/site-packages/starlette/testclient.py:53\n  /tmp/projeto/.venv/lib/python3.12/site-packages/starlette/testclient.py:53: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.\n    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n31 passed, 2 skipped, 2 warnings in 1.86s\n",
+      "stderr": ""
+    },
+    {
+      "comando": [
+        "uv",
+        "run",
+        "nimbus-sistemas"
+      ],
+      "pid": 929
+    },
+    {
+      "comando": [
+        "uv",
+        "run",
+        "nimbus-diretorio"
+      ],
+      "pid": 930
+    },
+    {
+      "comando": [
+        "uv",
+        "run",
+        "esteira-api"
+      ],
+      "pid": 931
+    }
+  ],
+  "checks": {
+    "api_openapi": {
+      "url": "http://localhost:8000/openapi.json",
+      "status": 200,
+      "info": {
+        "title": "Esteira de acessos da Nimbus",
+        "version": "0.1.0"
+      },
+      "rotas": [
+        "/pedidos",
+        "/pedidos/{pedido_id}/respostas",
+        "/pedidos/{pedido_id}",
+        "/pedidos/{pedido_id}/trilha"
+      ]
+    },
+    "api_404": {
+      "url": "http://localhost:8000/pedidos/inexistente",
+      "status": 404,
+      "resposta": {
+        "detail": "Pedido nÃ£o encontrado"
+      }
+    },
+    "sistemas": {
+      "url": "http://localhost:8100/admin/estado?email=marcos.vieira@nimbus.dev",
+      "status": 200,
+      "resposta": {
+        "email": true,
+        "times_github": [
+          "pagamentos"
+        ],
+        "canais": [
+          {
+            "canal": "avisos",
+            "registros": 1
+          },
+          {
+            "canal": "geral",
+            "registros": 1
+          },
+          {
+            "canal": "pagamentos",
+            "registros": 1
+          }
+        ],
+        "papeis_nuvem": [
+          {
+            "papel": "deploy-homolog",
+            "atribuicoes": 1
+          },
+          {
+            "papel": "deploy-producao",
+            "atribuicoes": 1
+          },
+          {
+            "papel": "leitura-basica",
+            "atribuicoes": 1
+          },
+          {
+            "papel": "pagamentos-leitura",
+            "atribuicoes": 1
+          }
+        ]
+      }
+    },
+    "mcp": {
+      "times": [
+        {
+          "id": "pagamentos",
+          "nome": "Pagamentos",
+          "gestor": {
+            "id": "g1",
+            "nome": "Helena Braga",
+            "email": "helena.braga@nimbus.dev"
+          }
+        },
+        {
+          "id": "risco",
+          "nome": "Risco",
+          "gestor": {
+            "id": "g2",
+            "nome": "OtÃ¡vio Lins",
+            "email": "otavio.lins@nimbus.dev"
+          }
+        },
+        {
+          "id": "plataforma",
+          "nome": "Plataforma",
+          "gestor": {
+            "id": "g3",
+            "nome": "Sofia Arantes",
+            "email": "sofia.arantes@nimbus.dev"
+          }
+        },
+        {
+          "id": "dados",
+          "nome": "Dados",
+          "gestor": {
+            "id": "g4",
+            "nome": "Caio Ferraz",
+            "email": "caio.ferraz@nimbus.dev"
+          }
+        }
+      ],
+      "cargos": [
+        {
+          "id": "engenheiro-de-software",
+          "nome": "Engenheiro de software"
+        },
+        {
+          "id": "engenheiro-de-dados",
+          "nome": "Engenheiro de dados"
+        },
+        {
+          "id": "analista-de-produto",
+          "nome": "Analista de produto"
+        }
+      ],
+      "niveis": [
+        "junior",
+        "pleno",
+        "senior"
+      ]
+    }
+  },
+  "status": "PASS",
+  "conclusao": "Os trÃªs entrypoints documentados iniciam com a API na porta padrÃ£o 8000.",
+  "logs_servicos": {
+    "porta8000-nimbus-sistemas.log": "INFO:     Started server process [939]\nINFO:     Waiting for application startup.\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:8100 (Press CTRL+C to quit)\nSistemas da Nimbus em http://localhost:8100\nINFO:     127.0.0.1:36258 - \"GET /admin/estado?email=marcos.vieira@nimbus.dev HTTP/1.1\" 200 OK\nINFO:     Shutting down\nINFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\nINFO:     Finished server process [939]\n",
+    "porta8000-nimbus-diretorio.log": "INFO:     Started server process [938]\nINFO:     Waiting for application startup.\nStreamableHTTP session manager started\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:8765 (Press CTRL+C to quit)\nCreated new transport with session ID: 6c6b6790bbc44c1a8c2f185787e76d06\nDiretÃ³rio da Nimbus em http://localhost:8765/mcp\nINFO:     127.0.0.1:44124 - \"POST /mcp HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:44138 - \"GET /mcp HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:44140 - \"POST /mcp HTTP/1.1\" 202 Accepted\nINFO:     127.0.0.1:44150 - \"POST /mcp HTTP/1.1\" 200 OK\nProcessing request of type CallToolRequest\nINFO:     127.0.0.1:44154 - \"POST /mcp HTTP/1.1\" 200 OK\nProcessing request of type ListToolsRequest\nTerminating session: 6c6b6790bbc44c1a8c2f185787e76d06\nINFO:     127.0.0.1:44160 - \"DELETE /mcp HTTP/1.1\" 200 OK\nCreated new transport with session ID: 7822ccf21cbf4c14a714b0923c6c3ca9\nINFO:     127.0.0.1:44164 - \"POST /mcp HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:44166 - \"POST /mcp HTTP/1.1\" 202 Accepted\nINFO:     127.0.0.1:44168 - \"GET /mcp HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:44184 - \"POST /mcp HTTP/1.1\" 200 OK\nProcessing request of type CallToolRequest\nINFO:     127.0.0.1:44194 - \"POST /mcp HTTP/1.1\" 200 OK\nProcessing request of type ListToolsRequest\nTerminating session: 7822ccf21cbf4c14a714b0923c6c3ca9\nINFO:     127.0.0.1:44208 - \"DELETE /mcp HTTP/1.1\" 200 OK\nINFO:     Shutting down\nINFO:     Waiting for application shutdown.\nStreamableHTTP session manager shutting down\nINFO:     Application shutdown complete.\nINFO:     Finished server process [938]\n",
+    "porta8000-esteira-api.log": "INFO:     Started server process [940]\nINFO:     Waiting for application startup.\nINFO:     Application startup complete.\nINFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)\nINFO:     127.0.0.1:34258 - \"GET /openapi.json HTTP/1.1\" 200 OK\nINFO:     127.0.0.1:34264 - \"GET /pedidos/inexistente HTTP/1.1\" 404 Not Found\nINFO:     Shutting down\nINFO:     Waiting for application shutdown.\nINFO:     Application shutdown complete.\nINFO:     Finished server process [940]\n"
+  },
+  "isolamento": {
+    "container": "nimbus-auditoria-porta8000",
+    "id": "e91679993ef31f3a1241b9a5fb66478ab519a613bc93d822cc641fac2d0d0300",
+    "imagem": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+    "port_bindings": {},
+    "mounts": [],
+    "host_porta8000": "não publicada, não alterada; serviços de terceiros não foram interrompidos",
+    "credenciais": "Nenhum mount ou cópia de credenciais. .env criado do exemplo com chave vazia.",
+    "limpeza": "Contêiner próprio encerrado e removido; listagem posterior vazia. Imagem oficial permanece em cache.",
+    "comandos_limpeza": [
+      "docker stop nimbus-auditoria-porta8000",
+      "docker rm nimbus-auditoria-porta8000"
+    ]
+  },
+  "preparacao": {
+    "clone": "git clone --branch main --single-branch https://github.com/trvalle/mba-ia-desafio-esteira-de-acessos.git /tmp/projeto",
+    "sync": {
+      "comando": "uv sync --frozen",
+      "codigo": 0,
+      "saida": "Using CPython 3.12.16 interpreter at: /usr/local/bin/python3.12\nCreating virtual environment at: .venv\n   Building nimbus @ file:///tmp/projeto\n      Built nimbus @ file:///tmp/projeto\nDownloading pygments (1.2MiB)\nDownloading ruff (10.2MiB)\nDownloading pydantic-core (2.0MiB)\nDownloading google-genai (1.2MiB)\nDownloading cryptography (4.5MiB)\nDownloading google-adk (5.1MiB)\n Downloaded pygments\n Downloaded google-genai\n Downloaded pydantic-core\n Downloaded cryptography\n Downloaded google-adk\n Downloaded ruff\nPrepared 60 packages in 2.47s\nInstalled 60 packages in 30ms\n + aiosqlite==0.22.1\n + annotated-doc==0.0.5\n + annotated-types==0.8.0\n + anyio==4.15.1\n + attrs==26.1.0\n + authlib==1.9.11\n + certifi==2026.11.20\n + cffi==2.1.1\n + charset-normalizer==3.5.3\n + click==8.5.0\n + cryptography==50.0.1\n + distro==1.9.0\n + fastapi==0.141.1\n + google-adk==2.16.0\n + google-auth==2.63.3\n + google-genai==2.34.0\n + graphviz==0.21\n + h11==0.16.0\n + httpcore==1.0.9\n + httpx==0.28.1\n + httpx-sse==0.4.3\n + idna==3.20\n + iniconfig==2.3.0\n + joserfc==1.8.0\n + jsonschema==4.26.0\n + jsonschema-specifications==2025.9.1\n + mcp==1.30.0\n + nimbus==0.1.0 (from file:///tmp/projeto)\n + opentelemetry-api==1.45.2\n + opentelemetry-sdk==1.45.2\n + opentelemetry-semantic-conventions==0.66b2\n + packaging==26.3\n + pluggy==1.6.0\n + pyasn1==0.6.5\n + pyasn1-modules==0.4.2\n + pycparser==3.0\n + pydantic==2.13.5\n + pydantic-core==2.46.5\n + pydantic-settings==2.15.0\n + pygments==2.21.0\n + pyjwt==2.15.1\n + pytest==9.1.1\n + pytest-asyncio==1.5.0\n + python-dotenv==1.2.3\n + python-multipart==0.0.32\n + pyyaml==6.0.4\n + referencing==0.37.0\n + requests==2.34.2\n + rpds-py==2026.6.3\n + ruff==0.17.6\n + sniffio==1.3.1\n + sse-starlette==3.4.11\n + starlette==1.6.0\n + tenacity==9.1.4\n + typing-extensions==4.16.0\n + typing-inspection==0.4.4\n + urllib3==2.8.0\n + uvicorn==0.53.0\n + watchdog==7.1.1\n + websockets==15.0.1"
+    },
+    "roteiro": "scripts/validar_porta_padrao.py copiado para o clone; código de produção não alterado",
+    "roteiro_sha256": "caec8963513a18a1d7326bef8914994d031e30f3ae3c5b5502a0d0a5548786c4"
+  }
+}

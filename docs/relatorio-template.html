@@ -19,7 +19,7 @@
 # Em três terminais distintos:
 uv run nimbus-sistemas
 uv run nimbus-diretorio
-uv run esteira-api</pre></div><p class="small">Sistemas 8100 · MCP 8765/mcp · API padrão 8000. Uso local solicitado: 8088 via ESTEIRA_PORT no .env. Instruções completas no <a href="../README.md">README</a>.</p></article><article class="card"><h3>Testar sem Gemini</h3><div class="command"><button data-copy="cmd2">Copiar</button><pre id="cmd2">uv run pytest tests -q
+uv run esteira-api</pre></div><p class="small">Sistemas 8100 · MCP 8765/mcp · API padrão 8000. Uso local solicitado: 8088 via ESTEIRA_PORT no .env. Instruções completas no <a href="../README.md">README</a>.</p></article><article class="card"><h3>Testar sem Gemini</h3><div class="command"><button data-copy="cmd2">Copiar</button><pre id="cmd2">uv run pytest -q
 uv run ruff check esteira tests
 uv run python scripts/gerar_relatorio.py</pre></div><p class="small">Testes controlados não consomem cota. O gerador incorpora evidências; não executa a avaliação.</p></article></div><div class="card technical space"><h3>Contrato para uma demonstração</h3><p>Exemplos de formato, não uma nova chamada executada neste relatório:</p><pre>POST /pedidos
 {"texto":"Admissão da Carla Mendes, engenheira de software plena no time de Risco"}

@@ -1,0 +1,526 @@
+{
+  "inicio": "2026-12-08T00:52:16.060979+00:00",
+  "tipo": "HTTP real com Gemini",
+  "etapas": [
+    {
+      "passo": 1,
+      "inicio": "2026-12-08T00:52:16.063284+00:00",
+      "status": "aprovado",
+      "evidencias": [
+        {
+          "horario": "2026-12-08T00:52:17.823736+00:00",
+          "metodo": "GET",
+          "url": "http://localhost:8000/openapi.json",
+          "corpo": null,
+          "status": 200,
+          "resultado": {
+            "openapi": "3.1.0",
+            "info": {
+              "title": "Esteira de acessos da Nimbus",
+              "version": "0.1.0"
+            },
+            "paths": {
+              "/pedidos": {
+                "post": {
+                  "summary": "Abrir",
+                  "operationId": "abrir_pedidos_post",
+                  "requestBody": {
+                    "content": {
+                      "application/json": {
+                        "schema": {
+                          "$ref": "#/components/schemas/AbrirPedido"
+                        }
+                      }
+                    },
+                    "required": true
+                  },
+                  "responses": {
+                    "201": {
+                      "description": "Successful Response",
+                      "content": {
+                        "application/json": {
+                          "schema": {}
+                        }
+                      }
+                    },
+                    "422": {
+                      "description": "Validation Error",
+                      "content": {
+                        "application/json": {
+                          "schema": {
+                            "$ref": "#/components/schemas/HTTPValidationError"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "/pedidos/{pedido_id}/respostas": {
+                "post": {
+                  "summary": "Responder",
+                  "operationId": "responder_pedidos__pedido_id__respostas_post",
+                  "parameters": [
+                    {
+                      "name": "pedido_id",
+                      "in": "path",
+                      "required": true,
+                      "schema": {
+                        "type": "string",
+                        "title": "Pedido Id"
+                      }
+                    }
+                  ],
+                  "requestBody": {
+                    "required": true,
+                    "content": {
+                      "application/json": {
+                        "schema": {
+                          "$ref": "#/components/schemas/ResponderPedido"
+                        }
+                      }
+                    }
+                  },
+                  "responses": {
+                    "200": {
+                      "description": "Successful Response",
+                      "content": {
+                        "application/json": {
+                          "schema": {}
+                        }
+                      }
+                    },
+                    "422": {
+                      "description": "Validation Error",
+                      "content": {
+                        "application/json": {
+                          "schema": {
+                            "$ref": "#/components/schemas/HTTPValidationError"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "/pedidos/{pedido_id}": {
+                "get": {
+                  "summary": "Consultar",
+                  "operationId": "consultar_pedidos__pedido_id__get",
+                  "parameters": [
+                    {
+                      "name": "pedido_id",
+                      "in": "path",
+                      "required": true,
+                      "schema": {
+                        "type": "string",
+                        "title": "Pedido Id"
+                      }
+                    }
+                  ],
+                  "responses": {
+                    "200": {
+                      "description": "Successful Response",
+                      "content": {
+                        "application/json": {
+                          "schema": {}
+                        }
+                      }
+                    },
+                    "422": {
+                      "description": "Validation Error",
+                      "content": {
+                        "application/json": {
+                          "schema": {
+                            "$ref": "#/components/schemas/HTTPValidationError"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "/pedidos/{pedido_id}/trilha": {
+                "get": {
+                  "summary": "Trilha",
+                  "operationId": "trilha_pedidos__pedido_id__trilha_get",
+                  "parameters": [
+                    {
+                      "name": "pedido_id",
+                      "in": "path",
+                      "required": true,
+                      "schema": {
+                        "type": "string",
+                        "title": "Pedido Id"
+                      }
+                    }
+                  ],
+                  "responses": {
+                    "200": {
+                      "description": "Successful Response",
+                      "content": {
+                        "application/json": {
+                          "schema": {}
+                        }
+                      }
+                    },
+                    "422": {
+                      "description": "Validation Error",
+                      "content": {
+                        "application/json": {
+                          "schema": {
+                            "$ref": "#/components/schemas/HTTPValidationError"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "components": {
+              "schemas": {
+                "AbrirPedido": {
+                  "properties": {
+                    "texto": {
+                      "type": "string",
+                      "maxLength": 20000,
+                      "minLength": 1,
+                      "title": "Texto"
+                    }
+                  },
+                  "type": "object",
+                  "required": [
+                    "texto"
+                  ],
+                  "title": "AbrirPedido"
+                },
+                "HTTPValidationError": {
+                  "properties": {
+                    "detail": {
+                      "items": {
+                        "$ref": "#/components/schemas/ValidationError"
+                      },
+                      "type": "array",
+                      "title": "Detail"
+                    }
+                  },
+                  "type": "object",
+                  "title": "HTTPValidationError"
+                },
+                "ResponderPedido": {
+                  "properties": {
+                    "pendencia_id": {
+                      "type": "string",
+                      "title": "Pendencia Id"
+                    },
+                    "resposta": {
+                      "additionalProperties": true,
+                      "type": "object",
+                      "title": "Resposta"
+                    }
+                  },
+                  "type": "object",
+                  "required": [
+                    "pendencia_id",
+                    "resposta"
+                  ],
+                  "title": "ResponderPedido"
+                },
+                "ValidationError": {
+                  "properties": {
+                    "loc": {
+                      "items": {
+                        "anyOf": [
+                          {
+                            "type": "string"
+                          },
+                          {
+                            "type": "integer"
+                          }
+                        ]
+                      },
+                      "type": "array",
+                      "title": "Location"
+                    },
+                    "msg": {
+                      "type": "string",
+                      "title": "Message"
+                    },
+                    "type": {
+                      "type": "string",
+                      "title": "Error Type"
+                    },
+                    "input": {
+                      "title": "Input"
+                    },
+                    "ctx": {
+                      "type": "object",
+                      "title": "Context"
+                    }
+                  },
+                  "type": "object",
+                  "required": [
+                    "loc",
+                    "msg",
+                    "type"
+                  ],
+                  "title": "ValidationError"
+                }
+              }
+            }
+          }
+        },
+        {
+          "horario": "2026-12-08T00:52:17.826070+00:00",
+          "metodo": "POST",
+          "url": "http://localhost:8100/admin/reset",
+          "corpo": null,
+          "status": 200,
+          "resultado": {
+            "situacao": "estado inicial restaurado"
+          }
+        },
+        {
+          "horario": "2026-12-08T00:52:17.826873+00:00",
+          "metodo": "GET",
+          "url": "http://localhost:8100/admin/estado?email=marcos.vieira@nimbus.dev",
+          "corpo": null,
+          "status": 200,
+          "resultado": {
+            "email": true,
+            "times_github": [
+              "pagamentos"
+            ],
+            "canais": [
+              {
+                "canal": "avisos",
+                "registros": 1
+              },
+              {
+                "canal": "geral",
+                "registros": 1
+              },
+              {
+                "canal": "pagamentos",
+                "registros": 1
+              }
+            ],
+            "papeis_nuvem": [
+              {
+                "papel": "deploy-homolog",
+                "atribuicoes": 1
+              },
+              {
+                "papel": "deploy-producao",
+                "atribuicoes": 1
+              },
+              {
+                "papel": "leitura-basica",
+                "atribuicoes": 1
+              },
+              {
+                "papel": "pagamentos-leitura",
+                "atribuicoes": 1
+              }
+            ]
+          }
+        },
+        {
+          "horario": "2026-12-08T00:52:17.827510+00:00",
+          "metodo": "GET",
+          "url": "http://localhost:8100/admin/estado?email=priscila.alencar@nimbus.dev",
+          "corpo": null,
+          "status": 200,
+          "resultado": {
+            "email": true,
+            "times_github": [
+              "dados"
+            ],
+            "canais": [
+              {
+                "canal": "avisos",
+                "registros": 1
+              },
+              {
+                "canal": "dados",
+                "registros": 1
+              },
+              {
+                "canal": "geral",
+                "registros": 1
+              }
+            ],
+            "papeis_nuvem": [
+              {
+                "papel": "dados-leitura",
+                "atribuicoes": 1
+              },
+              {
+                "papel": "deploy-homolog",
+                "atribuicoes": 1
+              },
+              {
+                "papel": "leitura-basica",
+                "atribuicoes": 1
+              }
+            ]
+          }
+        },
+        {
+          "horario": "2026-12-08T00:52:17.828105+00:00",
+          "metodo": "GET",
+          "url": "http://localhost:8100/email/contas",
+          "corpo": null,
+          "status": 200,
+          "resultado": {
+            "contas": [
+              "marcos.vieira@nimbus.dev",
+              "priscila.alencar@nimbus.dev"
+            ]
+          }
+        }
+      ],
+      "fim": "2026-12-08T00:52:17.828152+00:00"
+    },
+    {
+      "passo": 2,
+      "inicio": "2026-12-08T00:52:17.828605+00:00",
+      "status": "falhou",
+      "evidencias": [
+        {
+          "horario": "2026-12-08T00:52:18.265816+00:00",
+          "metodo": "POST",
+          "url": "http://localhost:8000/pedidos",
+          "corpo": {
+            "texto": "Admissão da Carla Mendes, engenheira de software plena no time de Risco, início em 10/03."
+          },
+          "status": 201,
+          "resultado": {
+            "pedido_id": "e4172ba7-556f-44ee-865d-d91e02b4138f",
+            "situacao": "falhou",
+            "pendencia": null,
+            "pedido": null,
+            "acessos": {
+              "criados": [],
+              "revogados": []
+            }
+          }
+        }
+      ],
+      "erro": {
+        "classe": "AssertionError",
+        "mensagem": "Pedido falhou; veja evidências e trilha"
+      },
+      "fim": "2026-12-08T00:52:18.265842+00:00"
+    },
+    {
+      "passo": 3,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 4,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 5,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 6,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 7,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 8,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 9,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 10,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 11,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 12,
+      "status": "nao_executado"
+    }
+  ],
+  "processos": [
+    {
+      "nome": "sistemas",
+      "acao": "iniciado",
+      "pid": 1380,
+      "comando": [
+        "/tmp/projeto/.venv/bin/python",
+        "-m",
+        "nimbus.sistemas"
+      ],
+      "horario": "2026-12-08T00:52:16.064492+00:00"
+    },
+    {
+      "nome": "diretorio",
+      "acao": "iniciado",
+      "pid": 1381,
+      "comando": [
+        "/tmp/projeto/.venv/bin/python",
+        "-m",
+        "nimbus.diretorio_mcp"
+      ],
+      "horario": "2026-12-08T00:52:16.315318+00:00"
+    },
+    {
+      "nome": "api",
+      "acao": "iniciado",
+      "pid": 1382,
+      "comando": [
+        "/tmp/projeto/.venv/bin/python",
+        "-m",
+        "esteira.api"
+      ],
+      "horario": "2026-12-08T00:52:16.817194+00:00"
+    },
+    {
+      "nome": "sistemas",
+      "acao": "encerrado",
+      "pid": 1380,
+      "codigo": -15,
+      "horario": "2026-12-08T00:52:18.380327+00:00"
+    },
+    {
+      "nome": "diretorio",
+      "acao": "encerrado",
+      "pid": 1381,
+      "codigo": -15,
+      "horario": "2026-12-08T00:52:18.544388+00:00"
+    },
+    {
+      "nome": "api",
+      "acao": "encerrado",
+      "pid": 1382,
+      "codigo": -15,
+      "horario": "2026-12-08T00:52:18.708562+00:00"
+    }
+  ],
+  "api_externa": false,
+  "porta_api": 8000,
+  "configuracao_oficial": true,
+  "modelo": "gemini-2.5-flash-lite",
+  "cota": "Free Tier confirmado pelo usuario",
+  "intervalo_minimo_modelo_segundos": 15,
+  "chamadas_modelo_previstas": 1,
+  "ambiente": "Clone publico em container proprio; API8000/MCP8765/Nimbus8100, sem publicar portas no host",
+  "commit": "6821337bad516675567715189ba88aa58f4eb40b",
+  "git_status": " M docs/evidencias/fluxo-real.json\n M docs/evidencias/integracao-local.json\n M docs/evidencias/reinicio-http.json\n?? docs/evidencias/gemini-diagnostico.json\n?? docs/evidencias/revisita-chat-grava_e_falha.json\n?? docs/evidencias/revisita-chat-lento.json\n?? docs/evidencias/revisita-email-grava_e_falha.json\n?? docs/evidencias/revisita-email-lento.json\n?? docs/evidencias/revisita-github-grava_e_falha.json\n?? docs/evidencias/revisita-github-lento.json\n?? docs/evidencias/revisita-nuvem-grava_e_falha.json\n?? docs/evidencias/revisita-nuvem-lento.json\n",
+  "fim": "2026-12-08T00:52:18.708698+00:00",
+  "resultado": "falhou"
+}

@@ -1,6 +1,6 @@
 {
-  "inicio": "2026-12-08T00:12:39.676797+00:00",
-  "commit": "d61eb781fb17299bf596bbb3de73f9c66393a878",
+  "inicio": "2026-12-08T00:56:44.611544+00:00",
+  "commit": "8ab9edc66be30db2c99e3ec30ddb5e3435a2b3fc",
   "adk": "2.16.0",
   "porta_api": 8088,
   "limites": "BaseLlm controlado; Gemini NOT RUN; porta alternativa 8088, não oficial 8000",
@@ -8,26 +8,26 @@
   "processos": [
     {
       "nome": "sistemas",
-      "pid": 10236
+      "pid": 2042
     },
     {
       "nome": "mcp",
-      "pid": 14540
+      "pid": 2043
     },
     {
       "nome": "api1",
-      "pid": 21308
+      "pid": 2044
     },
     {
       "nome": "api2",
-      "pid": 16640
+      "pid": 2056
     }
   ],
   "pedido_antes": {
-    "pedido_id": "0b0e3069-0f67-4595-b699-10464cb18511",
+    "pedido_id": "c50531bf-8b13-409a-bba0-16f9563eca4e",
     "situacao": "aguardando_resposta",
     "pendencia": {
-      "id": "4e8abdef-849d-43b9-9ca6-5216ec3570fc",
+      "id": "d8d3a81a-01e4-4483-8163-1d95171c39bc",
       "tipo": "aprovacao",
       "mensagem": "O gestor aprova os acessos sensíveis?",
       "gestor": {
@@ -72,14 +72,14 @@
   },
   "trilha_antes": [
     {
-      "horario": "2026-12-08T00:12:54.977058+00:00",
+      "horario": "2026-12-08T00:56:46.405304+00:00",
       "etapa": "solicitacao_rh",
       "detalhe": {
         "texto": "{\"tipo\": \"admissao\", \"pessoa\": \"Tiago Prado\", \"time\": \"plataforma\", \"cargo\": \"engenheiro-de-software\", \"nivel\": \"senior\"}"
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.101631+00:00",
+      "horario": "2026-12-08T00:56:46.448392+00:00",
       "etapa": "consulta_diretorio",
       "detalhe": {
         "ferramenta": "listar_times",
@@ -127,7 +127,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.118764+00:00",
+      "horario": "2026-12-08T00:56:46.466497+00:00",
       "etapa": "consulta_diretorio",
       "detalhe": {
         "ferramenta": "listar_cargos",
@@ -156,7 +156,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.173879+00:00",
+      "horario": "2026-12-08T00:56:46.548687+00:00",
       "etapa": "pedido_extraido",
       "detalhe": {
         "tipo": "admissao",
@@ -167,7 +167,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.177089+00:00",
+      "horario": "2026-12-08T00:56:46.551695+00:00",
       "etapa": "pedido_estruturado",
       "detalhe": {
         "tipo": "admissao",
@@ -178,7 +178,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.199622+00:00",
+      "horario": "2026-12-08T00:56:46.568011+00:00",
       "etapa": "consulta_diretorio",
       "detalhe": {
         "ferramenta": "listar_times",
@@ -226,7 +226,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.211957+00:00",
+      "horario": "2026-12-08T00:56:46.584492+00:00",
       "etapa": "consulta_diretorio",
       "detalhe": {
         "ferramenta": "listar_cargos",
@@ -255,7 +255,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.243419+00:00",
+      "horario": "2026-12-08T00:56:46.602361+00:00",
       "etapa": "consulta_diretorio",
       "detalhe": {
         "ferramenta": "consultar_time",
@@ -275,7 +275,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.243997+00:00",
+      "horario": "2026-12-08T00:56:46.610520+00:00",
       "etapa": "workflow",
       "detalhe": {
         "no": "esteira",
@@ -283,7 +283,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.263614+00:00",
+      "horario": "2026-12-08T00:56:46.621516+00:00",
       "etapa": "politica",
       "detalhe": {
         "pedido": {
@@ -355,7 +355,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.267112+00:00",
+      "horario": "2026-12-08T00:56:46.625975+00:00",
       "etapa": "workflow",
       "detalhe": {
         "no": "esteira",
@@ -363,10 +363,10 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.307571+00:00",
+      "horario": "2026-12-08T00:56:46.650616+00:00",
       "etapa": "solicitacao_aprovacao",
       "detalhe": {
-        "id": "4e8abdef-849d-43b9-9ca6-5216ec3570fc",
+        "id": "d8d3a81a-01e4-4483-8163-1d95171c39bc",
         "tipo": "aprovacao",
         "mensagem": "O gestor aprova os acessos sensíveis?",
         "gestor": {
@@ -389,7 +389,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.310422+00:00",
+      "horario": "2026-12-08T00:56:46.657114+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -405,7 +405,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.310422+00:00",
+      "horario": "2026-12-08T00:56:46.663400+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -419,7 +419,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.310422+00:00",
+      "horario": "2026-12-08T00:56:46.666333+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -433,20 +433,20 @@
               "id": "chat-2",
               "canal": "avisos",
               "email": "marcos.vieira@nimbus.dev",
-              "criado_em": "2026-12-08T00:12:48.176+00:00"
+              "criado_em": "2026-12-08T00:56:44.780+00:00"
             },
             {
               "id": "chat-5",
               "canal": "avisos",
               "email": "priscila.alencar@nimbus.dev",
-              "criado_em": "2026-12-08T00:12:48.176+00:00"
+              "criado_em": "2026-12-08T00:56:44.780+00:00"
             }
           ]
         }
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.325749+00:00",
+      "horario": "2026-12-08T00:56:46.669280+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -459,7 +459,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.115832+00:00",
+      "horario": "2026-12-08T00:56:47.474507+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -474,15 +474,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.115832+00:00",
-      "etapa": "workflow",
-      "detalhe": {
-        "no": "esteira",
-        "caminho": "esteira@1/criar_email@1"
-      }
-    },
-    {
-      "horario": "2026-12-08T00:12:56.127941+00:00",
+      "horario": "2026-12-08T00:56:47.482672+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "PUT",
@@ -497,7 +489,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.131961+00:00",
+      "horario": "2026-12-08T00:56:47.485261+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -510,12 +502,12 @@
           "id": "chat-7",
           "canal": "avisos",
           "email": "tiago.prado@nimbus.dev",
-          "criado_em": "2026-12-08T00:12:55.328+00:00"
+          "criado_em": "2026-12-08T00:56:46.673+00:00"
         }
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.134960+00:00",
+      "horario": "2026-12-08T00:56:47.490894+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -533,7 +525,15 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.141960+00:00",
+      "horario": "2026-12-08T00:56:47.494553+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/criar_email@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:56:47.498190+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -547,20 +547,20 @@
               "id": "chat-1",
               "canal": "geral",
               "email": "marcos.vieira@nimbus.dev",
-              "criado_em": "2026-12-08T00:12:48.176+00:00"
+              "criado_em": "2026-12-08T00:56:44.780+00:00"
             },
             {
               "id": "chat-4",
               "canal": "geral",
               "email": "priscila.alencar@nimbus.dev",
-              "criado_em": "2026-12-08T00:12:48.176+00:00"
+              "criado_em": "2026-12-08T00:56:44.780+00:00"
             }
           ]
         }
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.145673+00:00",
+      "horario": "2026-12-08T00:56:47.501302+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -579,7 +579,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.145673+00:00",
+      "horario": "2026-12-08T00:56:47.506841+00:00",
       "etapa": "workflow",
       "detalhe": {
         "no": "esteira",
@@ -587,7 +587,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.944068+00:00",
+      "horario": "2026-12-08T00:56:48.303603+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -600,12 +600,12 @@
           "id": "chat-8",
           "canal": "geral",
           "email": "tiago.prado@nimbus.dev",
-          "criado_em": "2026-12-08T00:12:56.145+00:00"
+          "criado_em": "2026-12-08T00:56:47.504+00:00"
         }
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.948050+00:00",
+      "horario": "2026-12-08T00:56:48.309462+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -623,7 +623,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.957505+00:00",
+      "horario": "2026-12-08T00:56:48.313304+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -637,7 +637,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.965987+00:00",
+      "horario": "2026-12-08T00:56:48.317325+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -661,7 +661,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:57.761418+00:00",
+      "horario": "2026-12-08T00:56:49.123016+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -674,12 +674,12 @@
           "id": "chat-9",
           "canal": "plataforma",
           "email": "tiago.prado@nimbus.dev",
-          "criado_em": "2026-12-08T00:12:56.964+00:00"
+          "criado_em": "2026-12-08T00:56:48.320+00:00"
         }
       }
     },
     {
-      "horario": "2026-12-08T00:12:57.764823+00:00",
+      "horario": "2026-12-08T00:56:49.135209+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -697,7 +697,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:57.773328+00:00",
+      "horario": "2026-12-08T00:56:49.140948+00:00",
       "etapa": "workflow",
       "detalhe": {
         "no": "esteira",
@@ -705,7 +705,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:57.777370+00:00",
+      "horario": "2026-12-08T00:56:49.146230+00:00",
       "etapa": "workflow",
       "detalhe": {
         "no": "esteira",
@@ -714,7 +714,7 @@
     }
   ],
   "pedido_depois": {
-    "pedido_id": "0b0e3069-0f67-4595-b699-10464cb18511",
+    "pedido_id": "c50531bf-8b13-409a-bba0-16f9563eca4e",
     "situacao": "concluido",
     "pendencia": null,
     "pedido": {
@@ -743,13 +743,13 @@
   },
   "verificador": {
     "codigo": 0,
-    "saida": "Pessoa: tiago.prado@nimbus.dev\nCen�rio: time plataforma, cargo engenheiro-de-software, n�vel senior\n\nSistema  Acesso                      Esperado  Encontrado  Situa��o\n-------  --------------------------  --------  ----------  --------\ne-mail   conta                       sim       1           ok\ngithub   infraestrutura (sens�vel)   sim       1           ok\ngithub   plataforma                  sim       1           ok\nchat     avisos                      sim       1           ok\nchat     geral                       sim       1           ok\nchat     plataforma                  sim       1           ok\nnuvem    deploy-homolog              sim       1           ok\nnuvem    deploy-producao (sens�vel)  sim       1           ok\nnuvem    infra-leitura               sim       1           ok\nnuvem    leitura-basica              sim       1           ok\n\nFaltando (0):\n  nenhum\nSobrando (0):\n  nenhum\nDuplicados (0):\n  nenhum\n\nResultado: CONFORME\n"
+    "saida": "Pessoa: tiago.prado@nimbus.dev\nCenário: time plataforma, cargo engenheiro-de-software, nível senior\n\nSistema  Acesso                      Esperado  Encontrado  Situação\n-------  --------------------------  --------  ----------  --------\ne-mail   conta                       sim       1           ok\ngithub   infraestrutura (sensível)   sim       1           ok\ngithub   plataforma                  sim       1           ok\nchat     avisos                      sim       1           ok\nchat     geral                       sim       1           ok\nchat     plataforma                  sim       1           ok\nnuvem    deploy-homolog              sim       1           ok\nnuvem    deploy-producao (sensível)  sim       1           ok\nnuvem    infra-leitura               sim       1           ok\nnuvem    leitura-basica              sim       1           ok\n\nFaltando (0):\n  nenhum\nSobrando (0):\n  nenhum\nDuplicados (0):\n  nenhum\n\nResultado: CONFORME\n"
   },
   "registro": [
     {
       "seq": 1,
-      "inicio": "2026-12-08T00:12:55.310+00:00",
-      "fim": "2026-12-08T00:12:55.310+00:00",
+      "inicio": "2026-12-08T00:56:46.656+00:00",
+      "fim": "2026-12-08T00:56:46.656+00:00",
       "sistema": "email",
       "operacao": "listar_contas",
       "alvo": "*",
@@ -759,8 +759,8 @@
     },
     {
       "seq": 2,
-      "inicio": "2026-12-08T00:12:55.310+00:00",
-      "fim": "2026-12-08T00:12:55.310+00:00",
+      "inicio": "2026-12-08T00:56:46.657+00:00",
+      "fim": "2026-12-08T00:56:46.657+00:00",
       "sistema": "github",
       "operacao": "listar_membros",
       "alvo": "plataforma",
@@ -770,8 +770,8 @@
     },
     {
       "seq": 3,
-      "inicio": "2026-12-08T00:12:55.310+00:00",
-      "fim": "2026-12-08T00:12:55.310+00:00",
+      "inicio": "2026-12-08T00:56:46.657+00:00",
+      "fim": "2026-12-08T00:56:46.657+00:00",
       "sistema": "chat",
       "operacao": "listar_membros",
       "alvo": "avisos",
@@ -781,8 +781,8 @@
     },
     {
       "seq": 4,
-      "inicio": "2026-12-08T00:12:55.310+00:00",
-      "fim": "2026-12-08T00:12:55.310+00:00",
+      "inicio": "2026-12-08T00:56:46.657+00:00",
+      "fim": "2026-12-08T00:56:46.657+00:00",
       "sistema": "nuvem",
       "operacao": "listar_atribuicoes",
       "alvo": "tiago.prado@nimbus.dev",
@@ -792,8 +792,8 @@
     },
     {
       "seq": 5,
-      "inicio": "2026-12-08T00:12:55.310+00:00",
-      "fim": "2026-12-08T00:12:56.109+00:00",
+      "inicio": "2026-12-08T00:56:46.672+00:00",
+      "fim": "2026-12-08T00:56:47.473+00:00",
       "sistema": "email",
       "operacao": "criar_conta",
       "alvo": "tiago.prado@nimbus.dev",
@@ -805,8 +805,8 @@
     },
     {
       "seq": 6,
-      "inicio": "2026-12-08T00:12:55.328+00:00",
-      "fim": "2026-12-08T00:12:56.115+00:00",
+      "inicio": "2026-12-08T00:56:46.673+00:00",
+      "fim": "2026-12-08T00:56:47.473+00:00",
       "sistema": "github",
       "operacao": "adicionar_membro",
       "alvo": "plataforma:tiago.prado@nimbus.dev",
@@ -816,8 +816,8 @@
     },
     {
       "seq": 7,
-      "inicio": "2026-12-08T00:12:55.328+00:00",
-      "fim": "2026-12-08T00:12:56.115+00:00",
+      "inicio": "2026-12-08T00:56:46.673+00:00",
+      "fim": "2026-12-08T00:56:47.474+00:00",
       "sistema": "chat",
       "operacao": "adicionar_membro",
       "alvo": "avisos:tiago.prado@nimbus.dev",
@@ -829,8 +829,8 @@
     },
     {
       "seq": 8,
-      "inicio": "2026-12-08T00:12:55.329+00:00",
-      "fim": "2026-12-08T00:12:56.115+00:00",
+      "inicio": "2026-12-08T00:56:46.673+00:00",
+      "fim": "2026-12-08T00:56:47.474+00:00",
       "sistema": "nuvem",
       "operacao": "atribuir_papel",
       "alvo": "tiago.prado@nimbus.dev:deploy-homolog",
@@ -843,8 +843,8 @@
     },
     {
       "seq": 9,
-      "inicio": "2026-12-08T00:12:56.140+00:00",
-      "fim": "2026-12-08T00:12:56.140+00:00",
+      "inicio": "2026-12-08T00:56:47.497+00:00",
+      "fim": "2026-12-08T00:56:47.497+00:00",
       "sistema": "chat",
       "operacao": "listar_membros",
       "alvo": "geral",
@@ -854,8 +854,8 @@
     },
     {
       "seq": 10,
-      "inicio": "2026-12-08T00:12:56.140+00:00",
-      "fim": "2026-12-08T00:12:56.140+00:00",
+      "inicio": "2026-12-08T00:56:47.498+00:00",
+      "fim": "2026-12-08T00:56:47.498+00:00",
       "sistema": "nuvem",
       "operacao": "listar_atribuicoes",
       "alvo": "tiago.prado@nimbus.dev",
@@ -865,8 +865,8 @@
     },
     {
       "seq": 11,
-      "inicio": "2026-12-08T00:12:56.145+00:00",
-      "fim": "2026-12-08T00:12:56.942+00:00",
+      "inicio": "2026-12-08T00:56:47.504+00:00",
+      "fim": "2026-12-08T00:56:48.302+00:00",
       "sistema": "chat",
       "operacao": "adicionar_membro",
       "alvo": "geral:tiago.prado@nimbus.dev",
@@ -878,8 +878,8 @@
     },
     {
       "seq": 12,
-      "inicio": "2026-12-08T00:12:56.145+00:00",
-      "fim": "2026-12-08T00:12:56.943+00:00",
+      "inicio": "2026-12-08T00:56:47.504+00:00",
+      "fim": "2026-12-08T00:56:48.302+00:00",
       "sistema": "nuvem",
       "operacao": "atribuir_papel",
       "alvo": "tiago.prado@nimbus.dev:infra-leitura",
@@ -892,8 +892,8 @@
     },
     {
       "seq": 13,
-      "inicio": "2026-12-08T00:12:56.955+00:00",
-      "fim": "2026-12-08T00:12:56.955+00:00",
+      "inicio": "2026-12-08T00:56:48.312+00:00",
+      "fim": "2026-12-08T00:56:48.312+00:00",
       "sistema": "chat",
       "operacao": "listar_membros",
       "alvo": "plataforma",
@@ -903,8 +903,8 @@
     },
     {
       "seq": 14,
-      "inicio": "2026-12-08T00:12:56.956+00:00",
-      "fim": "2026-12-08T00:12:56.956+00:00",
+      "inicio": "2026-12-08T00:56:48.313+00:00",
+      "fim": "2026-12-08T00:56:48.313+00:00",
       "sistema": "nuvem",
       "operacao": "listar_atribuicoes",
       "alvo": "tiago.prado@nimbus.dev",
@@ -914,8 +914,8 @@
     },
     {
       "seq": 15,
-      "inicio": "2026-12-08T00:12:56.964+00:00",
-      "fim": "2026-12-08T00:12:57.759+00:00",
+      "inicio": "2026-12-08T00:56:48.320+00:00",
+      "fim": "2026-12-08T00:56:49.121+00:00",
       "sistema": "chat",
       "operacao": "adicionar_membro",
       "alvo": "plataforma:tiago.prado@nimbus.dev",
@@ -927,8 +927,8 @@
     },
     {
       "seq": 16,
-      "inicio": "2026-12-08T00:12:56.969+00:00",
-      "fim": "2026-12-08T00:12:57.759+00:00",
+      "inicio": "2026-12-08T00:56:48.320+00:00",
+      "fim": "2026-12-08T00:56:49.122+00:00",
       "sistema": "nuvem",
       "operacao": "atribuir_papel",
       "alvo": "tiago.prado@nimbus.dev:leitura-basica",
@@ -941,8 +941,8 @@
     },
     {
       "seq": 17,
-      "inicio": "2026-12-08T00:13:03.605+00:00",
-      "fim": "2026-12-08T00:13:03.605+00:00",
+      "inicio": "2026-12-08T00:56:50.329+00:00",
+      "fim": "2026-12-08T00:56:50.329+00:00",
       "sistema": "github",
       "operacao": "listar_membros",
       "alvo": "infraestrutura",
@@ -952,8 +952,8 @@
     },
     {
       "seq": 18,
-      "inicio": "2026-12-08T00:13:03.605+00:00",
-      "fim": "2026-12-08T00:13:03.605+00:00",
+      "inicio": "2026-12-08T00:56:50.329+00:00",
+      "fim": "2026-12-08T00:56:50.329+00:00",
       "sistema": "nuvem",
       "operacao": "listar_atribuicoes",
       "alvo": "tiago.prado@nimbus.dev",
@@ -963,8 +963,8 @@
     },
     {
       "seq": 19,
-      "inicio": "2026-12-08T00:13:03.615+00:00",
-      "fim": "2026-12-08T00:13:04.426+00:00",
+      "inicio": "2026-12-08T00:56:50.339+00:00",
+      "fim": "2026-12-08T00:56:51.140+00:00",
       "sistema": "github",
       "operacao": "adicionar_membro",
       "alvo": "infraestrutura:tiago.prado@nimbus.dev",
@@ -974,8 +974,8 @@
     },
     {
       "seq": 20,
-      "inicio": "2026-12-08T00:13:03.615+00:00",
-      "fim": "2026-12-08T00:13:04.427+00:00",
+      "inicio": "2026-12-08T00:56:50.339+00:00",
+      "fim": "2026-12-08T00:56:51.140+00:00",
       "sistema": "nuvem",
       "operacao": "atribuir_papel",
       "alvo": "tiago.prado@nimbus.dev:deploy-producao",
@@ -989,14 +989,14 @@
   ],
   "trilha_depois": [
     {
-      "horario": "2026-12-08T00:12:54.977058+00:00",
+      "horario": "2026-12-08T00:56:46.405304+00:00",
       "etapa": "solicitacao_rh",
       "detalhe": {
         "texto": "{\"tipo\": \"admissao\", \"pessoa\": \"Tiago Prado\", \"time\": \"plataforma\", \"cargo\": \"engenheiro-de-software\", \"nivel\": \"senior\"}"
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.101631+00:00",
+      "horario": "2026-12-08T00:56:46.448392+00:00",
       "etapa": "consulta_diretorio",
       "detalhe": {
         "ferramenta": "listar_times",
@@ -1044,7 +1044,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.118764+00:00",
+      "horario": "2026-12-08T00:56:46.466497+00:00",
       "etapa": "consulta_diretorio",
       "detalhe": {
         "ferramenta": "listar_cargos",
@@ -1073,7 +1073,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.173879+00:00",
+      "horario": "2026-12-08T00:56:46.548687+00:00",
       "etapa": "pedido_extraido",
       "detalhe": {
         "tipo": "admissao",
@@ -1084,7 +1084,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.177089+00:00",
+      "horario": "2026-12-08T00:56:46.551695+00:00",
       "etapa": "pedido_estruturado",
       "detalhe": {
         "tipo": "admissao",
@@ -1095,7 +1095,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.199622+00:00",
+      "horario": "2026-12-08T00:56:46.568011+00:00",
       "etapa": "consulta_diretorio",
       "detalhe": {
         "ferramenta": "listar_times",
@@ -1143,7 +1143,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.211957+00:00",
+      "horario": "2026-12-08T00:56:46.584492+00:00",
       "etapa": "consulta_diretorio",
       "detalhe": {
         "ferramenta": "listar_cargos",
@@ -1172,7 +1172,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.243419+00:00",
+      "horario": "2026-12-08T00:56:46.602361+00:00",
       "etapa": "consulta_diretorio",
       "detalhe": {
         "ferramenta": "consultar_time",
@@ -1192,7 +1192,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.243997+00:00",
+      "horario": "2026-12-08T00:56:46.610520+00:00",
       "etapa": "workflow",
       "detalhe": {
         "no": "esteira",
@@ -1200,7 +1200,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.263614+00:00",
+      "horario": "2026-12-08T00:56:46.621516+00:00",
       "etapa": "politica",
       "detalhe": {
         "pedido": {
@@ -1272,7 +1272,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.267112+00:00",
+      "horario": "2026-12-08T00:56:46.625975+00:00",
       "etapa": "workflow",
       "detalhe": {
         "no": "esteira",
@@ -1280,10 +1280,10 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.307571+00:00",
+      "horario": "2026-12-08T00:56:46.650616+00:00",
       "etapa": "solicitacao_aprovacao",
       "detalhe": {
-        "id": "4e8abdef-849d-43b9-9ca6-5216ec3570fc",
+        "id": "d8d3a81a-01e4-4483-8163-1d95171c39bc",
         "tipo": "aprovacao",
         "mensagem": "O gestor aprova os acessos sensíveis?",
         "gestor": {
@@ -1306,7 +1306,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.310422+00:00",
+      "horario": "2026-12-08T00:56:46.657114+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -1322,7 +1322,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.310422+00:00",
+      "horario": "2026-12-08T00:56:46.663400+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -1336,7 +1336,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.310422+00:00",
+      "horario": "2026-12-08T00:56:46.666333+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -1350,20 +1350,20 @@
               "id": "chat-2",
               "canal": "avisos",
               "email": "marcos.vieira@nimbus.dev",
-              "criado_em": "2026-12-08T00:12:48.176+00:00"
+              "criado_em": "2026-12-08T00:56:44.780+00:00"
             },
             {
               "id": "chat-5",
               "canal": "avisos",
               "email": "priscila.alencar@nimbus.dev",
-              "criado_em": "2026-12-08T00:12:48.176+00:00"
+              "criado_em": "2026-12-08T00:56:44.780+00:00"
             }
           ]
         }
       }
     },
     {
-      "horario": "2026-12-08T00:12:55.325749+00:00",
+      "horario": "2026-12-08T00:56:46.669280+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -1376,7 +1376,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.115832+00:00",
+      "horario": "2026-12-08T00:56:47.474507+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -1391,15 +1391,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.115832+00:00",
-      "etapa": "workflow",
-      "detalhe": {
-        "no": "esteira",
-        "caminho": "esteira@1/criar_email@1"
-      }
-    },
-    {
-      "horario": "2026-12-08T00:12:56.127941+00:00",
+      "horario": "2026-12-08T00:56:47.482672+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "PUT",
@@ -1414,7 +1406,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.131961+00:00",
+      "horario": "2026-12-08T00:56:47.485261+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -1427,12 +1419,12 @@
           "id": "chat-7",
           "canal": "avisos",
           "email": "tiago.prado@nimbus.dev",
-          "criado_em": "2026-12-08T00:12:55.328+00:00"
+          "criado_em": "2026-12-08T00:56:46.673+00:00"
         }
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.134960+00:00",
+      "horario": "2026-12-08T00:56:47.490894+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -1450,7 +1442,15 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.141960+00:00",
+      "horario": "2026-12-08T00:56:47.494553+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/criar_email@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:56:47.498190+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -1464,20 +1464,20 @@
               "id": "chat-1",
               "canal": "geral",
               "email": "marcos.vieira@nimbus.dev",
-              "criado_em": "2026-12-08T00:12:48.176+00:00"
+              "criado_em": "2026-12-08T00:56:44.780+00:00"
             },
             {
               "id": "chat-4",
               "canal": "geral",
               "email": "priscila.alencar@nimbus.dev",
-              "criado_em": "2026-12-08T00:12:48.176+00:00"
+              "criado_em": "2026-12-08T00:56:44.780+00:00"
             }
           ]
         }
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.145673+00:00",
+      "horario": "2026-12-08T00:56:47.501302+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -1496,7 +1496,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.145673+00:00",
+      "horario": "2026-12-08T00:56:47.506841+00:00",
       "etapa": "workflow",
       "detalhe": {
         "no": "esteira",
@@ -1504,7 +1504,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.944068+00:00",
+      "horario": "2026-12-08T00:56:48.303603+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -1517,12 +1517,12 @@
           "id": "chat-8",
           "canal": "geral",
           "email": "tiago.prado@nimbus.dev",
-          "criado_em": "2026-12-08T00:12:56.145+00:00"
+          "criado_em": "2026-12-08T00:56:47.504+00:00"
         }
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.948050+00:00",
+      "horario": "2026-12-08T00:56:48.309462+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -1540,7 +1540,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.957505+00:00",
+      "horario": "2026-12-08T00:56:48.313304+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -1554,7 +1554,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:56.965987+00:00",
+      "horario": "2026-12-08T00:56:48.317325+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -1578,7 +1578,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:57.761418+00:00",
+      "horario": "2026-12-08T00:56:49.123016+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -1591,12 +1591,12 @@
           "id": "chat-9",
           "canal": "plataforma",
           "email": "tiago.prado@nimbus.dev",
-          "criado_em": "2026-12-08T00:12:56.964+00:00"
+          "criado_em": "2026-12-08T00:56:48.320+00:00"
         }
       }
     },
     {
-      "horario": "2026-12-08T00:12:57.764823+00:00",
+      "horario": "2026-12-08T00:56:49.135209+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -1614,7 +1614,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:57.773328+00:00",
+      "horario": "2026-12-08T00:56:49.140948+00:00",
       "etapa": "workflow",
       "detalhe": {
         "no": "esteira",
@@ -1622,7 +1622,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:12:57.777370+00:00",
+      "horario": "2026-12-08T00:56:49.146230+00:00",
       "etapa": "workflow",
       "detalhe": {
         "no": "esteira",
@@ -1630,10 +1630,10 @@
       }
     },
     {
-      "horario": "2026-12-08T00:13:03.482250+00:00",
+      "horario": "2026-12-08T00:56:50.281503+00:00",
       "etapa": "decisao_gestor",
       "detalhe": {
-        "pendencia_id": "4e8abdef-849d-43b9-9ca6-5216ec3570fc",
+        "pendencia_id": "d8d3a81a-01e4-4483-8163-1d95171c39bc",
         "resposta": {
           "aprovado": true
         },
@@ -1645,7 +1645,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:13:03.606249+00:00",
+      "horario": "2026-12-08T00:56:50.330534+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -1659,7 +1659,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:13:03.610712+00:00",
+      "horario": "2026-12-08T00:56:50.335092+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "GET",
@@ -1688,7 +1688,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:13:04.427565+00:00",
+      "horario": "2026-12-08T00:56:51.141366+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "PUT",
@@ -1703,7 +1703,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:13:04.432092+00:00",
+      "horario": "2026-12-08T00:56:51.146972+00:00",
       "etapa": "sistema_http",
       "detalhe": {
         "metodo": "POST",
@@ -1721,7 +1721,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:13:04.439090+00:00",
+      "horario": "2026-12-08T00:56:51.154437+00:00",
       "etapa": "workflow",
       "detalhe": {
         "no": "esteira",
@@ -1729,7 +1729,7 @@
       }
     },
     {
-      "horario": "2026-12-08T00:13:04.444559+00:00",
+      "horario": "2026-12-08T00:56:51.161591+00:00",
       "etapa": "workflow",
       "detalhe": {
         "no": "esteira",
@@ -1737,14 +1737,14 @@
       }
     },
     {
-      "horario": "2026-12-08T00:13:04.463876+00:00",
+      "horario": "2026-12-08T00:56:51.172004+00:00",
       "etapa": "conclusao",
       "detalhe": {
         "situacao": "concluido"
       }
     },
     {
-      "horario": "2026-12-08T00:13:04.466889+00:00",
+      "horario": "2026-12-08T00:56:51.174926+00:00",
       "etapa": "workflow",
       "detalhe": {
         "no": "esteira",

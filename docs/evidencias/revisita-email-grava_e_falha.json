@@ -1,0 +1,233 @@
+{
+  "inicio": "2026-12-08T00:56:28.356982+00:00",
+  "sistema": "email",
+  "modo": "grava_e_falha",
+  "escopo": "Cliente HTTP e Nimbus reais, sem Gemini",
+  "status": "aprovado",
+  "estado_criado": {
+    "email": true,
+    "times_github": [],
+    "canais": [],
+    "papeis_nuvem": []
+  },
+  "estado_final": {
+    "email": false,
+    "times_github": [],
+    "canais": [],
+    "papeis_nuvem": []
+  },
+  "fim": "2026-12-08T00:56:30.396661+00:00",
+  "trilha": [
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/email/contas",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "contas": [
+            "marcos.vieira@nimbus.dev",
+            "priscila.alencar@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://localhost:8100/email/contas",
+        "corpo": {
+          "email": "revisita.qa@nimbus.dev"
+        },
+        "status": 504,
+        "resultado": {
+          "erro": "tempo de resposta esgotado"
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/email/contas",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "contas": [
+            "marcos.vieira@nimbus.dev",
+            "priscila.alencar@nimbus.dev",
+            "revisita.qa@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/email/contas",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "contas": [
+            "marcos.vieira@nimbus.dev",
+            "priscila.alencar@nimbus.dev",
+            "revisita.qa@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/email/contas",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "contas": [
+            "marcos.vieira@nimbus.dev",
+            "priscila.alencar@nimbus.dev",
+            "revisita.qa@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "DELETE",
+        "url": "http://localhost:8100/email/contas/revisita.qa%40nimbus.dev",
+        "corpo": null,
+        "status": 504,
+        "resultado": {
+          "erro": "tempo de resposta esgotado"
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/email/contas",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "contas": [
+            "marcos.vieira@nimbus.dev",
+            "priscila.alencar@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/email/contas",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "contas": [
+            "marcos.vieira@nimbus.dev",
+            "priscila.alencar@nimbus.dev"
+          ]
+        }
+      }
+    }
+  ],
+  "registro": [
+    {
+      "seq": 1,
+      "inicio": "2026-12-08T00:56:28.368+00:00",
+      "fim": "2026-12-08T00:56:28.368+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 2,
+      "inicio": "2026-12-08T00:56:28.369+00:00",
+      "fim": "2026-12-08T00:56:29.169+00:00",
+      "sistema": "email",
+      "operacao": "criar_conta",
+      "alvo": "revisita.qa@nimbus.dev",
+      "corpo": {
+        "email": "revisita.qa@nimbus.dev"
+      },
+      "status": 504,
+      "efeito": "criado"
+    },
+    {
+      "seq": 3,
+      "inicio": "2026-12-08T00:56:29.371+00:00",
+      "fim": "2026-12-08T00:56:29.371+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 4,
+      "inicio": "2026-12-08T00:56:29.377+00:00",
+      "fim": "2026-12-08T00:56:29.377+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 5,
+      "inicio": "2026-12-08T00:56:29.384+00:00",
+      "fim": "2026-12-08T00:56:29.384+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 6,
+      "inicio": "2026-12-08T00:56:29.385+00:00",
+      "fim": "2026-12-08T00:56:30.186+00:00",
+      "sistema": "email",
+      "operacao": "remover_conta",
+      "alvo": "revisita.qa@nimbus.dev",
+      "corpo": null,
+      "status": 504,
+      "efeito": "removido"
+    },
+    {
+      "seq": 7,
+      "inicio": "2026-12-08T00:56:30.388+00:00",
+      "fim": "2026-12-08T00:56:30.388+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 8,
+      "inicio": "2026-12-08T00:56:30.393+00:00",
+      "fim": "2026-12-08T00:56:30.394+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    }
+  ]
+}

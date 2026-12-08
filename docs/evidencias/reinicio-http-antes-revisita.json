@@ -1,0 +1,1757 @@
+{
+  "inicio": "2026-12-08T00:12:39.676797+00:00",
+  "commit": "d61eb781fb17299bf596bbb3de73f9c66393a878",
+  "adk": "2.16.0",
+  "porta_api": 8088,
+  "limites": "BaseLlm controlado; Gemini NOT RUN; porta alternativa 8088, não oficial 8000",
+  "status": "PASS",
+  "processos": [
+    {
+      "nome": "sistemas",
+      "pid": 10236
+    },
+    {
+      "nome": "mcp",
+      "pid": 14540
+    },
+    {
+      "nome": "api1",
+      "pid": 21308
+    },
+    {
+      "nome": "api2",
+      "pid": 16640
+    }
+  ],
+  "pedido_antes": {
+    "pedido_id": "0b0e3069-0f67-4595-b699-10464cb18511",
+    "situacao": "aguardando_resposta",
+    "pendencia": {
+      "id": "4e8abdef-849d-43b9-9ca6-5216ec3570fc",
+      "tipo": "aprovacao",
+      "mensagem": "O gestor aprova os acessos sensíveis?",
+      "gestor": {
+        "id": "g3",
+        "nome": "Sofia Arantes",
+        "email": "sofia.arantes@nimbus.dev"
+      },
+      "acessos": [
+        {
+          "sistema": "github",
+          "recurso": "infraestrutura",
+          "sensivel": true
+        },
+        {
+          "sistema": "nuvem",
+          "recurso": "deploy-producao",
+          "sensivel": true
+        }
+      ]
+    },
+    "pedido": {
+      "tipo": "admissao",
+      "pessoa": "Tiago Prado",
+      "time": "plataforma",
+      "cargo": "engenheiro-de-software",
+      "nivel": "senior",
+      "email": "tiago.prado@nimbus.dev"
+    },
+    "acessos": {
+      "criados": [
+        "chat:avisos",
+        "chat:geral",
+        "chat:plataforma",
+        "email:conta",
+        "github:plataforma",
+        "nuvem:deploy-homolog",
+        "nuvem:infra-leitura",
+        "nuvem:leitura-basica"
+      ],
+      "revogados": []
+    }
+  },
+  "trilha_antes": [
+    {
+      "horario": "2026-12-08T00:12:54.977058+00:00",
+      "etapa": "solicitacao_rh",
+      "detalhe": {
+        "texto": "{\"tipo\": \"admissao\", \"pessoa\": \"Tiago Prado\", \"time\": \"plataforma\", \"cargo\": \"engenheiro-de-software\", \"nivel\": \"senior\"}"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.101631+00:00",
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_times",
+        "argumentos": {},
+        "resultado": {
+          "times": [
+            {
+              "id": "pagamentos",
+              "nome": "Pagamentos",
+              "gestor": {
+                "id": "g1",
+                "nome": "Helena Braga",
+                "email": "helena.braga@nimbus.dev"
+              }
+            },
+            {
+              "id": "risco",
+              "nome": "Risco",
+              "gestor": {
+                "id": "g2",
+                "nome": "Otávio Lins",
+                "email": "otavio.lins@nimbus.dev"
+              }
+            },
+            {
+              "id": "plataforma",
+              "nome": "Plataforma",
+              "gestor": {
+                "id": "g3",
+                "nome": "Sofia Arantes",
+                "email": "sofia.arantes@nimbus.dev"
+              }
+            },
+            {
+              "id": "dados",
+              "nome": "Dados",
+              "gestor": {
+                "id": "g4",
+                "nome": "Caio Ferraz",
+                "email": "caio.ferraz@nimbus.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.118764+00:00",
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_cargos",
+        "argumentos": {},
+        "resultado": {
+          "cargos": [
+            {
+              "id": "engenheiro-de-software",
+              "nome": "Engenheiro de software"
+            },
+            {
+              "id": "engenheiro-de-dados",
+              "nome": "Engenheiro de dados"
+            },
+            {
+              "id": "analista-de-produto",
+              "nome": "Analista de produto"
+            }
+          ],
+          "niveis": [
+            "junior",
+            "pleno",
+            "senior"
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.173879+00:00",
+      "etapa": "pedido_extraido",
+      "detalhe": {
+        "tipo": "admissao",
+        "pessoa": "Tiago Prado",
+        "time": "plataforma",
+        "cargo": "engenheiro-de-software",
+        "nivel": "senior"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.177089+00:00",
+      "etapa": "pedido_estruturado",
+      "detalhe": {
+        "tipo": "admissao",
+        "pessoa": "Tiago Prado",
+        "time": "plataforma",
+        "cargo": "engenheiro-de-software",
+        "nivel": "senior"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.199622+00:00",
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_times",
+        "argumentos": {},
+        "resultado": {
+          "times": [
+            {
+              "id": "pagamentos",
+              "nome": "Pagamentos",
+              "gestor": {
+                "id": "g1",
+                "nome": "Helena Braga",
+                "email": "helena.braga@nimbus.dev"
+              }
+            },
+            {
+              "id": "risco",
+              "nome": "Risco",
+              "gestor": {
+                "id": "g2",
+                "nome": "Otávio Lins",
+                "email": "otavio.lins@nimbus.dev"
+              }
+            },
+            {
+              "id": "plataforma",
+              "nome": "Plataforma",
+              "gestor": {
+                "id": "g3",
+                "nome": "Sofia Arantes",
+                "email": "sofia.arantes@nimbus.dev"
+              }
+            },
+            {
+              "id": "dados",
+              "nome": "Dados",
+              "gestor": {
+                "id": "g4",
+                "nome": "Caio Ferraz",
+                "email": "caio.ferraz@nimbus.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.211957+00:00",
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_cargos",
+        "argumentos": {},
+        "resultado": {
+          "cargos": [
+            {
+              "id": "engenheiro-de-software",
+              "nome": "Engenheiro de software"
+            },
+            {
+              "id": "engenheiro-de-dados",
+              "nome": "Engenheiro de dados"
+            },
+            {
+              "id": "analista-de-produto",
+              "nome": "Analista de produto"
+            }
+          ],
+          "niveis": [
+            "junior",
+            "pleno",
+            "senior"
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.243419+00:00",
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "consultar_time",
+        "argumentos": {
+          "nome_ou_id": "plataforma"
+        },
+        "resultado": {
+          "encontrado": true,
+          "id": "plataforma",
+          "nome": "Plataforma",
+          "gestor": {
+            "id": "g3",
+            "nome": "Sofia Arantes",
+            "email": "sofia.arantes@nimbus.dev"
+          }
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.243997+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/interpretar@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.263614+00:00",
+      "etapa": "politica",
+      "detalhe": {
+        "pedido": {
+          "tipo": "admissao",
+          "pessoa": "Tiago Prado",
+          "time": "plataforma",
+          "cargo": "engenheiro-de-software",
+          "nivel": "senior",
+          "email": "tiago.prado@nimbus.dev"
+        },
+        "erros": [],
+        "gestor": {
+          "id": "g3",
+          "nome": "Sofia Arantes",
+          "email": "sofia.arantes@nimbus.dev"
+        },
+        "acessos": [
+          {
+            "sistema": "chat",
+            "recurso": "avisos",
+            "sensivel": false
+          },
+          {
+            "sistema": "chat",
+            "recurso": "geral",
+            "sensivel": false
+          },
+          {
+            "sistema": "chat",
+            "recurso": "plataforma",
+            "sensivel": false
+          },
+          {
+            "sistema": "email",
+            "recurso": "conta",
+            "sensivel": false
+          },
+          {
+            "sistema": "github",
+            "recurso": "infraestrutura",
+            "sensivel": true
+          },
+          {
+            "sistema": "github",
+            "recurso": "plataforma",
+            "sensivel": false
+          },
+          {
+            "sistema": "nuvem",
+            "recurso": "deploy-homolog",
+            "sensivel": false
+          },
+          {
+            "sistema": "nuvem",
+            "recurso": "deploy-producao",
+            "sensivel": true
+          },
+          {
+            "sistema": "nuvem",
+            "recurso": "infra-leitura",
+            "sensivel": false
+          },
+          {
+            "sistema": "nuvem",
+            "recurso": "leitura-basica",
+            "sensivel": false
+          }
+        ]
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.267112+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/planejar@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.307571+00:00",
+      "etapa": "solicitacao_aprovacao",
+      "detalhe": {
+        "id": "4e8abdef-849d-43b9-9ca6-5216ec3570fc",
+        "tipo": "aprovacao",
+        "mensagem": "O gestor aprova os acessos sensíveis?",
+        "gestor": {
+          "id": "g3",
+          "nome": "Sofia Arantes",
+          "email": "sofia.arantes@nimbus.dev"
+        },
+        "acessos": [
+          {
+            "sistema": "github",
+            "recurso": "infraestrutura",
+            "sensivel": true
+          },
+          {
+            "sistema": "nuvem",
+            "recurso": "deploy-producao",
+            "sensivel": true
+          }
+        ]
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.310422+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/email/contas",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "contas": [
+            "marcos.vieira@nimbus.dev",
+            "priscila.alencar@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.310422+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/github/times/plataforma/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "plataforma",
+          "membros": []
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.310422+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/chat/canais/avisos/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "avisos",
+          "registros": [
+            {
+              "id": "chat-2",
+              "canal": "avisos",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:12:48.176+00:00"
+            },
+            {
+              "id": "chat-5",
+              "canal": "avisos",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:12:48.176+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.325749+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/nuvem/papeis?email=tiago.prado%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "atribuicoes": []
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.115832+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/email/contas",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev"
+        },
+        "status": 201,
+        "resultado": {
+          "email": "tiago.prado@nimbus.dev"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.115832+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/criar_email@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.127941+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "PUT",
+        "url": "http://127.0.0.1:8100/github/times/plataforma/membros/tiago.prado%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "plataforma",
+          "email": "tiago.prado@nimbus.dev",
+          "ja_era_membro": false
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.131961+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/chat/canais/avisos/membros",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "chat-7",
+          "canal": "avisos",
+          "email": "tiago.prado@nimbus.dev",
+          "criado_em": "2026-12-08T00:12:55.328+00:00"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.134960+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/nuvem/papeis",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "deploy-homolog"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "atr-8",
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "deploy-homolog"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.141960+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/chat/canais/geral/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "geral",
+          "registros": [
+            {
+              "id": "chat-1",
+              "canal": "geral",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:12:48.176+00:00"
+            },
+            {
+              "id": "chat-4",
+              "canal": "geral",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:12:48.176+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.145673+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/nuvem/papeis?email=tiago.prado%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "atribuicoes": [
+            {
+              "id": "atr-8",
+              "email": "tiago.prado@nimbus.dev",
+              "papel": "deploy-homolog"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.145673+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/criar_github@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.944068+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/chat/canais/geral/membros",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "chat-8",
+          "canal": "geral",
+          "email": "tiago.prado@nimbus.dev",
+          "criado_em": "2026-12-08T00:12:56.145+00:00"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.948050+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/nuvem/papeis",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "infra-leitura"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "atr-9",
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "infra-leitura"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.957505+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/chat/canais/plataforma/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "plataforma",
+          "registros": []
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.965987+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/nuvem/papeis?email=tiago.prado%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "atribuicoes": [
+            {
+              "id": "atr-8",
+              "email": "tiago.prado@nimbus.dev",
+              "papel": "deploy-homolog"
+            },
+            {
+              "id": "atr-9",
+              "email": "tiago.prado@nimbus.dev",
+              "papel": "infra-leitura"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:57.761418+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/chat/canais/plataforma/membros",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "chat-9",
+          "canal": "plataforma",
+          "email": "tiago.prado@nimbus.dev",
+          "criado_em": "2026-12-08T00:12:56.964+00:00"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:57.764823+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/nuvem/papeis",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "leitura-basica"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "atr-10",
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "leitura-basica"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:57.773328+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/criar_chat@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:57.777370+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/criar_nuvem@1"
+      }
+    }
+  ],
+  "pedido_depois": {
+    "pedido_id": "0b0e3069-0f67-4595-b699-10464cb18511",
+    "situacao": "concluido",
+    "pendencia": null,
+    "pedido": {
+      "tipo": "admissao",
+      "pessoa": "Tiago Prado",
+      "time": "plataforma",
+      "cargo": "engenheiro-de-software",
+      "nivel": "senior",
+      "email": "tiago.prado@nimbus.dev"
+    },
+    "acessos": {
+      "criados": [
+        "chat:avisos",
+        "chat:geral",
+        "chat:plataforma",
+        "email:conta",
+        "github:infraestrutura",
+        "github:plataforma",
+        "nuvem:deploy-homolog",
+        "nuvem:deploy-producao",
+        "nuvem:infra-leitura",
+        "nuvem:leitura-basica"
+      ],
+      "revogados": []
+    }
+  },
+  "verificador": {
+    "codigo": 0,
+    "saida": "Pessoa: tiago.prado@nimbus.dev\nCen�rio: time plataforma, cargo engenheiro-de-software, n�vel senior\n\nSistema  Acesso                      Esperado  Encontrado  Situa��o\n-------  --------------------------  --------  ----------  --------\ne-mail   conta                       sim       1           ok\ngithub   infraestrutura (sens�vel)   sim       1           ok\ngithub   plataforma                  sim       1           ok\nchat     avisos                      sim       1           ok\nchat     geral                       sim       1           ok\nchat     plataforma                  sim       1           ok\nnuvem    deploy-homolog              sim       1           ok\nnuvem    deploy-producao (sens�vel)  sim       1           ok\nnuvem    infra-leitura               sim       1           ok\nnuvem    leitura-basica              sim       1           ok\n\nFaltando (0):\n  nenhum\nSobrando (0):\n  nenhum\nDuplicados (0):\n  nenhum\n\nResultado: CONFORME\n"
+  },
+  "registro": [
+    {
+      "seq": 1,
+      "inicio": "2026-12-08T00:12:55.310+00:00",
+      "fim": "2026-12-08T00:12:55.310+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 2,
+      "inicio": "2026-12-08T00:12:55.310+00:00",
+      "fim": "2026-12-08T00:12:55.310+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 3,
+      "inicio": "2026-12-08T00:12:55.310+00:00",
+      "fim": "2026-12-08T00:12:55.310+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "avisos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 4,
+      "inicio": "2026-12-08T00:12:55.310+00:00",
+      "fim": "2026-12-08T00:12:55.310+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "tiago.prado@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 5,
+      "inicio": "2026-12-08T00:12:55.310+00:00",
+      "fim": "2026-12-08T00:12:56.109+00:00",
+      "sistema": "email",
+      "operacao": "criar_conta",
+      "alvo": "tiago.prado@nimbus.dev",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 6,
+      "inicio": "2026-12-08T00:12:55.328+00:00",
+      "fim": "2026-12-08T00:12:56.115+00:00",
+      "sistema": "github",
+      "operacao": "adicionar_membro",
+      "alvo": "plataforma:tiago.prado@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "criado"
+    },
+    {
+      "seq": 7,
+      "inicio": "2026-12-08T00:12:55.328+00:00",
+      "fim": "2026-12-08T00:12:56.115+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "avisos:tiago.prado@nimbus.dev",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 8,
+      "inicio": "2026-12-08T00:12:55.329+00:00",
+      "fim": "2026-12-08T00:12:56.115+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "tiago.prado@nimbus.dev:deploy-homolog",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev",
+        "papel": "deploy-homolog"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 9,
+      "inicio": "2026-12-08T00:12:56.140+00:00",
+      "fim": "2026-12-08T00:12:56.140+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "geral",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 10,
+      "inicio": "2026-12-08T00:12:56.140+00:00",
+      "fim": "2026-12-08T00:12:56.140+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "tiago.prado@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 11,
+      "inicio": "2026-12-08T00:12:56.145+00:00",
+      "fim": "2026-12-08T00:12:56.942+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "geral:tiago.prado@nimbus.dev",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 12,
+      "inicio": "2026-12-08T00:12:56.145+00:00",
+      "fim": "2026-12-08T00:12:56.943+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "tiago.prado@nimbus.dev:infra-leitura",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev",
+        "papel": "infra-leitura"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 13,
+      "inicio": "2026-12-08T00:12:56.955+00:00",
+      "fim": "2026-12-08T00:12:56.955+00:00",
+      "sistema": "chat",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 14,
+      "inicio": "2026-12-08T00:12:56.956+00:00",
+      "fim": "2026-12-08T00:12:56.956+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "tiago.prado@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 15,
+      "inicio": "2026-12-08T00:12:56.964+00:00",
+      "fim": "2026-12-08T00:12:57.759+00:00",
+      "sistema": "chat",
+      "operacao": "adicionar_membro",
+      "alvo": "plataforma:tiago.prado@nimbus.dev",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 16,
+      "inicio": "2026-12-08T00:12:56.969+00:00",
+      "fim": "2026-12-08T00:12:57.759+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "tiago.prado@nimbus.dev:leitura-basica",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev",
+        "papel": "leitura-basica"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 17,
+      "inicio": "2026-12-08T00:13:03.605+00:00",
+      "fim": "2026-12-08T00:13:03.605+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "infraestrutura",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 18,
+      "inicio": "2026-12-08T00:13:03.605+00:00",
+      "fim": "2026-12-08T00:13:03.605+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "tiago.prado@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 19,
+      "inicio": "2026-12-08T00:13:03.615+00:00",
+      "fim": "2026-12-08T00:13:04.426+00:00",
+      "sistema": "github",
+      "operacao": "adicionar_membro",
+      "alvo": "infraestrutura:tiago.prado@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "criado"
+    },
+    {
+      "seq": 20,
+      "inicio": "2026-12-08T00:13:03.615+00:00",
+      "fim": "2026-12-08T00:13:04.427+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "tiago.prado@nimbus.dev:deploy-producao",
+      "corpo": {
+        "email": "tiago.prado@nimbus.dev",
+        "papel": "deploy-producao"
+      },
+      "status": 201,
+      "efeito": "criado"
+    }
+  ],
+  "trilha_depois": [
+    {
+      "horario": "2026-12-08T00:12:54.977058+00:00",
+      "etapa": "solicitacao_rh",
+      "detalhe": {
+        "texto": "{\"tipo\": \"admissao\", \"pessoa\": \"Tiago Prado\", \"time\": \"plataforma\", \"cargo\": \"engenheiro-de-software\", \"nivel\": \"senior\"}"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.101631+00:00",
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_times",
+        "argumentos": {},
+        "resultado": {
+          "times": [
+            {
+              "id": "pagamentos",
+              "nome": "Pagamentos",
+              "gestor": {
+                "id": "g1",
+                "nome": "Helena Braga",
+                "email": "helena.braga@nimbus.dev"
+              }
+            },
+            {
+              "id": "risco",
+              "nome": "Risco",
+              "gestor": {
+                "id": "g2",
+                "nome": "Otávio Lins",
+                "email": "otavio.lins@nimbus.dev"
+              }
+            },
+            {
+              "id": "plataforma",
+              "nome": "Plataforma",
+              "gestor": {
+                "id": "g3",
+                "nome": "Sofia Arantes",
+                "email": "sofia.arantes@nimbus.dev"
+              }
+            },
+            {
+              "id": "dados",
+              "nome": "Dados",
+              "gestor": {
+                "id": "g4",
+                "nome": "Caio Ferraz",
+                "email": "caio.ferraz@nimbus.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.118764+00:00",
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_cargos",
+        "argumentos": {},
+        "resultado": {
+          "cargos": [
+            {
+              "id": "engenheiro-de-software",
+              "nome": "Engenheiro de software"
+            },
+            {
+              "id": "engenheiro-de-dados",
+              "nome": "Engenheiro de dados"
+            },
+            {
+              "id": "analista-de-produto",
+              "nome": "Analista de produto"
+            }
+          ],
+          "niveis": [
+            "junior",
+            "pleno",
+            "senior"
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.173879+00:00",
+      "etapa": "pedido_extraido",
+      "detalhe": {
+        "tipo": "admissao",
+        "pessoa": "Tiago Prado",
+        "time": "plataforma",
+        "cargo": "engenheiro-de-software",
+        "nivel": "senior"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.177089+00:00",
+      "etapa": "pedido_estruturado",
+      "detalhe": {
+        "tipo": "admissao",
+        "pessoa": "Tiago Prado",
+        "time": "plataforma",
+        "cargo": "engenheiro-de-software",
+        "nivel": "senior"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.199622+00:00",
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_times",
+        "argumentos": {},
+        "resultado": {
+          "times": [
+            {
+              "id": "pagamentos",
+              "nome": "Pagamentos",
+              "gestor": {
+                "id": "g1",
+                "nome": "Helena Braga",
+                "email": "helena.braga@nimbus.dev"
+              }
+            },
+            {
+              "id": "risco",
+              "nome": "Risco",
+              "gestor": {
+                "id": "g2",
+                "nome": "Otávio Lins",
+                "email": "otavio.lins@nimbus.dev"
+              }
+            },
+            {
+              "id": "plataforma",
+              "nome": "Plataforma",
+              "gestor": {
+                "id": "g3",
+                "nome": "Sofia Arantes",
+                "email": "sofia.arantes@nimbus.dev"
+              }
+            },
+            {
+              "id": "dados",
+              "nome": "Dados",
+              "gestor": {
+                "id": "g4",
+                "nome": "Caio Ferraz",
+                "email": "caio.ferraz@nimbus.dev"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.211957+00:00",
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "listar_cargos",
+        "argumentos": {},
+        "resultado": {
+          "cargos": [
+            {
+              "id": "engenheiro-de-software",
+              "nome": "Engenheiro de software"
+            },
+            {
+              "id": "engenheiro-de-dados",
+              "nome": "Engenheiro de dados"
+            },
+            {
+              "id": "analista-de-produto",
+              "nome": "Analista de produto"
+            }
+          ],
+          "niveis": [
+            "junior",
+            "pleno",
+            "senior"
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.243419+00:00",
+      "etapa": "consulta_diretorio",
+      "detalhe": {
+        "ferramenta": "consultar_time",
+        "argumentos": {
+          "nome_ou_id": "plataforma"
+        },
+        "resultado": {
+          "encontrado": true,
+          "id": "plataforma",
+          "nome": "Plataforma",
+          "gestor": {
+            "id": "g3",
+            "nome": "Sofia Arantes",
+            "email": "sofia.arantes@nimbus.dev"
+          }
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.243997+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/interpretar@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.263614+00:00",
+      "etapa": "politica",
+      "detalhe": {
+        "pedido": {
+          "tipo": "admissao",
+          "pessoa": "Tiago Prado",
+          "time": "plataforma",
+          "cargo": "engenheiro-de-software",
+          "nivel": "senior",
+          "email": "tiago.prado@nimbus.dev"
+        },
+        "erros": [],
+        "gestor": {
+          "id": "g3",
+          "nome": "Sofia Arantes",
+          "email": "sofia.arantes@nimbus.dev"
+        },
+        "acessos": [
+          {
+            "sistema": "chat",
+            "recurso": "avisos",
+            "sensivel": false
+          },
+          {
+            "sistema": "chat",
+            "recurso": "geral",
+            "sensivel": false
+          },
+          {
+            "sistema": "chat",
+            "recurso": "plataforma",
+            "sensivel": false
+          },
+          {
+            "sistema": "email",
+            "recurso": "conta",
+            "sensivel": false
+          },
+          {
+            "sistema": "github",
+            "recurso": "infraestrutura",
+            "sensivel": true
+          },
+          {
+            "sistema": "github",
+            "recurso": "plataforma",
+            "sensivel": false
+          },
+          {
+            "sistema": "nuvem",
+            "recurso": "deploy-homolog",
+            "sensivel": false
+          },
+          {
+            "sistema": "nuvem",
+            "recurso": "deploy-producao",
+            "sensivel": true
+          },
+          {
+            "sistema": "nuvem",
+            "recurso": "infra-leitura",
+            "sensivel": false
+          },
+          {
+            "sistema": "nuvem",
+            "recurso": "leitura-basica",
+            "sensivel": false
+          }
+        ]
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.267112+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/planejar@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.307571+00:00",
+      "etapa": "solicitacao_aprovacao",
+      "detalhe": {
+        "id": "4e8abdef-849d-43b9-9ca6-5216ec3570fc",
+        "tipo": "aprovacao",
+        "mensagem": "O gestor aprova os acessos sensíveis?",
+        "gestor": {
+          "id": "g3",
+          "nome": "Sofia Arantes",
+          "email": "sofia.arantes@nimbus.dev"
+        },
+        "acessos": [
+          {
+            "sistema": "github",
+            "recurso": "infraestrutura",
+            "sensivel": true
+          },
+          {
+            "sistema": "nuvem",
+            "recurso": "deploy-producao",
+            "sensivel": true
+          }
+        ]
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.310422+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/email/contas",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "contas": [
+            "marcos.vieira@nimbus.dev",
+            "priscila.alencar@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.310422+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/github/times/plataforma/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "plataforma",
+          "membros": []
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.310422+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/chat/canais/avisos/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "avisos",
+          "registros": [
+            {
+              "id": "chat-2",
+              "canal": "avisos",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:12:48.176+00:00"
+            },
+            {
+              "id": "chat-5",
+              "canal": "avisos",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:12:48.176+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:55.325749+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/nuvem/papeis?email=tiago.prado%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "atribuicoes": []
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.115832+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/email/contas",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev"
+        },
+        "status": 201,
+        "resultado": {
+          "email": "tiago.prado@nimbus.dev"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.115832+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/criar_email@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.127941+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "PUT",
+        "url": "http://127.0.0.1:8100/github/times/plataforma/membros/tiago.prado%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "plataforma",
+          "email": "tiago.prado@nimbus.dev",
+          "ja_era_membro": false
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.131961+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/chat/canais/avisos/membros",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "chat-7",
+          "canal": "avisos",
+          "email": "tiago.prado@nimbus.dev",
+          "criado_em": "2026-12-08T00:12:55.328+00:00"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.134960+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/nuvem/papeis",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "deploy-homolog"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "atr-8",
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "deploy-homolog"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.141960+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/chat/canais/geral/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "geral",
+          "registros": [
+            {
+              "id": "chat-1",
+              "canal": "geral",
+              "email": "marcos.vieira@nimbus.dev",
+              "criado_em": "2026-12-08T00:12:48.176+00:00"
+            },
+            {
+              "id": "chat-4",
+              "canal": "geral",
+              "email": "priscila.alencar@nimbus.dev",
+              "criado_em": "2026-12-08T00:12:48.176+00:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.145673+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/nuvem/papeis?email=tiago.prado%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "atribuicoes": [
+            {
+              "id": "atr-8",
+              "email": "tiago.prado@nimbus.dev",
+              "papel": "deploy-homolog"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.145673+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/criar_github@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.944068+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/chat/canais/geral/membros",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "chat-8",
+          "canal": "geral",
+          "email": "tiago.prado@nimbus.dev",
+          "criado_em": "2026-12-08T00:12:56.145+00:00"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.948050+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/nuvem/papeis",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "infra-leitura"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "atr-9",
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "infra-leitura"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.957505+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/chat/canais/plataforma/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "canal": "plataforma",
+          "registros": []
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:56.965987+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/nuvem/papeis?email=tiago.prado%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "atribuicoes": [
+            {
+              "id": "atr-8",
+              "email": "tiago.prado@nimbus.dev",
+              "papel": "deploy-homolog"
+            },
+            {
+              "id": "atr-9",
+              "email": "tiago.prado@nimbus.dev",
+              "papel": "infra-leitura"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:57.761418+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/chat/canais/plataforma/membros",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "chat-9",
+          "canal": "plataforma",
+          "email": "tiago.prado@nimbus.dev",
+          "criado_em": "2026-12-08T00:12:56.964+00:00"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:57.764823+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/nuvem/papeis",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "leitura-basica"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "atr-10",
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "leitura-basica"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:57.773328+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/criar_chat@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:12:57.777370+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/criar_nuvem@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:13:03.482250+00:00",
+      "etapa": "decisao_gestor",
+      "detalhe": {
+        "pendencia_id": "4e8abdef-849d-43b9-9ca6-5216ec3570fc",
+        "resposta": {
+          "aprovado": true
+        },
+        "gestor": {
+          "id": "g3",
+          "nome": "Sofia Arantes",
+          "email": "sofia.arantes@nimbus.dev"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:13:03.606249+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/github/times/infraestrutura/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "infraestrutura",
+          "membros": []
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:13:03.610712+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://127.0.0.1:8100/nuvem/papeis?email=tiago.prado%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "atribuicoes": [
+            {
+              "id": "atr-8",
+              "email": "tiago.prado@nimbus.dev",
+              "papel": "deploy-homolog"
+            },
+            {
+              "id": "atr-9",
+              "email": "tiago.prado@nimbus.dev",
+              "papel": "infra-leitura"
+            },
+            {
+              "id": "atr-10",
+              "email": "tiago.prado@nimbus.dev",
+              "papel": "leitura-basica"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:13:04.427565+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "PUT",
+        "url": "http://127.0.0.1:8100/github/times/infraestrutura/membros/tiago.prado%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "infraestrutura",
+          "email": "tiago.prado@nimbus.dev",
+          "ja_era_membro": false
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:13:04.432092+00:00",
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://127.0.0.1:8100/nuvem/papeis",
+        "corpo": {
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "deploy-producao"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "atr-11",
+          "email": "tiago.prado@nimbus.dev",
+          "papel": "deploy-producao"
+        }
+      }
+    },
+    {
+      "horario": "2026-12-08T00:13:04.439090+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/sensiveis@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:13:04.444559+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/juntar_admissao@1"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:13:04.463876+00:00",
+      "etapa": "conclusao",
+      "detalhe": {
+        "situacao": "concluido"
+      }
+    },
+    {
+      "horario": "2026-12-08T00:13:04.466889+00:00",
+      "etapa": "workflow",
+      "detalhe": {
+        "no": "esteira",
+        "caminho": "esteira@1/concluir@1"
+      }
+    }
+  ],
+  "replay_status": 409,
+  "processos_proprios_encerrados": true
+}

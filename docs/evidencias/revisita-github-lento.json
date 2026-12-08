@@ -1,0 +1,372 @@
+{
+  "inicio": "2026-12-08T00:56:38.390248+00:00",
+  "sistema": "github",
+  "modo": "lento",
+  "escopo": "Cliente HTTP e Nimbus reais, sem Gemini",
+  "status": "aprovado",
+  "estado_criado": {
+    "email": false,
+    "times_github": [
+      "risco"
+    ],
+    "canais": [],
+    "papeis_nuvem": []
+  },
+  "estado_final": {
+    "email": false,
+    "times_github": [],
+    "canais": [],
+    "papeis_nuvem": []
+  },
+  "fim": "2026-12-08T00:56:40.240229+00:00",
+  "trilha": [
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/github/times/risco/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "risco",
+          "membros": []
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "PUT",
+        "url": "http://localhost:8100/github/times/risco/membros/revisita.qa%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "risco",
+          "email": "revisita.qa@nimbus.dev",
+          "ja_era_membro": false
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/github/times/risco/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "risco",
+          "membros": [
+            "revisita.qa@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/github/times/dados/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "dados",
+          "membros": [
+            "priscila.alencar@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/github/times/infraestrutura/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "infraestrutura",
+          "membros": []
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/github/times/pagamentos/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "pagamentos",
+          "membros": [
+            "marcos.vieira@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/github/times/plataforma/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "plataforma",
+          "membros": []
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/github/times/risco/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "risco",
+          "membros": [
+            "revisita.qa@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "DELETE",
+        "url": "http://localhost:8100/github/times/risco/membros/revisita.qa%40nimbus.dev",
+        "corpo": null,
+        "status": 204,
+        "resultado": null
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/github/times/dados/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "dados",
+          "membros": [
+            "priscila.alencar@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/github/times/infraestrutura/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "infraestrutura",
+          "membros": []
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/github/times/pagamentos/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "pagamentos",
+          "membros": [
+            "marcos.vieira@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/github/times/plataforma/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "plataforma",
+          "membros": []
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/github/times/risco/membros",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "time": "risco",
+          "membros": []
+        }
+      }
+    }
+  ],
+  "registro": [
+    {
+      "seq": 1,
+      "inicio": "2026-12-08T00:56:38.403+00:00",
+      "fim": "2026-12-08T00:56:38.403+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "risco",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 2,
+      "inicio": "2026-12-08T00:56:38.404+00:00",
+      "fim": "2026-12-08T00:56:39.305+00:00",
+      "sistema": "github",
+      "operacao": "adicionar_membro",
+      "alvo": "risco:revisita.qa@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "criado"
+    },
+    {
+      "seq": 3,
+      "inicio": "2026-12-08T00:56:39.312+00:00",
+      "fim": "2026-12-08T00:56:39.312+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "risco",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 4,
+      "inicio": "2026-12-08T00:56:39.322+00:00",
+      "fim": "2026-12-08T00:56:39.322+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "dados",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 5,
+      "inicio": "2026-12-08T00:56:39.323+00:00",
+      "fim": "2026-12-08T00:56:39.323+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "infraestrutura",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 6,
+      "inicio": "2026-12-08T00:56:39.324+00:00",
+      "fim": "2026-12-08T00:56:39.324+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "pagamentos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 7,
+      "inicio": "2026-12-08T00:56:39.325+00:00",
+      "fim": "2026-12-08T00:56:39.325+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 8,
+      "inicio": "2026-12-08T00:56:39.326+00:00",
+      "fim": "2026-12-08T00:56:39.326+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "risco",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 9,
+      "inicio": "2026-12-08T00:56:39.326+00:00",
+      "fim": "2026-12-08T00:56:40.228+00:00",
+      "sistema": "github",
+      "operacao": "remover_membro",
+      "alvo": "risco:revisita.qa@nimbus.dev",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 10,
+      "inicio": "2026-12-08T00:56:40.234+00:00",
+      "fim": "2026-12-08T00:56:40.234+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "dados",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 11,
+      "inicio": "2026-12-08T00:56:40.235+00:00",
+      "fim": "2026-12-08T00:56:40.235+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "infraestrutura",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 12,
+      "inicio": "2026-12-08T00:56:40.235+00:00",
+      "fim": "2026-12-08T00:56:40.235+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "pagamentos",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 13,
+      "inicio": "2026-12-08T00:56:40.236+00:00",
+      "fim": "2026-12-08T00:56:40.236+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "plataforma",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 14,
+      "inicio": "2026-12-08T00:56:40.237+00:00",
+      "fim": "2026-12-08T00:56:40.237+00:00",
+      "sistema": "github",
+      "operacao": "listar_membros",
+      "alvo": "risco",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    }
+  ]
+}

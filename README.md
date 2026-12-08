@@ -53,7 +53,9 @@ As retentativas dos sistemas usam espera exponencial limitada a cinco segundos e
 
 O escopo de reinício garantido é a espera de resposta humana, conforme o enunciado. Reinício durante provisionamento, múltiplos processos de API, autenticação, mudanças de perfil e readmissões estão fora do escopo. A API usa uma trava por processo para serializar pedidos. Não apague os bancos SQLite ao reiniciar uma pendência.
 
-**Evidência e limites da validação.** Os testes em [`tests/`](tests/) usam extratores/modelos controlados onde indicado; exercitam ADK real, esquema, política, pausas, retomada e clientes sem consumir Gemini. Isso não comprova a compreensão linguística pelo modelo externo. O smoke em [`docs/evidencias/mcp.json`](docs/evidencias/mcp.json) registra **9 cenários aprovados e 18 consultas ao MCP real**, incluindo catálogo, admissão, dados ausentes/inválidos e desligamento por nome/e-mail. Nenhuma chamada Gemini foi usada nesse smoke. A validação ponta a ponta com Gemini depende da chave e da cota do projeto; não é declarada aprovada nesta versão da documentação. O [relatório didático](docs/relatorio-final.html) e o [roteiro do avaliador](scripts/validar_fluxo.py) registram o escopo e os resultados disponíveis. Consulte [o estado da validação](docs/estado.md) antes de submeter.
+**Evidência da validação.** A rodada real com **Gemini 3.5 Flash-Lite**, no projeto gratuito, aprovou os **12 passos do avaliador** com API em **localhost:8000**, MCP e Nimbus reais. Os **10 verificadores retornaram 0**; foram conferidos campos extraídos, dados faltantes/inválidos, aprovação e recusa, reinício com pedido e trilha preservados, replay 409, paralelismo, falhas após gravação, ausência de duplicados e desligamento sem afetar terceiros. A evidência completa está em [`docs/evidencias/fluxo-real.json`](docs/evidencias/fluxo-real.json), vinculada ao commit validado. A execução usou um clone público em contêiner isolado, sem publicar portas no computador; Docker é infraestrutura da auditoria, não pré-requisito da aplicação.
+
+Os testes em [`tests/`](tests/) complementam essa rodada com modelos controlados e capturam também o JSON HTTP serializado pelo SDK. Não são apresentados como compreensão linguística real. O [estado da entrega](docs/estado.md), a [matriz de requisitos](docs/requisitos.md) e a [revisão independente](docs/auditoria-revisita.md) detalham resultados e limites. O [relatório didático](docs/relatorio-final.html) é material complementar. Os resultados comprovam os cenários executados; a avaliação acadêmica permanece a cargo do professor.
 
 ## Como rodar
 
@@ -75,7 +77,7 @@ No Linux/macOS, use `cp .env.example .env`. Preencha `GOOGLE_API_KEY` localmente
 | `ESTEIRA_PORT` | `8000` | Porta da API; neste ambiente foi solicitado usar `8088`. |
 | `ESTEIRA_DATA_DIR` | `var/esteira` | Bancos de pedidos, auditoria e sessões ADK. |
 
-**Uso somente da cota gratuita.** O padrão `gemini-3.5-flash-lite` consta na [tabela oficial com faixa gratuita](https://ai.google.dev/gemini-api/docs/pricing). Antes de testar, confira no Google AI Studio os [limites ativos do projeto](https://ai.google.dev/gemini-api/docs/rate-limits). A disponibilidade e a cota dependem do projeto; selecionar esse nome no código não impõe um teto financeiro a uma conta com cobrança habilitada. Use um projeto na faixa gratuita e não habilite cobrança para este desafio. A aplicação não altera faturamento, não adquire créditos e não faz fallback pago. A chave ainda pendente impede afirmar que o modelo foi aprovado no ambiente do usuário.
+**Uso somente da cota gratuita.** O padrão `gemini-3.5-flash-lite` consta na [tabela oficial com faixa gratuita](https://ai.google.dev/gemini-api/docs/pricing). Antes de testar, confira no Google AI Studio os [limites ativos do projeto](https://ai.google.dev/gemini-api/docs/rate-limits). A disponibilidade e a cota dependem do projeto; selecionar esse nome no código não impõe um teto financeiro a uma conta com cobrança habilitada. Use um projeto na faixa gratuita e não habilite cobrança para este desafio. A aplicação não altera faturamento, não adquire créditos e não faz fallback pago. A rodada registrada usou o projeto gratuito confirmado pelo usuário; o professor deve fornecer sua própria chave e conferir a cota disponível.
 
 Abra três terminais, mantendo os serviços ativos:
 
@@ -132,12 +134,17 @@ Para exercitar os serviços reais com respostas de modelo controladas exclusivam
 
 ```powershell
 $env:NIMBUS_INTEGRACAO = "1"
-uv run pytest tests/test_integracao.py -q
+uv run pytest tests/test_integracao.py tests/test_falhas_revisita.py -q
 Remove-Item Env:NIMBUS_INTEGRACAO
 ```
 
-No Linux/macOS: `NIMBUS_INTEGRACAO=1 uv run pytest tests/test_integracao.py -q`. Os cenários de integração restauram o estado dos simuladores; execute-os somente no ambiente de teste. Encerre os serviços com Ctrl+C em cada terminal. No Windows, encerre os processos antes de mudar dependências ou executar uma sincronização que reinstale o pacote, para evitar executáveis bloqueados.
+No Linux/macOS: `NIMBUS_INTEGRACAO=1 uv run pytest tests/test_integracao.py tests/test_falhas_revisita.py -q`. Os cenários de integração restauram o estado dos simuladores; execute-os somente no ambiente de teste. Encerre os serviços com Ctrl+C em cada terminal. No Windows, encerre os processos antes de mudar dependências ou executar uma sincronização que reinstale o pacote, para evitar executáveis bloqueados.
 
 O ADK foi atualizado de 2.2.0 para **2.16.0** durante a auditoria: a versão inicial limitava OpenTelemetry a versões afetadas por avisos conhecidos. O lock atual também atualiza certifi e PyJWT. As evidências de dependências e dos testes finais estão em `docs/evidencias/`; histórico de falhas anteriores não é apresentado como aprovação.
 
+A validação real identificou duas particularidades adicionais. O `response_schema` enviado pelo ADK/SDK à Developer API rejeitava `additionalProperties`; `PedidoExtraido` omite essa propriedade somente do schema transmitido e mantém `extra="forbid"` na validação local. Um teste captura o JSON HTTP serializado pelo SDK e outro confirma a rejeição de campos extras. O modelo `gemini-2.5-flash-lite` retornou 404 para esta chave de usuário novo; o padrão foi atualizado explicitamente para `gemini-3.5-flash-lite`, recomendado pela resposta da API e disponível na faixa gratuita. Não existe troca automática de modelo na aplicação.
+
 **Porta local solicitada: 8088.** Como a porta 8000 deste computador pertence a outro projeto, configure `ESTEIRA_PORT=8088` no `.env` ou execute `$env:ESTEIRA_PORT="8088"; uv run esteira-api`. A API fica em http://localhost:8088. Para o roteiro local use `uv run python scripts/validar_fluxo.py --porta 8088`. A configuração de entrega mantém 8000 por padrão, conforme o enunciado. A evidência na porta alternativa não é apresentada como execução da configuração padrão do professor.
+
+
+O teste adicional `tests/test_reinicio_http.py` inicia e encerra seus próprios serviços. Execute-o separadamente, com as portas 8100, 8765 e 8088 livres, usando `NIMBUS_INTEGRACAO=1`. Não rode as integrações em paralelo, pois elas restauram os mesmos simuladores. O smoke de porta padrão em ambiente Linux isolado está em `scripts/validar_porta_padrao.py`; ele exige `.env` sem chave e não chama o Gemini.

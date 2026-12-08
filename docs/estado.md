@@ -1,71 +1,36 @@
 # Estado da entrega — 07/12/2026 (America/Sao_Paulo)
 
-**BLOCKED — EXTERNAL ACTION REQUIRED** para aprovação acadêmica integral.
-Implementação concluída; validações independentes do Gemini executadas. A chave
-Gemini ainda está ausente: compreensão linguística real permanece não comprovada.
+**PASS — PRONTO PARA SUBMISSÃO.** Os 27 critérios do enunciado estão comprovados nos cenários executados, com parecer independente e nenhuma objeção funcional aberta. A avaliação acadêmica é responsabilidade do professor; não se promete nota ou ausência universal de defeitos.
 
-- Fork: https://github.com/trvalle/mba-ia-desafio-esteira-de-acessos, branch `main`.
-- Base preservada: `9acdff9c08c2ad96c88c8c4a427e42e9c7823b4e`.
-- Código validado: `d61eb781fb17299bf596bb3de73f9c66393a878`.
-- Integração do núcleo: `195071190c3cfac82eaddb4c0f2779532b6c9b6e`; workflow,
-  interpretação, política, sistemas e persistência permaneceram idênticos depois.
-- Stack: Python 3.12.16, uv 0.13.13, ADK **2.16.0**, Gemini configurável,
-  MCP, FastAPI/HTTPX, SQLite e RequestInput/FunctionResponse.
-- [README](../README.md), [enunciado original](enunciado-original.txt).
+- Fork público: https://github.com/trvalle/mba-ia-desafio-esteira-de-acessos, branch `main`.
+- Código validado: `8ab9edc66be30db2c99e3ec30ddb5e3435a2b3fc`; commits posteriores consolidam documentação e evidências.
+- Base protegida: `9acdff9c08c2ad96c88c8c4a427e42e9c7823b4e`. `dados/`, `nimbus/` e `testes/` intactos.
+- Python 3.12+, uv, Google ADK **2.16.0**, Gemini **3.5 Flash-Lite**, MCP, FastAPI e SQLite.
 
-## Evidências e cobertura
+## Resultado da revisão integral
 
-**19/27 critérios integralmente comprovados: 70,37%.** Há 7 parciais, 1 bloqueado
- e nenhum critério com falha funcional confirmada. Isso mede critérios comprovados,
-não código implementado nem nota acadêmica.
+- **27/27 PASS**, sem critérios parciais ou bloqueados: [matriz](requisitos.md) e [auditoria independente](auditoria-revisita.md).
+- **12/12 passos do avaliador com Gemini real**, em clone público isolado, API 8000/MCP 8765/Nimbus 8100. Rodada aprovada com 9 chamadas ao modelo e 10 verificadores retornando 0: [evidência HTTP integral](evidencias/fluxo-real.json).
+- **85 testes distintos aprovados**, incluindo 75 padrão e 10 opt-in. As integrações aparecem ignoradas na execução padrão, mas foram todas executadas separadamente após a correção final: [suíte final](evidencias/revisita-suite-final.json). Dois avisos de depreciação de dependências, sem falhas.
+- Dados ausentes/inválidos, correção do RH, recusa/aprovação, reinício com pedido e trilha íntegros, replay 409 sem efeitos, sobreposição dos quatro sistemas, falhas 503/504, criação e remoção sem duplicados e terceiros preservados.
+- `uv sync --frozen`, Ruff e formatação aprovados. [Auditoria de dependências](evidencias/revisita-dependencias.json): 54 pacotes auditados, nenhuma vulnerabilidade conhecida.
+- [Inspeção estática](evidencias/revisita-estatico.json): fronteiras de produção respeitadas, três seções do README, `.env` ignorado e chave real ausente dos artefatos.
+- Material complementar: [relatório HTML](relatorio-final.html), com matriz, arquitetura, explicações e roteiro de apresentação. Evidência visual final em [relatorio-ui-revisita.json](evidencias/relatorio-ui-revisita.json).
 
-- 31 testes padrão aprovados. As 2 integrações opt-in, ignoradas nessa invocação,
-  foram executadas separadamente: **33 testes distintos aprovados**. Dois avisos
-  de depreciação Starlette/httpx/anyio, sem falhas.
-- Nimbus/MCP reais com BaseLlm controlado exclusivamente no teste: **10 verificadores
-  código 0; 143 chamadas; zero efeitos duplicados**; quatro sistemas sobrepostos.
-- Reinício de **processo HTTP real** em 8088: novo PID recupera pedido/trilha,
-  aprovação passa no verificador, replay 409 sem novas chamadas.
-- Smoke MCP adicional: **9 cenários, 18 consultas**.
-- Clone independente `F:/MBA/validacao-esteira-limpa`: `uv sync --locked`, suíte e
-  Ruff aprovados; integração ADK 2.16.0 também executada nesse clone.
-- Pastas protegidas intactas; sem import Nimbus nem leitura direta do diretório;
-  `.env` ignorado e varredura de segredos sem achados.
-- `pip-audit`: nenhuma vulnerabilidade conhecida no lock final. Alertas de
-  certifi/PyJWT/OpenTelemetry corrigidos; ADK 2.2.0 impedia OpenTelemetry corrigido,
-  então foi atualizado para 2.16.0 e revalidado.
-- HTML verificado no Edge/Playwright: desktop/mobile/tablet, filtros, modos, tema,
-  copiar e impressão; nenhum erro JavaScript.
+## Problemas encontrados e corrigidos
 
-Resultados brutos e falhas anteriores dos próprios testes foram preservados em
-[evidencias/](evidencias/). Revisões: [inicial](auditoria-01.md) e
-[final independente](auditoria-final.md). O auditor final não escreveu produção.
-Material pessoal de estudo: [relatório HTML](relatorio-final.html).
+A execução real revelou erro 400 no schema enviado pelo SDK: `additionalProperties` não era aceito no `response_schema` dessa API. A correção omite essa keyword somente na representação transmitida e mantém Pydantic `extra="forbid"` localmente. A regressão captura o corpo HTTP do SDK e confirma rejeição de campos extras. O modelo 2.5 Flash-Lite retornou 404 para novos usuários; foi substituído explicitamente pelo 3.5 Flash-Lite, recomendado pela API e com faixa gratuita. Não há fallback automático de produção.
 
-## Impedimentos e retomada
+O roteiro também passou a aguardar liberação do listener após encerramento no Windows, conferir os campos estruturados, comparar a trilha integral antes/depois do reinício e validar o conteúdo da aprovação. Falhas e evidências anteriores foram preservadas como histórico em `evidencias/`; não representam o estado final.
 
-1. Preencher `GOOGLE_API_KEY` no `.env` e confirmar modelo/cota **gratuita** no Google
-   AI Studio. Usuário autorizou somente cota gratuita, não gastos. Não enviar a chave
-   pelo chat nem versioná-la. `GEMINI_MODEL` é configurável.
-2. Usuário solicitou **8088** porque 8000 pertence a outro projeto Docker, mantido
-   intacto. `.env` local usa 8088; padrão versionado permanece 8000 para o professor.
-3. Com a chave pronta, executar `uv run python scripts/validar_fluxo.py --porta 8088`.
-   O roteiro testa 12 passos e reinício real. Porta alternativa recebe resultado
-   parcial em relação à configuração oficial, mesmo se as funções passarem.
-   O preflight registrou chave ausente em `evidencias/fluxo-real.json`, sem Gemini.
-4. Executar também na configuração oficial em ambiente com 8000 livre; não interromper
-   o outro projeto. Atualizar matriz, resumo, auditoria, HTML e commits com provas reais.
+## Execução e entrega
 
-Não há implementação conhecida faltante. Serviços próprios encerrados; nenhuma
-entrega foi enviada ao professor. Para submissão, entregar link do fork público na
-`main`, com README e código. HTML é complementar. A referência remota confirmada
-está registrada em `evidencias/publicacao.json`, confirmada por Git e API GitHub.
+O README contém instalação, três comandos de serviços, variáveis, contrato e verificações. O professor deve fornecer sua própria `GOOGLE_API_KEY`. O projeto usado nesta validação foi confirmado pelo usuário como Free Tier; nenhuma configuração de cobrança foi alterada.
 
-## Decisões e limites
+A preferência local permanece **8088** no `.env`. A porta oficial 8000 foi validada em contêiner próprio sem publicar portas, preservando o outro projeto no host. O servidor de outro chat em 8765 também não foi interrompido. Docker foi somente infraestrutura da auditoria; não é exigido pela solução. Serviços próprios, credencial temporária e contêiner foram encerrados/removidos: [limpeza](evidencias/limpeza-validacao.json).
 
-Política determinística; modelo extrai cinco campos. GET antes das repetições,
-chave estável de chat, escrita sem timeout de leitura para evitar repetir operação
-lenta ainda em andamento. Retentativas transitórias sem limite total, backoff até
-5 segundos. SQLite guarda sessões e trilha. API consome todos eventos para esperar
-ramos irmãos antes de devolver pendência. Não promete exatamente-uma-vez universal
-sob partição arbitrária, múltiplos workers ou crash no provisionamento, fora de escopo.
+Entregar a URL do fork público na branch `main`. Nenhuma entrega foi enviada ao professor por esta automação. A publicação final está registrada em [publicacao.json](evidencias/publicacao.json).
+
+## Limites do escopo
+
+Persistência é garantida para espera humana, conforme o enunciado. Crash durante provisionamento, múltiplos workers, dois pedidos simultâneos, autenticação, mudança de perfil e readmissão estão fora do escopo. Retentativas transitórias dos sistemas têm backoff até 5 segundos e não declaram sucesso enquanto houver indisponibilidade. O comportamento do serviço Gemini e sua cota podem mudar; futuras execuções dependem de disponibilidade externa.

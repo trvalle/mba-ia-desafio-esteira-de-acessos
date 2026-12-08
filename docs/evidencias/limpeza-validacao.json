@@ -1,0 +1,9 @@
+{
+  "data": "2026-12-08T00:57:52.185836+00:00",
+  "resultado": "PASS",
+  "container_proprio_removido": "nimbus-auditoria-porta8000",
+  "credencial_temporaria_removida": true,
+  "montagens": [],
+  "portas_publicadas": {},
+  "servicos_terceiros": "Não interrompidos; host8000 e http.server8765 preservados."
+}

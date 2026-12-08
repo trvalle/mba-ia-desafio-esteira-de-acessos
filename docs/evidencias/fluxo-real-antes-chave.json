@@ -1,0 +1,69 @@
+{
+  "inicio": "2026-12-08T00:11:17.717618+00:00",
+  "tipo": "HTTP real com Gemini",
+  "etapas": [
+    {
+      "passo": 1,
+      "inicio": "2026-12-08T00:11:17.777636+00:00",
+      "status": "bloqueado",
+      "evidencias": [],
+      "erro": {
+        "classe": "Bloqueio",
+        "mensagem": "GOOGLE_API_KEY ausente. Preencha .env com chave Google AI Studio; nenhuma chamada ao Gemini foi feita."
+      },
+      "fim": "2026-12-08T00:11:17.778149+00:00"
+    },
+    {
+      "passo": 2,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 3,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 4,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 5,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 6,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 7,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 8,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 9,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 10,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 11,
+      "status": "nao_executado"
+    },
+    {
+      "passo": 12,
+      "status": "nao_executado"
+    }
+  ],
+  "processos": [],
+  "api_externa": false,
+  "porta_api": 8088,
+  "configuracao_oficial": false,
+  "commit": "d61eb781fb17299bf596bbb3de73f9c66393a878",
+  "git_status": " M README.md\n?? docs/\n?? scripts/gerar_relatorio.py\n",
+  "fim": "2026-12-08T00:11:17.778663+00:00",
+  "resultado": "bloqueado"
+}

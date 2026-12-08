@@ -1,0 +1,178 @@
+{
+  "inicio": "2026-12-08T00:56:36.546725+00:00",
+  "sistema": "email",
+  "modo": "lento",
+  "escopo": "Cliente HTTP e Nimbus reais, sem Gemini",
+  "status": "aprovado",
+  "estado_criado": {
+    "email": true,
+    "times_github": [],
+    "canais": [],
+    "papeis_nuvem": []
+  },
+  "estado_final": {
+    "email": false,
+    "times_github": [],
+    "canais": [],
+    "papeis_nuvem": []
+  },
+  "fim": "2026-12-08T00:56:38.387111+00:00",
+  "trilha": [
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/email/contas",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "contas": [
+            "marcos.vieira@nimbus.dev",
+            "priscila.alencar@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://localhost:8100/email/contas",
+        "corpo": {
+          "email": "revisita.qa@nimbus.dev"
+        },
+        "status": 201,
+        "resultado": {
+          "email": "revisita.qa@nimbus.dev"
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/email/contas",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "contas": [
+            "marcos.vieira@nimbus.dev",
+            "priscila.alencar@nimbus.dev",
+            "revisita.qa@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/email/contas",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "contas": [
+            "marcos.vieira@nimbus.dev",
+            "priscila.alencar@nimbus.dev",
+            "revisita.qa@nimbus.dev"
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "DELETE",
+        "url": "http://localhost:8100/email/contas/revisita.qa%40nimbus.dev",
+        "corpo": null,
+        "status": 204,
+        "resultado": null
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/email/contas",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "contas": [
+            "marcos.vieira@nimbus.dev",
+            "priscila.alencar@nimbus.dev"
+          ]
+        }
+      }
+    }
+  ],
+  "registro": [
+    {
+      "seq": 1,
+      "inicio": "2026-12-08T00:56:36.557+00:00",
+      "fim": "2026-12-08T00:56:36.557+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 2,
+      "inicio": "2026-12-08T00:56:36.557+00:00",
+      "fim": "2026-12-08T00:56:37.458+00:00",
+      "sistema": "email",
+      "operacao": "criar_conta",
+      "alvo": "revisita.qa@nimbus.dev",
+      "corpo": {
+        "email": "revisita.qa@nimbus.dev"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 3,
+      "inicio": "2026-12-08T00:56:37.463+00:00",
+      "fim": "2026-12-08T00:56:37.463+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 4,
+      "inicio": "2026-12-08T00:56:37.472+00:00",
+      "fim": "2026-12-08T00:56:37.472+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 5,
+      "inicio": "2026-12-08T00:56:37.472+00:00",
+      "fim": "2026-12-08T00:56:38.374+00:00",
+      "sistema": "email",
+      "operacao": "remover_conta",
+      "alvo": "revisita.qa@nimbus.dev",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 6,
+      "inicio": "2026-12-08T00:56:38.382+00:00",
+      "fim": "2026-12-08T00:56:38.382+00:00",
+      "sistema": "email",
+      "operacao": "listar_contas",
+      "alvo": "*",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    }
+  ]
+}

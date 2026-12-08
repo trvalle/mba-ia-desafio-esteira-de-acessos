@@ -1,0 +1,208 @@
+{
+  "inicio": "2026-12-08T00:56:42.094242+00:00",
+  "sistema": "nuvem",
+  "modo": "lento",
+  "escopo": "Cliente HTTP e Nimbus reais, sem Gemini",
+  "status": "aprovado",
+  "estado_criado": {
+    "email": false,
+    "times_github": [],
+    "canais": [],
+    "papeis_nuvem": [
+      {
+        "papel": "leitura-basica",
+        "atribuicoes": 1
+      }
+    ]
+  },
+  "estado_final": {
+    "email": false,
+    "times_github": [],
+    "canais": [],
+    "papeis_nuvem": []
+  },
+  "fim": "2026-12-08T00:56:43.931116+00:00",
+  "trilha": [
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/nuvem/papeis?email=revisita.qa%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "atribuicoes": []
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "POST",
+        "url": "http://localhost:8100/nuvem/papeis",
+        "corpo": {
+          "email": "revisita.qa@nimbus.dev",
+          "papel": "leitura-basica"
+        },
+        "status": 201,
+        "resultado": {
+          "id": "atr-8",
+          "email": "revisita.qa@nimbus.dev",
+          "papel": "leitura-basica"
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/nuvem/papeis?email=revisita.qa%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "atribuicoes": [
+            {
+              "id": "atr-8",
+              "email": "revisita.qa@nimbus.dev",
+              "papel": "leitura-basica"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/nuvem/papeis?email=revisita.qa%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "atribuicoes": [
+            {
+              "id": "atr-8",
+              "email": "revisita.qa@nimbus.dev",
+              "papel": "leitura-basica"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "DELETE",
+        "url": "http://localhost:8100/nuvem/papeis/atr-8",
+        "corpo": null,
+        "status": 204,
+        "resultado": null
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/nuvem/papeis?email=revisita.qa%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "atribuicoes": []
+        }
+      }
+    },
+    {
+      "etapa": "sistema_http",
+      "detalhe": {
+        "metodo": "GET",
+        "url": "http://localhost:8100/nuvem/papeis?email=revisita.qa%40nimbus.dev",
+        "corpo": null,
+        "status": 200,
+        "resultado": {
+          "atribuicoes": []
+        }
+      }
+    }
+  ],
+  "registro": [
+    {
+      "seq": 1,
+      "inicio": "2026-12-08T00:56:42.104+00:00",
+      "fim": "2026-12-08T00:56:42.104+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "revisita.qa@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 2,
+      "inicio": "2026-12-08T00:56:42.104+00:00",
+      "fim": "2026-12-08T00:56:43.005+00:00",
+      "sistema": "nuvem",
+      "operacao": "atribuir_papel",
+      "alvo": "revisita.qa@nimbus.dev:leitura-basica",
+      "corpo": {
+        "email": "revisita.qa@nimbus.dev",
+        "papel": "leitura-basica"
+      },
+      "status": 201,
+      "efeito": "criado"
+    },
+    {
+      "seq": 3,
+      "inicio": "2026-12-08T00:56:43.012+00:00",
+      "fim": "2026-12-08T00:56:43.012+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "revisita.qa@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 4,
+      "inicio": "2026-12-08T00:56:43.019+00:00",
+      "fim": "2026-12-08T00:56:43.019+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "revisita.qa@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 5,
+      "inicio": "2026-12-08T00:56:43.020+00:00",
+      "fim": "2026-12-08T00:56:43.922+00:00",
+      "sistema": "nuvem",
+      "operacao": "remover_atribuicao",
+      "alvo": "atr-8",
+      "corpo": null,
+      "status": 204,
+      "efeito": "removido"
+    },
+    {
+      "seq": 6,
+      "inicio": "2026-12-08T00:56:43.923+00:00",
+      "fim": "2026-12-08T00:56:43.923+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "revisita.qa@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    },
+    {
+      "seq": 7,
+      "inicio": "2026-12-08T00:56:43.928+00:00",
+      "fim": "2026-12-08T00:56:43.928+00:00",
+      "sistema": "nuvem",
+      "operacao": "listar_atribuicoes",
+      "alvo": "revisita.qa@nimbus.dev",
+      "corpo": null,
+      "status": 200,
+      "efeito": "nenhum"
+    }
+  ]
+}
