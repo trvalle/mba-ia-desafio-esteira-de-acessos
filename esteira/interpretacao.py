@@ -193,7 +193,7 @@ datas nos campos. Pessoa é o nome completo; no desligamento pode ser um email.
         # Catálogo vai no conteúdo, evitando interpolação de chaves JSON pelo ADK.
         agente = LlmAgent(
             name="interpretador_rh",
-            model=self.base_model or os.getenv("GEMINI_MODEL", "gemini-2.5-flash-lite"),
+            model=self.base_model or os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite"),
             instruction=instrucao,
             output_schema=PedidoExtraido,
             output_key="pedido_extraido",

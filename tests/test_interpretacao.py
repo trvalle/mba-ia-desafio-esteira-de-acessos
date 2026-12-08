@@ -2,12 +2,15 @@
 
 import json
 
+import httpx
 import pytest
 from google.adk.models.base_llm import BaseLlm
+from google.adk.models.llm_request import LlmRequest
 from google.adk.models.llm_response import LlmResponse
-from google.genai import types
+from google.genai import Client, types
+from pydantic import ValidationError
 
-from esteira.interpretacao import Diretorio, Interpretador
+from esteira.interpretacao import Diretorio, Interpretador, PedidoExtraido
 
 CATALOGO = {
     "times": [{"id": "risco", "nome": "Risco", "gestor": {"nome": "Ana"}}],
@@ -126,3 +129,53 @@ async def test_desligamento_resolve_identidade_no_diretorio():
     assert pedido["email"] == "marcos.vieira@nimbus.dev"
     assert erros == [] and gestor is None
     assert diretorio.consultas == [("consultar_colaborador", {"nome_ou_email": "MARCOS VIEIRA"})]
+
+
+def test_schema_adk_serializado_pelo_sdk_gemini_sem_additional_properties():
+    """Captura o JSON HTTP real do SDK; não usa rede ou credencial real."""
+    corpos = []
+
+    def servidor(request):
+        corpos.append(json.loads(request.content))
+        return httpx.Response(
+            200,
+            json={
+                "candidates": [
+                    {
+                        "content": {"role": "model", "parts": [{"text": json.dumps(PEDIDO)}]},
+                        "finishReason": "STOP",
+                    }
+                ]
+            },
+        )
+
+    requisicao = LlmRequest()
+    requisicao.set_output_schema(PedidoExtraido)
+    transporte = httpx.Client(transport=httpx.MockTransport(servidor))
+    cliente = Client(
+        api_key="chave-ficticia-somente-teste",
+        vertexai=False,
+        http_options=types.HttpOptions(httpx_client=transporte),
+    )
+    try:
+        cliente.models.generate_content(
+            model="gemini-3.5-flash-lite",
+            contents="Pedido controlado",
+            config=requisicao.config,
+        )
+    finally:
+        cliente.close()
+        transporte.close()
+    assert len(corpos) == 1
+    config = corpos[0]["generationConfig"]
+    assert config["responseMimeType"] == "application/json"
+    schema = config["responseSchema"]
+    serializado = json.dumps(schema)
+    assert "additional_properties" not in serializado
+    assert "additionalProperties" not in serializado
+    assert set(schema["properties"]) == {"tipo", "pessoa", "time", "cargo", "nivel"}
+
+
+def test_schema_compativel_preserva_rejeicao_local_de_campos_extras():
+    with pytest.raises(ValidationError, match="extra_forbidden"):
+        PedidoExtraido.model_validate({**PEDIDO, "acessos": ["administrador"]})

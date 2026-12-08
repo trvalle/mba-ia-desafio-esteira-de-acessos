@@ -69,13 +69,13 @@ No Linux/macOS, use `cp .env.example .env`. Preencha `GOOGLE_API_KEY` localmente
 | Variável | Valor de referência | Finalidade |
 | --- | --- | --- |
 | `GOOGLE_API_KEY` | preencher apenas no `.env` | Chave do Google AI Studio. |
-| `GEMINI_MODEL` | `gemini-2.5-flash-lite` | Modelo Gemini para extração. |
+| `GEMINI_MODEL` | `gemini-3.5-flash-lite` | Modelo Gemini para extração. |
 | `DIRETORIO_URL` | `http://localhost:8765/mcp` | Diretório MCP somente leitura. |
 | `SISTEMAS_URL` | `http://localhost:8100` | Sistemas simulados. |
 | `ESTEIRA_PORT` | `8000` | Porta da API; neste ambiente foi solicitado usar `8088`. |
 | `ESTEIRA_DATA_DIR` | `var/esteira` | Bancos de pedidos, auditoria e sessões ADK. |
 
-**Uso somente da cota gratuita.** O padrão `gemini-2.5-flash-lite` consta na [tabela oficial com faixa gratuita](https://ai.google.dev/gemini-api/docs/pricing). Antes de testar, confira no Google AI Studio os [limites ativos do projeto](https://ai.google.dev/gemini-api/docs/rate-limits). A disponibilidade e a cota dependem do projeto; selecionar esse nome no código não impõe um teto financeiro a uma conta com cobrança habilitada. Use um projeto na faixa gratuita e não habilite cobrança para este desafio. A aplicação não altera faturamento, não adquire créditos e não faz fallback pago. A chave ainda pendente impede afirmar que o modelo foi aprovado no ambiente do usuário.
+**Uso somente da cota gratuita.** O padrão `gemini-3.5-flash-lite` consta na [tabela oficial com faixa gratuita](https://ai.google.dev/gemini-api/docs/pricing). Antes de testar, confira no Google AI Studio os [limites ativos do projeto](https://ai.google.dev/gemini-api/docs/rate-limits). A disponibilidade e a cota dependem do projeto; selecionar esse nome no código não impõe um teto financeiro a uma conta com cobrança habilitada. Use um projeto na faixa gratuita e não habilite cobrança para este desafio. A aplicação não altera faturamento, não adquire créditos e não faz fallback pago. A chave ainda pendente impede afirmar que o modelo foi aprovado no ambiente do usuário.
 
 Abra três terminais, mantendo os serviços ativos:
 
